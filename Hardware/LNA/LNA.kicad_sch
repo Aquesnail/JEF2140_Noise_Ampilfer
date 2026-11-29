@@ -1799,7 +1799,7 @@
 	)
 	(text "BIAS"
 		(exclude_from_sim no)
-		(at 146.05 25.654 0)
+		(at 147.32 30.48 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -1842,7 +1842,7 @@
 		(uuid "4ba6b953-2d9f-4b12-a7f0-97aafd81d712")
 	)
 	(junction
-		(at 128.27 73.66)
+		(at 128.27 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "680f6fed-a1ab-4a28-8715-cdcf2a63aaf3")
@@ -1890,14 +1890,14 @@
 		(uuid "f4ddb267-a997-4766-8807-8f1bb6e553e7")
 	)
 	(junction
-		(at 97.79 73.66)
+		(at 97.79 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7ebf4a7-b0ee-46a8-943b-fcc79226e800")
 	)
 	(wire
 		(pts
-			(xy 110.49 81.28) (xy 114.3 81.28)
+			(xy 110.49 78.74) (xy 114.3 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1927,7 +1927,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 71.12) (xy 128.27 71.12)
+			(xy 125.73 68.58) (xy 128.27 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1997,7 +1997,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 78.74) (xy 110.49 81.28)
+			(xy 110.49 76.2) (xy 110.49 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2014,16 +2014,6 @@
 			(type default)
 		)
 		(uuid "21a896b3-aef7-4575-baa1-03dbf140dbfb")
-	)
-	(wire
-		(pts
-			(xy 97.79 71.12) (xy 97.79 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26c225d7-910d-423c-bfcb-f9b40491748d")
 	)
 	(wire
 		(pts
@@ -2057,7 +2047,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 71.12) (xy 97.79 71.12)
+			(xy 100.33 68.58) (xy 97.79 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2077,7 +2067,17 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 73.66) (xy 128.27 76.2)
+			(xy 97.79 68.58) (xy 97.79 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32fc643b-d93a-42f5-bd7c-09d3f1e12132")
+	)
+	(wire
+		(pts
+			(xy 128.27 71.12) (xy 128.27 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2177,7 +2177,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 73.66) (xy 132.08 73.66)
+			(xy 128.27 71.12) (xy 132.08 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2194,16 +2194,6 @@
 			(type default)
 		)
 		(uuid "4cc58420-f3b5-473d-988e-f6390e4faf80")
-	)
-	(wire
-		(pts
-			(xy 97.79 73.66) (xy 97.79 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4eb5fabc-a727-45d2-a9f6-a30e1104367b")
 	)
 	(wire
 		(pts
@@ -2277,7 +2267,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 76.2) (xy 125.73 76.2)
+			(xy 128.27 73.66) (xy 125.73 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2287,7 +2277,17 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 66.04) (xy 132.08 73.66)
+			(xy 31.75 63.5) (xy 31.75 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67384038-86ee-49f9-9294-daf4a186901e")
+	)
+	(wire
+		(pts
+			(xy 132.08 66.04) (xy 132.08 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2297,7 +2297,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 78.74) (xy 114.3 81.28)
+			(xy 114.3 76.2) (xy 114.3 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2327,7 +2327,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 73.66) (xy 97.79 73.66)
+			(xy 36.83 71.12) (xy 97.79 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2397,7 +2397,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 71.12) (xy 128.27 73.66)
+			(xy 128.27 68.58) (xy 128.27 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2507,7 +2507,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 76.2) (xy 100.33 76.2)
+			(xy 97.79 73.66) (xy 100.33 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2636,7 +2636,7 @@
 		(uuid "f68b74e8-9b05-440e-a419-0b4d2bb86c09")
 	)
 	(image
-		(at 140.97 25.4)
+		(at 142.24 30.226)
 		(scale 0.207543)
 		(uuid "d4c24b4b-bab2-41b1-94e0-8ce82e694ee5")
 		(data "iVBORw0KGgoAAAANSUhEUgAAArAAAAJaCAYAAADXm3RSAAAABHNCSVQICAgIfAhkiAAAIABJREFU"
@@ -3101,17 +3101,17 @@
 	)
 	(global_label "3V_BIAS"
 		(shape input)
-		(at 31.75 68.58 90)
+		(at 31.75 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "91546d8f-3612-4ac4-8205-1aced95cd443")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 58.1562 90)
+			(at 21.3262 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3119,7 +3119,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3644,7 +3644,7 @@
 		(dnp no)
 		(uuid "39675d97-6378-492e-8029-3a97eb378de5")
 		(property "Reference" "R27"
-			(at 75.946 33.274 90)
+			(at 76.962 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3654,7 +3654,7 @@
 			)
 		)
 		(property "Value" "10R MELF"
-			(at 78.74 35.56 90)
+			(at 79.756 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4030,7 +4030,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 31.75 73.66 180)
+		(at 31.75 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4041,17 +4041,6 @@
 		(fields_autoplaced yes)
 		(uuid "5c12aadd-3d22-4550-beed-8294a8a89b12")
 		(property "Reference" "J1"
-			(at 27.94 74.6369 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_Coaxial"
 			(at 27.94 72.0969 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4062,8 +4051,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "Conn_Coaxial"
+			(at 27.94 69.5569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" ""
-			(at 31.75 73.66 0)
+			(at 31.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4074,7 +4074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 73.66 0)
+			(at 31.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,7 +4085,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 31.75 73.66 0)
+			(at 31.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4597,10 +4597,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eab1c86a-aaa5-4b9b-9b88-7d053e2dbdd2")
 		(property "Reference" "C1"
-			(at 46.355 46.99 90)
+			(at 46.99 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4609,8 +4608,8 @@
 				)
 			)
 		)
-		(property "Value" "100uF"
-			(at 46.355 49.53 90)
+		(property "Value" "4.7uF"
+			(at 46.99 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4782,7 +4781,7 @@
 		)
 	)
 	(sheet
-		(at 135.89 20.32)
+		(at 137.16 25.146)
 		(size 21.59 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4798,7 +4797,7 @@
 		)
 		(uuid "2c4d3c2f-cc04-4695-b0e2-9d0ee5e5cc13")
 		(property "Sheetname" "Bias"
-			(at 135.89 19.6084 0)
+			(at 137.16 24.4344 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4809,7 +4808,7 @@
 			)
 		)
 		(property "Sheetfile" "Bias.kicad_sch"
-			(at 135.89 31.0646 0)
+			(at 137.16 35.8906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4828,7 +4827,7 @@
 		)
 	)
 	(sheet
-		(at 100.33 68.58)
+		(at 100.33 66.04)
 		(size 25.4 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4844,7 +4843,7 @@
 		)
 		(uuid "7c4d4ecd-9ea4-45cb-aeb2-2bc6950b1d80")
 		(property "Sheetname" "relay_2-5"
-			(at 100.33 67.8684 0)
+			(at 100.33 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,7 +4854,7 @@
 			)
 		)
 		(property "Sheetfile" "relay_2-2.kicad_sch"
-			(at 100.33 79.3246 0)
+			(at 100.33 76.7846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4866,7 +4865,7 @@
 			)
 		)
 		(pin "CTRL_1" input
-			(at 110.49 78.74 270)
+			(at 110.49 76.2 270)
 			(uuid "53190b75-5527-45ab-b651-3071d41e1208")
 			(effects
 				(font
@@ -4876,7 +4875,7 @@
 			)
 		)
 		(pin "IN2" input
-			(at 100.33 71.12 180)
+			(at 100.33 68.58 180)
 			(uuid "13c10afe-a106-40a7-b057-890a66481e9f")
 			(effects
 				(font
@@ -4886,7 +4885,7 @@
 			)
 		)
 		(pin "OUT2_1" input
-			(at 125.73 76.2 0)
+			(at 125.73 73.66 0)
 			(uuid "fc5c06a4-7dfa-41d3-a87a-39c6ff0d9a27")
 			(effects
 				(font
@@ -4896,7 +4895,7 @@
 			)
 		)
 		(pin "OUT1_1" input
-			(at 125.73 71.12 0)
+			(at 125.73 68.58 0)
 			(uuid "8643a321-1299-4a7b-92f9-ba92e095d979")
 			(effects
 				(font
@@ -4906,7 +4905,7 @@
 			)
 		)
 		(pin "CTRL_2" input
-			(at 114.3 78.74 270)
+			(at 114.3 76.2 270)
 			(uuid "37a1926e-bfc0-4862-b96c-0fc5d4f1509b")
 			(effects
 				(font
@@ -4916,7 +4915,7 @@
 			)
 		)
 		(pin "IN1" input
-			(at 100.33 76.2 180)
+			(at 100.33 73.66 180)
 			(uuid "2ad3c67e-a11f-4205-a598-45aa2b0f6bca")
 			(effects
 				(font
