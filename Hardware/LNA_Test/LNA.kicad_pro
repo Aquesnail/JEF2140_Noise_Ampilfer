@@ -665,7 +665,7 @@
         "uuid": "a79b485a-b711-4380-8f98-91ad280d0bef"
       }
     ],
-    "used_designators": "#PWR1-106,BT1-3,C1-68,D1-7,J1-6,K1-6,L1,Q1-13,R1-76,TP1,TP1_Gain2,U1-22",
+    "used_designators": "#PWR1-115,BT1-6,C1-78,D1-7,J1-6,K1-7,L1,Q1-13,R1-85,TP1,TP1_Gain2,U1-24",
     "variants": []
   },
   "sheets": [
@@ -698,10 +698,6 @@
       "Bias"
     ],
     [
-      "fae0216b-c9c9-4053-869a-dccf211ac103",
-      "relay_2-2"
-    ],
-    [
       "dde45651-d4b3-4634-9a40-be7bc009836d",
       "relay_2-3"
     ],
@@ -716,6 +712,22 @@
     [
       "f4b1945d-c086-4022-b42d-24473d4868db",
       "relay_2-5"
+    ],
+    [
+      "f6906744-992e-4a45-a150-ed0c2d00eb53",
+      "IN1_HighFreq"
+    ],
+    [
+      "9bc7ee26-65fc-4cb9-a3c0-8fb5f8a94060",
+      "IN2_LowFreq"
+    ],
+    [
+      "bc85060c-12fd-4f03-9d08-e3885a2c1809",
+      "Direct"
+    ],
+    [
+      "26689bad-166f-44d2-9481-1fbb085ab28e",
+      "MCU"
     ]
   ],
   "text_variables": {},
