@@ -10,7 +10,7 @@ R9 N017 -3V 560R
 R10 7V N016 7.8K
 R11 N016 -3V 2.2K
 C3 N016 -3V 22uF
-R12 N013 VIN 10R
+R12 N013 VIN_INT 10R
 V2 VIN 0 0
 C5 VO1- 0 3pF
 C6 VO1+ 0 3pF
@@ -31,7 +31,7 @@ R19 N031 -3V 560R
 R20 7V N030 7.8K
 R21 N030 -3V 2.2K
 C11 N030 -3V 22µF
-R22 N027 VIN 10R
+R22 N027 VIN_INT 10R
 C12 VO2- 0 3pF
 C13 VO2+ 0 3pF
 X§U14 VO2+ VO2- 7V -3V OUT2 OPA161x
@@ -83,6 +83,7 @@ V4 -3V 0 -3V
 * 偏置电流有点大，这里R48,R53一定一定一定要比较严格的匹配，要不然中点误差会很大
 * 这里用普通铝电解就够了,记得加陶瓷，铝电解ESL大且电解液中电荷移动有时间
 * 为了降低两路之间失配的影响，都进行了隔直处理
+.lib ..\models\BAV199.lib
 .lib ..\models\BCM847.lib
 .lib ..\models\jfex140.lib
 .lib ..\models\OPA161x.LIB
@@ -93,6 +94,26 @@ Rfilt_7V 7V 7V_JFET 22R
 Cfilt_10u 7V_JFET 0 10uF
 Cfilt_100n 7V_JFET 0 100nF Lser=1nH
 Cfilt_10n 7V_JFET 0 10nF Lser=0.6nH
+* ============================================================================
+* INPUT DC-BLOCKING (4x 2.2uF 5mm Film) + PRECHARGE + SIGNAL RELAY + BAV199
+* ============================================================================
+R_pre VIN VIN_PRE 100R
+* RUN mode: short R_pre (comment out R_run_sw for PRECHARGE mode: +12V surge <= 120mA, 5tau=4.5ms)
+R_run_sw VIN VIN_PRE 0.05
+Cin1a VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1b VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1c VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1d VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin_hf1 VIN_PRE VIN_AC 100nF Rser=10m Lser=1nH
+Cin_hf2 VIN_PRE VIN_AC 10nF Rser=10m Lser=0.8nH
+Rbias_ac VIN_AC 0 1Meg
+* Signal relay (G6KU-2 equivalent): AC-coupled path active; swap to R_direct_sw for Direct/Ext-Cap mode
+R_relay VIN_AC VIN_INT 0.1
+* R_direct_sw VIN VIN_INT 0.1
+C_relay VIN_INT 0 2pF
+R_bleed VIN_INT 0 10Meg
+X§D_prot 0 0 VIN_INT BAV199
+
 * ============================================================================
 * NEW 3-BRANCH POST-STAGE (v6: Rd=1.5K, VG=0.88V, B2 2x OPA1612, B3 Buffered)
 * Post-stage ICs: 2x OPA1612 (U_B1+U_BUF, U_B2a+U_B2b) + 1x OPA843 (U_B3)

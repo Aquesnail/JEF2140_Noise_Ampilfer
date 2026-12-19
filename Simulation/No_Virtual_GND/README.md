@@ -1,13 +1,30 @@
-# 新方案 `v7`：`Rd=1.5K + VG=0.88V` + 双 `OPA1612` 级联 + `OPA1612` 缓冲 + `50 Ω` 输出匹配
+# 新方案 `v8`：`4×2.2 µF` 输入隔直 + 预充 + 继电器切换 + `BAV199` 钳位 + `50 Ω` 输出
 
-> **当前分支**：`sim/v7-real-loads`（已合入 `main`）  
+> **当前分支**：`sim/v8-input-ac-coupling`（已合入 `main`）  
 > **评估报告与曲线**：[docs/LNA_Evaluation_Report.md](docs/LNA_Evaluation_Report.md)  
 > **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → **`sim/v7-real-loads`**
+> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → **`sim/v8-input-ac-coupling`**
 
 ---
 
-## 本次迭代 (`v7`) 相对 `v6` 的改动
+## 本次迭代 (`v8`) 相对 `v7` 的改动
+1. **集成输入隔直、预充保护、继电器切换与 `BAV199` 钳位**（同步至 `.asc` 与全部三个 `.cir`）：
+   - **隔直电容阵**：`4 × 2.2 µF / 63 V`（`5 mm` 脚距薄膜电容，并联降低 ESL 与高度）`// 100 nF // 10 nF`（C0G/NP0），合计 `8.91 µF`。
+   - **预充/运行切换**：`R_pre = 100 Ω` 与 `R_run_sw` 并联；热插 `+12 V` 时断开 `R_run_sw` 仅走 `R_pre`，实测 `BAV199` 峰值浪涌仅 **`109.6 mA`**（远低于直流额定 `215 mA`）、`V(VIN_INT)` 峰值 **`1.021 V`**；稳态闭合 `R_run_sw` 实现零噪声代价。
+   - **偏置与继电器扩展口**：`Rbias_ac = 1 MΩ`（高通下限远低于后级 `3.3 Hz`），串接信号继电器等效 `R_relay = 0.1 Ω`（`G6KU-2`）+ `C_relay = 2 pF` + `R_bleed = 10 MΩ`；切换到 `R_direct_sw` 即可直通输入或接入后续**超大电容超低频级**。
+   - **输入钳位**：`X§D_prot 0 0 VIN_INT BAV199`（反并联对地钳位，引用 `..\models\BAV199.lib`）。
+2. **输入网络对比测试台归档**：[tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md](tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md)。
+
+## `v8` 实测验证摘要（LTspice 24.1.10，真实负载 `1 MΩ // 115 pF` & `50 Ω`）
+- **`.asc → .net` 收敛**：`1.856 s`（空载 `70.01 / 70.01 / 58.39 dB`；带真实负载 `OUT_100K`: `[3.29 Hz, 0.10 MHz]`、`OUT_1M`: `[5.21 Hz, 0.93 MHz]`、`OUT_10M`: **`52.37 dB`**, `[3.29 Hz, 13.08 MHz]`, `10 MHz = -0.07 dB`, `pk[100k–20M] = +0.16 dB`）。
+- **输入等效噪声 `e_n,in` (`nV/√Hz`, `R_s = 0 Ω`)**：
+  - `OUT_100K`：`1 Hz = 3.135` | **`10 Hz = 1.339`** | `100 Hz = 1.230` | **`100 kHz = 1.219`** | `1 MHz = 1.220` | `10 MHz = 1.238`
+  - `OUT_1M`：`1 Hz = 3.135` | **`10 Hz = 1.339`** | `100 Hz = 1.230` | **`100 kHz = 1.219`** | `1 MHz = 1.219` | `10 MHz = 1.238`
+  - `OUT_10M`：`1 Hz = 5.100` | **`10 Hz = 1.438`** | `100 Hz = 1.241` | **`100 kHz = 1.220`** | `1 MHz = 1.220` | `10 MHz = 1.239`
+- **输入等效噪声 (`R_s = 50 Ω`)**：`OUT_100K` `100 kHz = 1.522`；`OUT_10M` `100 kHz = 1.522` / `10 MHz = 1.541`。
+- **`+12 V` 热插拔预充浪涌（`R_run_sw` 断开，`R_pre = 100 Ω`，`R_src = 0.5 Ω`）**：`V_pk = 1.021 V`、`I_D_pk = 109.6 mA`、`V@1 ms = 0.957 V`、`V@5 ms = 0.756 V`、`V@10 ms = 0.676 V`。
+
+## 既有 (`v7`) 改动
 1. **`OUT_10M` 正式加入 `50 Ω` 源端匹配电阻**：`Rser_10M OUT_10M_AMP OUT_10M 50R`（同步至 `.asc` 与全部三个 `.cir`），接 `50 Ω` 频谱仪时增益 `52.37 dB`（`415×`）、`-3 dB` 带宽 `[3.3 Hz, 13.08 MHz]`、峰化 `+0.15 dB`、输出底噪 `-112.9 dBm/Hz`、`100 µV` 阶跃净过冲 `+9.5%`。
 2. **`OUT_100K` / `OUT_1M` 按高阻示波器 (`1 MΩ // 15–115 pF`) 验证**：`OUT_100K` `[3.3 Hz, 0.10 MHz]` 峰化 `-0.00 dB`；`OUT_1M` 在 `15 pF` 下 `1.00 MHz`（`115 pF` 同轴线为 `0.93 MHz`，`Clp_B2=820 pF` 可补回 `1.08 MHz`），阶跃过冲 `+0.03%`。
 3. **归档完整评估报告与曲线图**：保存 [docs/LNA_Evaluation_Report.md](docs/LNA_Evaluation_Report.md) 及 4 组实跑曲线图（`fig1`–`fig4`）。

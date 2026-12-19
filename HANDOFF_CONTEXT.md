@@ -1,21 +1,24 @@
 # JFE2140 超低噪声前置放大器 — 项目上下文与对话交接文档
 
 > **更新日期**：2026-12-20  
-> **当前基线分支**：`sim/v7-real-loads`（已合入 `main`）  
+> **当前基线分支**：`sim/v8-input-ac-coupling`（已合入 `main`）  
 > **用途**：跨电脑 / 跨会话快速恢复完整工程上下文。新对话只需读取本文件即可衔接全部仿真数据、设计决策与待办事项。
 
 ---
 
-## 0. 最新迭代 `v7` 速览（优先以此为准）
-- **仓库已重构**：共享模型库唯一目录为 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`；历史分支：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → **`sim/v7-real-loads`**。
-- **评估报告归档**：`Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md`（含 4 组实跑曲线图 `fig1`–`fig4`）。
-- **`v7` 核心参数**：前级 `Rd = 1.5 kΩ` (`R6/R7/R14/R17`)、`R39/R3 = 3.92 kΩ`、`R40/R4 = 6.19 kΩ`（`VG ≈ +0.88 V`, `VO1± = 4.06 V`, `Vds(U2) = 1.72 V`, `Vds(JF1) = 1.75 V`）；后级 **2 × `OPA1612` + 1 × `OPA843`**（`B1=OPA1612`, `B2=2×OPA1612 级联 10×8`, `B3=OPA1612 缓冲 + OPA843 21× + Rser_10M=50Ω`）。
-- **`v7` 真实负载实测结果**：
-  - `OUT_100K`（`1 MΩ // 15–115 pF`）：`70.00 dB`, `[3.3 Hz, 0.10 MHz]`, 峰化 `-0.00 dB`, `1 Hz = 2.001` / `10 Hz = 1.316` / `100 kHz = 1.218 nV/√Hz`
-  - `OUT_1M`（`1 MΩ // 15 pF`）：`70.01 dB`, `[5.2 Hz, 1.00 MHz]`, 峰化 `+0.00 dB`, 阶跃过冲 `+0.03%`, `1 Hz = 2.002` / `10 Hz = 1.316` / `100 kHz = 1.218 nV/√Hz`（`115 pF` 同轴线为 `0.93 MHz`，`Clp_B2=820 pF` 可补回 `1.08 MHz`）
-  - `OUT_10M`（`50 Ω → 50 Ω`）：`52.37 dB` (`415×`), `[3.3 Hz, 13.08 MHz]`, `10 MHz` 误差 `-0.07 dB`, 峰化 `+0.15 dB`, 阶跃净过冲 `+9.5%`, 匹配输出底噪 `-112.9 dBm/Hz`, `1 Hz = 4.492` / `10 Hz = 1.417` / `100 kHz–1 MHz = 1.219` / `10 MHz = 1.234 nV/√Hz`（开路/未端接 `58.39 dB`）
-  - 统一具名节点偏置文件 `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt`（`876/896` 节点，`.asc` 实测 `1.84 s` 收敛）。
-  - 详见 `Simulation/No_Virtual_GND/README.md`、`docs/LNA_Evaluation_Report.md` 及 `tests/psrr_jfet_mismatch/`、`tests/mmbfj309_mismatch/`。
+## 0. 最新迭代 `v8` 速览（优先以此为准）
+- **仓库已重构**：共享模型库唯一目录为 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`；历史分支：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → **`sim/v8-input-ac-coupling`**。
+- **评估报告归档**：`Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md`（含 4 组实跑曲线图 `fig1`–`fig4`）；输入网络对比报告：`Simulation/No_Virtual_GND/tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md`。
+- **`v8` 核心参数**：
+  - **输入级**：`R_pre = 100 Ω // R_run_sw` + `4 × 2.2 µF (5 mm 薄膜) // 100 nF // 10 nF` + `Rbias_ac = 1 MΩ` + 信号继电器 `R_relay = 0.1 Ω`（预留 `R_direct_sw` 切换直通/外接超大电容级）+ `C_relay = 2 pF` + `R_bleed = 10 MΩ` + `BAV199` 对地反并联钳位。
+  - **前级**：`Rd = 1.5 kΩ` (`R6/R7/R14/R17`)、`R39/R3 = 3.92 kΩ`、`R40/R4 = 6.19 kΩ`（`VG ≈ +0.88 V`, `VO1± = 4.06 V`, `Vds(U2) = 1.72 V`, `Vds(JF1) = 1.75 V`）。
+  - **后级**：**2 × `OPA1612` + 1 × `OPA843`**（`B1=OPA1612`, `B2=2×OPA1612 级联 10×8`, `B3=OPA1612 缓冲 + OPA843 21× + Rser_10M=50Ω`）。
+- **`v8` 真实负载实测结果**（`OUT_100K/1M -> 1 MΩ // 115 pF`，`OUT_10M -> 50 Ω`）：
+  - `OUT_100K`：`69.96 dB`, `[3.29 Hz, 0.10 MHz]`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219` / `10 MHz = 1.238 nV/√Hz`
+  - `OUT_1M`：`70.01 dB`, `[5.21 Hz, 0.93 MHz]`, `pk[100k-20M] = -0.06 dB`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219 nV/√Hz`
+  - `OUT_10M`：`52.37 dB` (`415×`), `[3.29 Hz, 13.08 MHz]`, `10 MHz = -0.07 dB`, `pk[100k-20M] = +0.16 dB`, `1 Hz = 5.100` / `10 Hz = 1.438` / `100 kHz = 1.220` / `10 MHz = 1.239 nV/√Hz`（空载 `58.39 dB`）
+  - **`+12 V` 热插拔预充浪涌**（`R_run_sw` 断开）：`V_pk = 1.021 V`、`I_D_pk = 109.6 mA`、`V@5 ms = 0.756 V`、`V@10 ms = 0.676 V`。
+  - 统一具名节点偏置文件 `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt`（`876/896` 节点，`.asc` 实测 `1.856 s` 收敛）。
 
 ---
 
