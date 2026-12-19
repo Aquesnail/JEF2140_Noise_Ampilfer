@@ -43,7 +43,7 @@
 .SUBCKT JFEx140 D G S VCH VCL
 *****************************************************************************
 .model DJFEx140 D Is=1e-12 Cjo=0.1pF Rs=190k BV=10
-.model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.2e-18 FC=0.5)
+.model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)
 *
 J_J1         D G S NJFEx140 
 D_D1         G D   DJFEx140
