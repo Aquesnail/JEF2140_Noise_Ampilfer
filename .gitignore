@@ -35,3 +35,5 @@ _autosave-*
 *.zip
 *.db
 !Simulation/archive/*.zip
+__pycache__/
+*.pyc

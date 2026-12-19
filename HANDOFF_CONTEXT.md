@@ -1,8 +1,20 @@
 # JFE2140 超低噪声前置放大器 — 项目上下文与对话交接文档
 
-> **生成日期**：2026-12-19  
-> **源会话 ID**：`e756df2f-3d33-4564-8f6e-e74b4eef06e5`  
+> **更新日期**：2026-12-20  
+> **当前基线分支**：`sim/v6-rd1k5-opa1612buf`（已合入 `main`）  
 > **用途**：跨电脑 / 跨会话快速恢复完整工程上下文。新对话只需读取本文件即可衔接全部仿真数据、设计决策与待办事项。
+
+---
+
+## 0. 最新迭代 `v6` 速览（优先以此为准）
+- **仓库已重构**：共享模型库唯一目录为 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`；历史分支：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → **`sim/v6-rd1k5-opa1612buf`**。
+- **`v6` 核心参数**：前级 `Rd = 1.5 kΩ` (`R6/R7/R14/R17`)、`R39/R3 = 3.92 kΩ`、`R40/R4 = 6.19 kΩ`（`VG ≈ +0.88 V`, `VO1± = 4.06 V`, `Vds(U2) = 1.72 V`, `Vds(JF1) = 1.75 V`）；后级 **2 × `OPA1612` + 1 × `OPA843`**（`B1=OPA1612`, `B2=2×OPA1612 级联 10×8`, `B3=OPA1612 缓冲 + OPA843 21×`）。
+- **`v6` 实测结果**：
+  - `OUT_100K`：`70.01 dB`, `[3.3 Hz, 0.10 MHz]`, `1 Hz = 2.001` / `10 Hz = 1.316` / `100 kHz = 1.218 nV/√Hz`
+  - `OUT_1M`：`70.01 dB`, `[5.2 Hz, 1.04 MHz]`, `1 Hz = 2.002` / `10 Hz = 1.316` / `100 kHz = 1.218 nV/√Hz`
+  - `OUT_10M`：`58.39 dB`, `[3.3 Hz, 13.59 MHz]`, 峰化 `+0.31 dB`, `1 Hz = 4.492` / `10 Hz = 1.417` / `100 kHz = 1.219 nV/√Hz`
+  - 统一具名节点偏置文件 `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt`（`876/896` 节点，`.asc` 实测 `1.845 s` 收敛）。
+  - 详见 `Simulation/No_Virtual_GND/README.md` 及 `tests/psrr_jfet_mismatch/`、`tests/mmbfj309_mismatch/`。
 
 ---
 
