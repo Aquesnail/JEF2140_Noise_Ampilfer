@@ -33,3 +33,5 @@ _autosave-*
 *.log
 *.plt
 *.zip
+*.db
+!Simulation/archive/*.zip
