@@ -1,12 +1,18 @@
-# 新方案 `v6`：`Rd=1.5K + VG=0.88V` + 双 `OPA1612` 级联 + `OPA1612` 缓冲隔离 `OPA843`
+# 新方案 `v7`：`Rd=1.5K + VG=0.88V` + 双 `OPA1612` 级联 + `OPA1612` 缓冲 + `50 Ω` 输出匹配
 
-> **当前分支**：`sim/v6-rd1k5-opa1612buf`（已合入 `main`）  
+> **当前分支**：`sim/v7-real-loads`（已合入 `main`）  
+> **评估报告与曲线**：[docs/LNA_Evaluation_Report.md](docs/LNA_Evaluation_Report.md)  
 > **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → **`sim/v6-rd1k5-opa1612buf`**
+> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → **`sim/v7-real-loads`**
 
 ---
 
-## 本次迭代 (`v6`) 相对 `v5` 的全部改动
+## 本次迭代 (`v7`) 相对 `v6` 的改动
+1. **`OUT_10M` 正式加入 `50 Ω` 源端匹配电阻**：`Rser_10M OUT_10M_AMP OUT_10M 50R`（同步至 `.asc` 与全部三个 `.cir`），接 `50 Ω` 频谱仪时增益 `52.37 dB`（`415×`）、`-3 dB` 带宽 `[3.3 Hz, 13.08 MHz]`、峰化 `+0.15 dB`、输出底噪 `-112.9 dBm/Hz`、`100 µV` 阶跃净过冲 `+9.5%`。
+2. **`OUT_100K` / `OUT_1M` 按高阻示波器 (`1 MΩ // 15–115 pF`) 验证**：`OUT_100K` `[3.3 Hz, 0.10 MHz]` 峰化 `-0.00 dB`；`OUT_1M` 在 `15 pF` 下 `1.00 MHz`（`115 pF` 同轴线为 `0.93 MHz`，`Clp_B2=820 pF` 可补回 `1.08 MHz`），阶跃过冲 `+0.03%`。
+3. **归档完整评估报告与曲线图**：保存 [docs/LNA_Evaluation_Report.md](docs/LNA_Evaluation_Report.md) 及 4 组实跑曲线图（`fig1`–`fig4`）。
+
+## 既有 (`v6`) 核心架构改动
 1. **前级平衡 Cascode 裕量（消除 `MMBFJ309` 失配坍塌与 `10 MHz` 峰化）**：
    - `R6 / R7 / R14 / R17` (`Rd`)：`1.8 kΩ` → **`1.5 kΩ`**（`VO1±` 从 `3.48 V` 抬至 `4.06 V`）
    - `R39 / R3`：`3.55 kΩ` → **`3.92 kΩ`**；`R40 / R4`：`6.45 kΩ` → **`6.19 kΩ`**（Cascode 栅偏置 `VG ≈ +0.88 V`）
@@ -20,10 +26,11 @@
 ---
 
 ## 文件说明
-- `New_3Branch_100k_1M_10M.asc`：可在 LTspice GUI 直接打开运行的 `v6` 原理图（首次打开前需在 `Settings → Search Paths` 添加 `Simulation/models`）。
-- `New_3Branch_100k_1M_10M.cir`：`v6` 主网表。
-- `New_3Branch_with_7V_RC_Filter.cir`：在 `v6` 基础上于 `+7V` JFET 漏极支路增加 `22 Ω + 10 µF // 100 nF // 10 nF` RC 退耦的对比版。
+- `New_3Branch_100k_1M_10M.asc`：可在 LTspice GUI 直接打开运行的 `v7` 原理图（首次打开前需在 `Settings → Search Paths` 添加 `Simulation/models`）。
+- `New_3Branch_100k_1M_10M.cir`：`v7` 主网表（含 `Rser_10M = 50R`）。
+- `New_3Branch_with_7V_RC_Filter.cir`：在 `v7` 基础上于 `+7V` JFET 漏极支路增加 `22 Ω + 10 µF // 100 nF // 10 nF` RC 退耦的对比版。
 - `New_3Branch_Noise_Breakdown.cir`：噪声拆解网表（默认输出 `OUT_10M`）。
+- `docs/LNA_Evaluation_Report.md` 及 `fig1`–`fig4`：完整评估报告与实跑曲线图。
 - `3V_VGND_3Branch_bias_named.txt`：`v6` 专用具名节点直流工作点偏置文件（`.asc` 实测 `1.845 s` 收敛）。
 - `3V_VGND_JFET_FILTER_BJT.txt`：保留的 `v5` 旧偏置文件，供 `tests/` 下历史对比脚本复用。
 - `tests/psrr_jfet_mismatch/`、`tests/mmbfj309_mismatch/`：`v5` 基线失配敏感度扫描脚本与数据报告。
