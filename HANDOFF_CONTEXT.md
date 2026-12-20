@@ -1,16 +1,16 @@
-# JFE2140 超低噪声前置放大器 — 跨电脑交接文档（`v11` 封版基线）
+# JFE2140 超低噪声前置放大器 — 跨电脑交接文档（`v12` 封版基线）
 
 > **更新日期**：2026-12-20  
-> **当前分支 / 标签**：`main`（封版标签 **`sim-v11-signoff`**）  
-> **当前里程碑**：`v11` 仿真正式封版——完成 `4S (2S+2S)` 双域供电（`±6.0 V FE + ±5.0 V Post`）、两级输入钳位（`2.2 Ω + S1M + BAV199`，额定 **`12 V` 全工况 + `24 V` 偶发裕量**）、移除假占位电容 `C10/C16 (2 pF)`、重调密勒补偿 `C2/C14 = 3.9 pF`（`C55/C56 = 10 pF`），并通过 Tian 稳定性、压力矩阵、`M1/M2/M3` 工艺角、噪声、四轨 PSRR、大信号及 `.cir/.asc` 精确一致性校验。  
-> **用途**：在新电脑拉取仓库后先读本文件与 [V11_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md)，即可无缝衔接全部参数、实测数据与 KiCad 同步清单。
+> **当前分支 / 标签**：`main`（封版标签 **`sim-v12-signoff`**）  
+> **当前里程碑**：`v12` 仿真正式封版——在 `v11` 基础上合入 4 项审查加固（`2×2.2 µF` 法拉 `CL23B 63V`、`Rbias_ac=220 kΩ`、`R_iso_in=4.7 Ω`、`R_in_b1/b2/buf=470 Ω`），并通过 `.cir/.asc` 精确一致校验、自包含全量 Signoff（含无 `.loadbias` 上/掉电灌流 `≤ 6.16 mA`）。  
+> **用途**：在新电脑拉取仓库后先读本文件与 [V12_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V12_Freeze_Report.md)，即可无缝衔接全部参数、实测数据与 KiCad 同步清单。
 
 ---
 
 ## 0. 快速恢复指南
 - **唯一共享模型库**：`<仓库根目录>\Simulation\models`（在 LTspice GUI `Settings → Search Paths` 中同时填入 Symbol 与 Library 搜索路径）。
 - **批处理命令**：无头运行务必加 `-b`；`.cir` 使用 **UTF-8**（保留 `X§`），`.asc` 使用 **UTF-16-LE（无 BOM）** 且单位写 ASCII `u`。
-- **关键标签/分支**：`sim-v11-signoff`（当前 `main` 封版基线）、`sim-v10-dual-rail`、`sim-v9-signoff`、`sim-v8-baseline`、`backup-pre-reorg-20261219`。
+- **关键标签/分支**：`sim-v12-signoff`（当前 `main` 封版基线）、`sim-v11-signoff`、`sim-v10-dual-rail`、`sim-v9-signoff`、`sim-v8-baseline`。
 - **`.gitignore`**：已忽略 `*.raw`、`*.op.raw`、`*.log`、`*.plt`、`*.db`、`*.net`、`__pycache__/`、`*.pyc`。
 
 ---
@@ -27,7 +27,10 @@
 | `Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt` | **`v10/v11` 具名节点偏置文件** |
 | `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt` | `v9` 历史偏置文件 |
 | `Simulation/No_Virtual_GND/README.md` | `v11` 改动与实测摘要 |
-| `Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md` | **`v11` 封版与进度总报告（含已否决路径与 KiCad 核对清单）** |
+| `Simulation/No_Virtual_GND/docs/V12_Freeze_Report.md` | **`v12` 封版总报告（首选入口，含 `v11→v12` 变化与 KiCad 清单）** |
+| `Simulation/No_Virtual_GND/tests/audit_v12/AUDIT_V12_RESULTS.md` | `v12` 前置核查（`#2` 输入盲区 + `#3` 上电斜坡/灌流） |
+| `Simulation/No_Virtual_GND/tests/signoff_v12/SIGNOFF_V12_RESULTS.md` | `v12` 自包含全量 Signoff 报告 |
+| `Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md` | `v11` 历史封版报告 |
 | `Simulation/No_Virtual_GND/tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md` | `v11` 两级输入钳位 5 方案对比报告 |
 | `Simulation/No_Virtual_GND/tests/comp_v11/COMP_V11_RESULTS.md` | **`v11` 补偿重调、Tian 稳定性与全量 Signoff 报告** |
 | `Simulation/No_Virtual_GND/tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md` | `v10` 双域供电全套 6 组验证报告 |

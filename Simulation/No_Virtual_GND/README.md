@@ -1,14 +1,12 @@
-# 新方案 `v11`（封版）：`±6.0 V FE + ±5.0 V Post` + `2.2 Ω + S1M + BAV199` + 去 `C10/C16` 重调补偿
+# 新方案 `v12`（封版）：`±6.0 V FE + ±5.0 V Post` + `2×2.2 µF` + `Rbias=220k` + `2.2Ω/S1M/4.7Ω/BAV199` + `R_in_post=470Ω`
 
-> **当前分支**：`main`（封版标签 **`sim-v11-signoff`**）  
-> **额定输入保护范围**：`12 V` 全工况可靠防护（含 `RUN` 态掉电反冲）+ `24 V` 偶发热插拔裕量（`R_lim_in` 用 1206，`R_run_sw` 用 `G6KU-2` 双触点并联，`Cin` 用 50/63 V 薄膜 + 50 V C0G）  
-> **`v11` 封版与进度总报告**：[docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md)  
-> **`v11` 两级输入钳位对比报告**：[tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md](tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md)  
-> **`v11` 补偿重调与 Tian 稳定性报告**：[tests/comp_v11/COMP_V11_RESULTS.md](tests/comp_v11/COMP_V11_RESULTS.md)  
-> **`v10` 双域供电验证报告**：[tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md)  
-> **`v8/v9` 终检验收报告**：[tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
-> **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史演进**：`v1–v5` → `v6` → `v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → **`v11` (`sim-v11-signoff`)**
+> **当前分支**：`main`（封版标签 **`sim-v12-signoff`**）  
+> **额定输入保护范围**：`12 V` 全工况可靠防护（含关机态/`RUN` 态掉电反冲与 `S1M` 正向恢复滞后）+ `24 V` 偶发裕量（`R_lim_in` 用 1206 抗浪涌，`R_relay` 用常开 `G6KU-2` 且开机延时 `≥ 100 ms` 再吸合）  
+> **`v12` 封版总报告**：[docs/V12_Freeze_Report.md](docs/V12_Freeze_Report.md)  
+> **`v12` 前置盲区核查**：[tests/audit_v12/AUDIT_V12_RESULTS.md](tests/audit_v12/AUDIT_V12_RESULTS.md)  
+> **`v12` 自包含全量 Signoff**：[tests/signoff_v12/SIGNOFF_V12_RESULTS.md](tests/signoff_v12/SIGNOFF_V12_RESULTS.md)  
+> **历史封版**：[docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md) | [tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md) | [tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
+> **历史演进**：`v1–v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → `v11` (`sim-v11-signoff`) → **`v12` (`sim-v12-signoff`)**
 
 ---
 
