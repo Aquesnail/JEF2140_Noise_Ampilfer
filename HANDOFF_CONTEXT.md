@@ -1,24 +1,30 @@
 # JFE2140 超低噪声前置放大器 — 项目上下文与对话交接文档
 
 > **更新日期**：2026-12-20  
-> **当前基线分支**：`sim/v8-input-ac-coupling`（已合入 `main`）  
+> **当前基线分支**：`sim/v9-signoff`（已合入 `main`，标签 `sim-v9-signoff`；**仿真侧已正式封版**）  
 > **用途**：跨电脑 / 跨会话快速恢复完整工程上下文。新对话只需读取本文件即可衔接全部仿真数据、设计决策与待办事项。
 
 ---
 
-## 0. 最新迭代 `v8` 速览（优先以此为准）
-- **仓库已重构**：共享模型库唯一目录为 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`；历史分支：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → **`sim/v8-input-ac-coupling`**。
-- **评估报告归档**：`Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md`（含 4 组实跑曲线图 `fig1`–`fig4`）；输入网络对比报告：`Simulation/No_Virtual_GND/tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md`。
-- **`v8` 核心参数**：
-  - **输入级**：`R_pre = 100 Ω // R_run_sw` + `4 × 2.2 µF (5 mm 薄膜) // 100 nF // 10 nF` + `Rbias_ac = 1 MΩ` + 信号继电器 `R_relay = 0.1 Ω`（预留 `R_direct_sw` 切换直通/外接超大电容级）+ `C_relay = 2 pF` + `R_bleed = 10 MΩ` + `BAV199` 对地反并联钳位。
-  - **前级**：`Rd = 1.5 kΩ` (`R6/R7/R14/R17`)、`R39/R3 = 3.92 kΩ`、`R40/R4 = 6.19 kΩ`（`VG ≈ +0.88 V`, `VO1± = 4.06 V`, `Vds(U2) = 1.72 V`, `Vds(JF1) = 1.75 V`）。
-  - **后级**：**2 × `OPA1612` + 1 × `OPA843`**（`B1=OPA1612`, `B2=2×OPA1612 级联 10×8`, `B3=OPA1612 缓冲 + OPA843 21× + Rser_10M=50Ω`）。
-- **`v8` 真实负载实测结果**（`OUT_100K/1M -> 1 MΩ // 115 pF`，`OUT_10M -> 50 Ω`）：
-  - `OUT_100K`：`69.96 dB`, `[3.29 Hz, 0.10 MHz]`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219` / `10 MHz = 1.238 nV/√Hz`
-  - `OUT_1M`：`70.01 dB`, `[5.21 Hz, 0.93 MHz]`, `pk[100k-20M] = -0.06 dB`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219 nV/√Hz`
-  - `OUT_10M`：`52.37 dB` (`415×`), `[3.29 Hz, 13.08 MHz]`, `10 MHz = -0.07 dB`, `pk[100k-20M] = +0.16 dB`, `1 Hz = 5.100` / `10 Hz = 1.438` / `100 kHz = 1.220` / `10 MHz = 1.239 nV/√Hz`（空载 `58.39 dB`）
-  - **`+12 V` 热插拔预充浪涌**（`R_run_sw` 断开）：`V_pk = 1.021 V`、`I_D_pk = 109.6 mA`、`V@5 ms = 0.756 V`、`V@10 ms = 0.676 V`。
-  - 统一具名节点偏置文件 `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt`（`876/896` 节点，`.asc` 实测 `1.856 s` 收敛）。
+## 0. 最新封版 `v9` 速览（优先以此为准）
+- **仓库已重构**：共享模型库唯一目录为 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`；历史分支：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → `sim/v8-input-ac-coupling` (`sim-v8-baseline`) → **`sim/v9-signoff`** (`sim-v9-signoff`)。
+- **报告归档**：
+  - 终检签收报告：`Simulation/No_Virtual_GND/tests/signoff_v8/SIGNOFF_V8_RESULTS.md`（过载恢复、PCB `0.5 pF` 不对称 + 失配角、`0–55 °C` 温漂、`OUT_10M` `50 Ω / 115 pF` 阶跃，全部 PASS）
+  - 评估报告与曲线：`Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md`（`fig1`–`fig4`）；输入网络对比报告：`Simulation/No_Virtual_GND/tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md`。
+- **`v9` 核心配置**：
+  - **`+7V` 漏极 RC 退耦**：`Rfilt_7V = 22 Ω` + `10 µF (Rser=20 mΩ) // 100 nF (Rser=20 mΩ, Lser=1 nH) // 10 nF (Rser=20 mΩ, Lser=0.6 nH)`，统一供电 `7V_JFET` 至 `R6/R7/R14/R17` 与 `U2/U3/U6/U7` `VCH`（`V(7V_JFET) = 6.8277 V`）。
+  - **输入级**：`R_pre = 100 Ω // R_run_sw` + `4 × 2.2 µF (5 mm 薄膜) // 100 nF // 10 nF` + `Rbias_ac = 1 MΩ`（实板建议并联复位按键 + `1 kΩ` 用于过载/热插拔快速泄放）+ 信号继电器 `R_relay = 0.1 Ω`（预留 `R_direct_sw` 切换直通/外接超大电容级）+ `C_relay = 2 pF` + `R_bleed = 10 MΩ` + `BAV199` 对地反并联钳位。
+  - **前级**：`Rd = 1.5 kΩ` (`R6/R7/R14/R17`)、`R39/R3 = 3.92 kΩ`、`R40/R4 = 6.19 kΩ`（`VG = 0.8773 V`, `Vds(U2) = 1.7188 V`, `Vds(JF1) = 1.5799 V`, `OUT1 = +0.0012 V`）。
+  - **后级**：**2 × `OPA1612` + 1 × `OPA843`**（`B1=OPA1612`, `B2=2×OPA1612 级联 10×8`, `B3=OPA1612 缓冲 + OPA843 21× + Rser_10M=50Ω`）；`Cg_B*` 修正为真实 ESR（`470 µF: 50 mΩ`, `100 nF: 20 mΩ`）。
+- **`v9` 真实负载实测结果**（`OUT_100K/1M -> 1 MΩ // 115 pF`，`OUT_10M -> 50 Ω`）：
+  - `OUT_100K`：`70.00 dB`, `[3.38 Hz, 97.8 kHz]`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219` / `10 MHz = 1.238 nV/√Hz`
+  - `OUT_1M`：`70.00 dB`, `[5.21 Hz, 0.898 MHz]`, `pk[100k-20M] = -0.06 dB`, `1 Hz = 3.135` / `10 Hz = 1.339` / `100 kHz = 1.219` / `10 MHz = 1.238 nV/√Hz`
+  - `OUT_10M`：`52.37 dB` (`415×`), `[3.38 Hz, 12.92 MHz]`, `10 MHz = -0.06 dB`, `pk[100k-20M] = +0.17 dB`, `1 Hz = 5.100` / `10 Hz = 1.438` / `100 kHz = 1.220` / `10 MHz = 1.239 nV/√Hz`（空载 `58.39 dB`）
+  - **`PSRR+` (`OUT_10M`)**：`100 Hz: 118.5` | `1 kHz: 111.9` | `10 kHz: 95.3` | `100 kHz: 75.4` | `1 MHz: 55.4` | `10 MHz: 34.3 dB`
+  - **`OUT_10M` 阶跃 (`100 µV`, `1 ns`)**：`50 Ω` 过冲 `+9.8%`（`tr=30.0 ns`，尾部 `[1.8–2.4 µs]` p2p `0.0504 mV`）；误接 `1 MΩ // 115 pF` 过冲 `+10.6%`（`tr=30.0 ns`）
+  - **`+12 V` 热插拔预充浪涌**（`v8` 测得，`R_run_sw` 断开）：`V_pk = 1.021 V`、`I_D_pk = 109.6 mA`、`V@5 ms = 0.756 V`、`V@10 ms = 0.676 V`
+  - 统一具名节点偏置文件 `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt`（`880/900` 节点，`.asc → .net` 实测 `4.839 s` 收敛）。
+- **下一步**：仿真侧已全部闭环签收；待进入 KiCad 阶段同步原理图与 4 层 PCB 布局。
 
 ---
 

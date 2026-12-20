@@ -1,14 +1,47 @@
-# 新方案 `v8`：`4×2.2 µF` 输入隔直 + 预充 + 继电器切换 + `BAV199` 钳位 + `50 Ω` 输出
+# 新方案 `v9`（仿真封版）：`+7V` `22 Ω` RC 退耦 + 真实 `Cg_B` ESR + `4×2.2 µF` 输入隔直 + `50 Ω` 输出
 
-> **当前分支**：`sim/v8-input-ac-coupling`（已合入 `main`）  
+> **当前分支**：`sim/v9-signoff`（已合入 `main`，标签 `sim-v9-signoff`）  
+> **终检验收报告**：[tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
 > **评估报告与曲线**：[docs/LNA_Evaluation_Report.md](docs/LNA_Evaluation_Report.md)  
 > **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → **`sim/v8-input-ac-coupling`**
+> **历史分支索引**：`backup/pre-reorg-20261219` → `sim/v1-supply-change` → `sim/v2-no-out4` → `sim/v3-low-id-high-rd` → `sim/v4-psrr-measure` → `sim/v5-3branch` → `sim/v6-rd1k5-opa1612buf` → `sim/v7-real-loads` → `sim/v8-input-ac-coupling` (`sim-v8-baseline`) → **`sim/v9-signoff`** (`sim-v9-signoff`)
 
 ---
 
-## 本次迭代 (`v8`) 相对 `v7` 的改动
-1. **集成输入隔直、预充保护、继电器切换与 `BAV199` 钳位**（同步至 `.asc` 与全部三个 `.cir`）：
+## 本次封版迭代 (`v9`) 相对 `v8` 的改动
+1. **合入 `+7V` JFET 漏极 RC 退耦网络**（同步至 `.asc` 与全部三个 `.cir`，`R6/R7/R14/R17` 与 `U2/U3/U6/U7` 的 `VCH` 统一接入 `7V_JFET`）：
+   - `Rfilt_7V = 22 Ω` + `Cfilt_10u (10 µF, Rser=20 mΩ)` // `Cfilt_100n (100 nF, Rser=20 mΩ, Lser=1 nH)` // `Cfilt_10n (10 nF, Rser=20 mΩ, Lser=0.6 nH)`。
+   - 仅产生 `0.172 V` 压降（`V(7V_JFET) = 6.8277 V`），即可将 `PSRR+` 在 `10 kHz–1 MHz` 提升约 **`+8 dB`**、在 `10 MHz` 提升 **`+4.1 dB`**。
+2. **修正后级 `Cg_B*` 退耦电容 ESR 为真实器件值**（消除 `3.12 MHz / Q≈127` 仿真高 Q 反谐振振铃）：
+   - `Cg_B1 / Cg_B2a / Cg_B2b / Cg_B3`：`470 µF, Rser=0.004 Ω → 50 mΩ, Lser=25 nH`
+   - `Cg_B1c / Cg_B2ac / Cg_B2bc / Cg_B3c`：`100 nF, Rser=0 → 20 mΩ, Lser=1 nH`
+   - `OUT_10M` `100 µV` 阶跃尾部 `[1.8–2.4 µs]` 振铃从 `0.3047 mV` 降至 **`0.0504 mV`**（下降 `6×`），过冲降至 **`+9.8%`**（`50 Ω` 匹配）/ **`+10.6%`**（误接 `1 MΩ // 115 pF`）。
+3. **刷新 `v9` 具名节点偏置文件**：[3V_VGND_3Branch_bias_named.txt](3V_VGND_3Branch_bias_named.txt)（`880 / 900` 节点，含 `V(7v_jfet) = 6.8277 V`），`.asc → .net` 实测 `4.839 s` 收敛。
+
+## `v9` 实测封版指标（LTspice 24.1.10，真实负载 `1 MΩ // 115 pF` & `50 Ω`）
+- **`.asc → .net` 端到端 AC（空载）**：`gain_100k = 70.00 dB`、`gain_1m = 70.00 dB`、`gain_10m = 58.39 dB`（`4.839 s`，`rc=0`）。
+- **直流工作点（`.op`）**：`7V_JFET = 6.8277 V`、`VG = 0.8773 V`、`Vds(U2) = 1.7188 V`、`Vds(JF1) = 1.5799 V`、`OUT1 = +0.0012 V`、`OUT_10M = +0.0209 V`。
+- **幅频响应（真实负载）**：
+  - `OUT_100K`：`70.00 dB`，`[3.38 Hz, 97.8 kHz]`，`pk[100k–20M] = -3.21 dB`
+  - `OUT_1M`：`70.00 dB`，`[5.21 Hz, 0.898 MHz]`，`pk[100k–20M] = -0.06 dB`
+  - `OUT_10M`：**`52.37 dB`**，`[3.38 Hz, 12.92 MHz]`，`10 MHz = -0.06 dB`，`pk[100k–20M] = +0.17 dB`
+- **输入等效噪声 `e_n,in` (`nV/√Hz`, `R_s = 0 Ω`)**：
+  - `OUT_100K`：`1 Hz = 3.135` | **`10 Hz = 1.339`** | `100 Hz = 1.230` | `1 kHz = 1.220` | **`100 kHz = 1.219`** | `1 MHz = 1.220` | `10 MHz = 1.238`
+  - `OUT_1M`：`1 Hz = 3.135` | **`10 Hz = 1.339`** | `100 Hz = 1.230` | `1 kHz = 1.220` | **`100 kHz = 1.219`** | `1 MHz = 1.219` | `10 MHz = 1.238`
+  - `OUT_10M`：`1 Hz = 5.100` | **`10 Hz = 1.438`** | `100 Hz = 1.241` | `1 kHz = 1.222` | **`100 kHz = 1.220`** | `1 MHz = 1.220` | `10 MHz = 1.239`
+- **输入参考 `PSRR+`（`v9` 含 `22 Ω` RC 退耦，`dB`）**：
+  - `OUT_100K`：`100 Hz: 127.3` | `1 kHz: 111.0` | `10 kHz: 95.4` | `100 kHz: 78.5` | `1 MHz: 77.7` | `10 MHz: 97.2`
+  - `OUT_10M`：`100 Hz: 118.5` | `1 kHz: 111.9` | **`10 kHz: 95.3`** | **`100 kHz: 75.4`** | **`1 MHz: 55.4`** | **`10 MHz: 34.3`**
+- **`OUT_10M` 小信号 `100 µV` 阶跃（`1 ns` 上升）**：
+  - `50 Ω` 匹配：过冲 **`+9.8%`**，`t_r = 30.0 ns`，尾部 `[1.8–2.4 µs]` p2p **`0.0504 mV`**
+  - 误接 `1 MΩ // 115 pF`：过冲 **`+10.6%`**，`t_r = 30.0 ns`，尾部 `[1.8–2.4 µs]` p2p **`0.1016 mV`**
+- **`New_3Branch_Noise_Breakdown.cir` 冒烟**：`rc=0`，`e_n,in @ 100 kHz = 1.22 nV/√Hz`。
+- **三组终检（过载恢复 / PCB `0.5 pF` 不对称 + 失配 / `0–55 °C` 温漂 / `115 pF` 阶跃）**：全部 PASS，详见 [tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)。
+
+---
+
+## 既有 (`v8`) 改动
+1. **集成输入隔直、预充保护、继电器切换与 `BAV199` 钳位**：
    - **隔直电容阵**：`4 × 2.2 µF / 63 V`（`5 mm` 脚距薄膜电容，并联降低 ESL 与高度）`// 100 nF // 10 nF`（C0G/NP0），合计 `8.91 µF`。
    - **预充/运行切换**：`R_pre = 100 Ω` 与 `R_run_sw` 并联；热插 `+12 V` 时断开 `R_run_sw` 仅走 `R_pre`，实测 `BAV199` 峰值浪涌仅 **`109.6 mA`**（远低于直流额定 `215 mA`）、`V(VIN_INT)` 峰值 **`1.021 V`**；稳态闭合 `R_run_sw` 实现零噪声代价。
    - **偏置与继电器扩展口**：`Rbias_ac = 1 MΩ`（高通下限远低于后级 `3.3 Hz`），串接信号继电器等效 `R_relay = 0.1 Ω`（`G6KU-2`）+ `C_relay = 2 pF` + `R_bleed = 10 MΩ`；切换到 `R_direct_sw` 即可直通输入或接入后续**超大电容超低频级**。
@@ -43,14 +76,14 @@
 ---
 
 ## 文件说明
-- `New_3Branch_100k_1M_10M.asc`：可在 LTspice GUI 直接打开运行的 `v7` 原理图（首次打开前需在 `Settings → Search Paths` 添加 `Simulation/models`）。
-- `New_3Branch_100k_1M_10M.cir`：`v7` 主网表（含 `Rser_10M = 50R`）。
-- `New_3Branch_with_7V_RC_Filter.cir`：在 `v7` 基础上于 `+7V` JFET 漏极支路增加 `22 Ω + 10 µF // 100 nF // 10 nF` RC 退耦的对比版。
-- `New_3Branch_Noise_Breakdown.cir`：噪声拆解网表（默认输出 `OUT_10M`）。
+- `New_3Branch_100k_1M_10M.asc`：可在 LTspice GUI 直接打开运行的 `v9` 封版原理图（首次打开前需在 `Settings → Search Paths` 添加 `Simulation/models`）。
+- `New_3Branch_100k_1M_10M.cir`：`v9` 主网表（含 `+7V` `22 Ω` RC 退耦、真实 `Cg_B` ESR、输入隔直+预充+继电器+`BAV199`、`Rser_10M = 50R`）。
+- `New_3Branch_with_7V_RC_Filter.cir`：`v9` 专用 `+7V` `PSRR+` AC 测试网表（`V3=7V AC 1, V2=0`）。
+- `New_3Branch_Noise_Breakdown.cir`：`v9` 噪声拆解网表（默认输出 `OUT_10M`）。
 - `docs/LNA_Evaluation_Report.md` 及 `fig1`–`fig4`：完整评估报告与实跑曲线图。
-- `3V_VGND_3Branch_bias_named.txt`：`v6` 专用具名节点直流工作点偏置文件（`.asc` 实测 `1.845 s` 收敛）。
+- `3V_VGND_3Branch_bias_named.txt`：`v9` 专用具名节点直流工作点偏置文件（`880/900` 节点，`.asc → .net` 实测 `4.839 s` 收敛）。
 - `3V_VGND_JFET_FILTER_BJT.txt`：保留的 `v5` 旧偏置文件，供 `tests/` 下历史对比脚本复用。
-- `tests/psrr_jfet_mismatch/`、`tests/mmbfj309_mismatch/`：`v5` 基线失配敏感度扫描脚本与数据报告。
+- `tests/signoff_v8/`、`tests/input_ac_coupling/`、`tests/psrr_jfet_mismatch/`、`tests/mmbfj309_mismatch/`：终检验收、输入网络对比及失配敏感度扫描脚本与数据报告。
 
 ---
 

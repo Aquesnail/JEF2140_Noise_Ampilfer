@@ -1,9 +1,9 @@
-* JFE2140 Composite Front-End (v8: Rd=1.5K, VG=0.88V, 4x2.2uF AC-In + Relay + BAV199, 50R OUT_10M) + 3-Branch Post-Stage
+* JFE2140 Composite Front-End (v9: Rd=1.5K, VG=0.88V, +7V 22R RC Decoupling, 4x2.2uF AC-In + Relay + BAV199, 50R OUT_10M, Realistic Cg ESR) + 3-Branch Post-Stage
 V1 +10V 0 10V
-X§U2 N011 N013 N015 7V -3V JFEx140
-X§U3 N012 N014 N015 7V -3V JFEx140
-R6 7V VO1- 1.5K
-R7 7V VO1+ 1.5K
+X§U2 N011 N013 N015 7V_JFET -3V JFEx140
+X§U3 N012 N014 N015 7V_JFET -3V JFEx140
+R6 7V_JFET VO1- 1.5K
+R7 7V_JFET VO1+ 1.5K
 X§U4 N015 N019 N017 BCM847DS
 R8 N019 N018 10R
 R9 N017 -3V 560R
@@ -21,10 +21,10 @@ R2 OUT1 N014 390R
 C§1pF OUT1 N014 10pF
 X§U1 N016 N017 7V -3V N018 OPA161x
 C10 VO1+ OUT1 2pF
-X§U6 N025 N027 N029 7V -3V JFEx140
-X§U7 N026 N028 N029 7V -3V JFEx140
-R14 7V VO2- 1.5K
-R17 7V VO2+ 1.5K
+X§U6 N025 N027 N029 7V_JFET -3V JFEx140
+X§U7 N026 N028 N029 7V_JFET -3V JFEx140
+R14 7V_JFET VO2- 1.5K
+R17 7V_JFET VO2+ 1.5K
 X§U11 N029 N033 N031 BCM847DS
 R18 N033 N032 10R
 R19 N031 -3V 560R
@@ -88,6 +88,11 @@ V4 -3V 0 -3V
 .lib ..\models\jfex140.lib
 .lib ..\models\OPA161x.LIB
 .lib ..\models\OPA843_LT2410.lib
+* --- +7V JFET Drain RC Decoupling (v9: 22R + 10uF//100nF//10nF, +8.5dB PSRR+) ---
+Rfilt_7V 7V 7V_JFET 22R
+Cfilt_10u 7V_JFET 0 10uF Rser=20m
+Cfilt_100n 7V_JFET 0 100nF Rser=20m Lser=1nH
+Cfilt_10n 7V_JFET 0 10nF Rser=20m Lser=0.6nH
 * ============================================================================
 * INPUT DC-BLOCKING (4x 2.2uF 5mm Film) + PRECHARGE + SIGNAL RELAY + BAV199
 * ============================================================================
@@ -128,8 +133,8 @@ Rsum_gnd VSUM 0 10K
 X§U_B1 VSUM B1_FB 7V -3V B1_AMP OPA161x
 Rf_B1 B1_AMP B1_FB 7.9K
 Rg_B1 B1_FB B1_CG 100R
-Cg_B1 B1_CG 0 470uF Rser=0.004 Lser=25nH
-Cg_B1c B1_CG 0 100nF Lser=1nH
+Cg_B1 B1_CG 0 470uF Rser=50m Lser=25nH
+Cg_B1c B1_CG 0 100nF Rser=20m Lser=1nH
 Rlp_B1 B1_AMP OUT_100K 160R
 Clp_B1 OUT_100K 0 10nF
 
@@ -137,14 +142,14 @@ Clp_B1 OUT_100K 0 10nF
 X§U_B2a VSUM B2a_FB 7V -3V B2a_OUT OPA161x
 Rf_B2a B2a_OUT B2a_FB 900R
 Rg_B2a B2a_FB B2a_CG 100R
-Cg_B2a B2a_CG 0 470uF Rser=0.004 Lser=25nH
-Cg_B2ac B2a_CG 0 100nF Lser=1nH
+Cg_B2a B2a_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2ac B2a_CG 0 100nF Rser=20m Lser=1nH
 
 X§U_B2b B2a_OUT B2b_FB 7V -3V B2b_OUT OPA161x
 Rf_B2b B2b_OUT B2b_FB 700R
 Rg_B2b B2b_FB B2b_CG 100R
-Cg_B2b B2b_CG 0 470uF Rser=0.004 Lser=25nH
-Cg_B2bc B2b_CG 0 100nF Lser=1nH
+Cg_B2b B2b_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2bc B2b_CG 0 100nF Rser=20m Lser=1nH
 
 Rlp_B2 B2b_OUT OUT_1M 160R
 Clp_B2 OUT_1M 0 1nF
@@ -154,8 +159,8 @@ X§U_BUF VSUM BUF_OUT 7V -3V BUF_OUT OPA161x
 X§U_B3 BUF_OUT B3_FB 7V -3V OUT_10M_AMP OPA843
 Rf_B3 OUT_10M_AMP B3_FB 2K
 Rg_B3 B3_FB B3_CG 100R
-Cg_B3 B3_CG 0 470uF Rser=0.004 Lser=25nH
-Cg_B3c B3_CG 0 100nF Lser=1nH
+Cg_B3 B3_CG 0 470uF Rser=50m Lser=25nH
+Cg_B3c B3_CG 0 100nF Rser=20m Lser=1nH
 Rser_10M OUT_10M_AMP OUT_10M 50R
 * Intended loads: OUT_100K/OUT_1M -> 1Meg scope; OUT_10M -> 50R SA/scope
 * (Uncomment below to simulate terminated 50R load on OUT_10M: -6.02 dB)
