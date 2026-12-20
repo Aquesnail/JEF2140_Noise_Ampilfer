@@ -1,54 +1,57 @@
-# 新方案 `v12`（封版）：`±6.0 V FE + ±5.0 V Post` + `2×2.2 µF` + `Rbias=220k` + `2.2Ω/S1M/4.7Ω/BAV199` + `R_in_post=470Ω`
+# 新方案 `v13`（当前定版标签 `sim-v13-signoff`）：`v12` + 5 项 P0 加固 + 2 项 P1 打磨优化
 
-> **当前分支**：`main`（封版标签 **`sim-v12-signoff`**）  
+> **当前状态**：`v13` 已通过自包含全量 Signoff 与 `.asc ↔ .cir` 精确一致校验（`0.000e+00 dB`），已在本地提交并打标签 **`sim-v13-signoff`**（暂未推送远程）。  
 > **额定输入保护范围**：`12 V` 全工况可靠防护（含关机态/`RUN` 态掉电反冲与 `S1M` 正向恢复滞后）+ `24 V` 偶发裕量（`48 V` 硬热插拔超出本版设计范围）。  
-> **`v12` 封版与未决问题总报告**：[docs/V12_Freeze_Report.md](docs/V12_Freeze_Report.md)  
-> **`v12` 前置盲区核查**：[tests/audit_v12/AUDIT_V12_RESULTS.md](tests/audit_v12/AUDIT_V12_RESULTS.md)  
-> **`v12` 自包含全量 Signoff**：[tests/signoff_v12/SIGNOFF_V12_RESULTS.md](tests/signoff_v12/SIGNOFF_V12_RESULTS.md)  
-> **历史封版**：[docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md) | [tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md) | [tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
+> **`v13` 封版总报告**：[docs/V13_Freeze_Report.md](docs/V13_Freeze_Report.md)  
+> **`v13` 自包含全量 Signoff**：[tests/signoff_v13/SIGNOFF_V13_RESULTS.md](tests/signoff_v13/SIGNOFF_V13_RESULTS.md)  
+> **`v13` P1 包络与 BOM 红线**：[tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md](tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md)  
+> **历史封版**：[docs/V12_Freeze_Report.md](docs/V12_Freeze_Report.md) | [tests/signoff_v12/SIGNOFF_V12_RESULTS.md](tests/signoff_v12/SIGNOFF_V12_RESULTS.md) | [docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md) | [tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md) | [tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
 > **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史演进**：`v1–v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → `v11` (`sim-v11-signoff`) → **`v12` (`sim-v12-signoff`)**
+> **历史演进**：`v1–v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → `v11` (`sim-v11-signoff`) → `v12` (`sim-v12-signoff`) → **`v13` (`sim-v13-signoff`)**
 
 ---
 
-## 本次 `v12` 相对 `v11` 的改动
-1. **输入隔直 `Cin` 改为 `2× 2.2 µF`（法拉 `CL23B 63V` `C241J225J2SC000`）+ `100 nF + 10 nF`（合计 `4.51 µF`）**，并将 `Rbias_ac` 从 `1 MΩ` 下调至 **`220 kΩ`**（`12 V` 最差 `CL23B` 漏电 `OUT1` 失调降 `4.2×`：`+1.901 → +0.454 V`，`55 °C` 不饱和）。
-2. **`R_relay` 后串联二级隔离电阻 `R_iso_in = 4.7 Ω`**：关机态 `12 V RUN` 硬插 `I_JFE` 从 `21.06 mA → 14.38 mA`（回归 `< 20 mA`），`I_BAV` 从 `0.153 A → 0.012 A`；`S1M` $V_{fr}$ 尖峰下 `I_BAV` 从 `3.24 A → 0.72 A`。`R_relay` 须选**常开** `G6KU-2`，上电延时 `≥ 100 ms` 再吸合以消除 `20–30 s` 启动恢复尾巴。
-3. **三路后级同相端各串 `R_in_post = 470 Ω`（`R_in_b1 / R_in_b2 / R_in_buf`）**：无 `.loadbias` 同步/非对称上电与掉电下 `OPA1612` 输入引脚电流从 `12.65–23.41 mA` 压至 **`≤ 6.16 mA`**（留 38% 裕量）。
-4. **继承 `v11` 核心基线**：双域 `±6.0 V FE + ±5.0 V Post`、`Rd = 1.3 kΩ`、两级钳位 `R_lim_in = 2.2 Ω + S1M + BAV199`、移除 `C10/C16`、`C2/C14 = 3.9 pF`、`C55/C56 = 10 pF`。
+## 本次 `v13` 相对 `v12` 的 5 项 P0 加固 + 2 项 P1 打磨优化
+1. **`U1 / U15` 关机防倒灌**：串联 `R_in_u1/u15 = 1 kΩ` 并就近加 `C_u1_inp / C_u15_inp = 10 nF C0G` 接 `-6V_FE_FILT`（`±6V_FE` `1 ms` 掉电总引脚电流 `105.61 → 4.00 mA`，`Tian U1 PM` 保持 `87.53°`）。
+2. **`U_B2b` 级联输入限流**：`B2a_OUT → U_B2b IN+` 串联 `R_in_b2b = 680 Ω`（`10 mV / 1 Vpk` 灌流 `24.43 / 35.55 → 3.60 / 5.97 mA`）。
+3. **`OPA843` 差分输入钳位**：`BUF_OUT → U_B3 IN+` 串联 `R_in_b3 = 220 Ω` + 反并联 `BAV99`（`1 Vpk` `|V_id(OPA843)|` `3.19 → 0.8859 V`，`I(R_in_b3) ≤ 10.41 mA`，`3.5 mVpk` `THD = 0.000000%`）。
+4. **环内有源滤波落地**：`Cf_B1 = 120 pF / Clp_B1 = 5.6 nF`（`103.00 kHz`）、`Cf_B2a = 82 pF / Cf_B2b = 100 pF / Clp_B2 = 390 pF`（`0.986 MHz`），带外 `500 kHz / 1 MHz / 5 MHz` 开关纹波零削波。
+5. **四轨对称阻尼铁氧体磁珠（`±6V_FE` + `±5V_POST`）**：替换未仿真的 `-6V_FE 15 Ω` 建议并同步覆盖后级双轨；压降 `6.35 / 6.09 / 8.73 / 8.63 mV`、传递峰化 `≤ -0.0000 dB`、`10 MHz` 四轨 `PSRR` 飙升至 **`94.7 / 96.6 / 108.5 / 110.8 dB`**。
+6. **`R_in_b1 / R_in_b2` 复用 `680 Ω`**：与 `R_in_b2b` 同料号（`R_in_buf` 维持 `470 Ω`），极端 `Csum` 饱充极性翻转（`-1 V × 300 ms → +1 V`）下 `I_b1 / I_b2` 由 `10.99 / 11.57 mA` 压至 **`8.36 / 8.92 mA`**（全 `< 10 mA` ✅）。
 
 ---
 
-## `v12` 实测核心指标（LTspice `24.1.0`, `solver=alt`, 真实负载）
-- **`.cir` 与 `.asc → .net` 增益完全一致**（10 位小数，`Rs = 0 Ω`）：
-  - `OUT_100K`：`70.0015 dB`（`3.38 Hz – 98.0 kHz`）
-  - `OUT_1M`：`69.9995 dB`（`5.21 Hz – 0.901 MHz`）
-  - `OUT_10M`（`50 Ω` 端接）：**`52.3652 dB`**（`Rs=0`）/ **`52.3632 dB`**（`Rs=50 Ω`），`f_hi = 11.682 / 11.504 MHz`，`10 MHz = -1.486 / -1.556 dB`，`pkMid = +0.006 dB`，`pkHF[30–300M] = -26.75 dB`。
-- **`|Z_in| @ 10 Hz`**：**`215.07 kΩ`**。
-- **Tian 稳定性（通道 1，`100 Hz – 300 MHz`）**：`T@1kHz = 88.98 dB`（自检差 `-0.206 dB`），`UGF = 11.349 MHz`，**`PM = 48.80°`**，无 `-180°` 穿越；`100 µV` 阶跃 `OS = 7.14%`、`t_r = 32.50 ns`。
-- **工艺角（`NOM / M1 / M2 / M3`）**：`Vds ≥ 1.1314 V`、`U5 CM ≥ +0.6632 V`、`U1 CM = +2.5185 V`、`PM = 47.98°–54.05°`。
-- **无 `.loadbias` 上/掉电 `OPA1612` 灌流**：`B1` `5.93 / 5.35 / 1.86 mA`、`B2` `6.16 / 6.16 / 6.16 mA`、`B4` `5.94 / 5.92 / 6.08 mA`（均 `< ±10 mA`）。
+## `v13` 实测核心指标（LTspice, `solver=alt`, 真实负载）
+- **`.cir` 与 `.asc → .net` 精确一致**（最大差 **`0.000e+00 dB`**）：
+  - `OUT_100K`：`70.0002 dB`（`3.39 Hz – 103.00 kHz`）
+  - `OUT_1M`：`69.9981 dB`（`5.21 Hz – 0.986 MHz`）
+  - `OUT_10M`（`50 Ω` 端接）：**`52.3639 / 52.3618 dB`**，`f_hi = 11.947 / 11.727 MHz`（`Rs = 0 / 50 Ω`），`10 MHz = -1.416 / -1.489 dB`，`pkMid = +0.001 dB`，`pkHF = -26.15 dB`。
+- **`|Z_in| @ 10 Hz`**：**`215.07 kΩ`**；`100 µV` 阶跃 `OS = 5.76%`、`t_r = 31.72 ns`。
+- **全部 7 路 Tian 稳定性**：`U5 = 49.34°`、`U1 = 87.53°`、`U_BUF = 46.36°`、`U_B1 = 68.58°`、`U_B2a = 71.34°`、`U_B2b = 71.60°`、`U_B3 = 83.73° (GM = 22.45 dB)`。
+- **工艺角（`NOM / M1 / M2 / M3`）**：`PM = 48.52°–54.53°`，`pkMid ≤ +0.001 dB`。
+- **无 `.loadbias` 上电与全工况掉电灌流（`B1–B7`）**：全部 `≤ 6.78 mA`（`I_U1/U15 ≤ 4.00 mA`，均 `< ±10 mA`）。
 - **输入等效噪声 `e_n,in`（`Rs = 0 Ω`, `nV/√Hz`）**：
-  - 模型 `KF = 0.04e-18`：`OUT_100K` `1 Hz = 10.017` | `10 Hz = 1.687` | **`100 kHz = 1.276`** | `10 MHz = 1.292`；`OUT_10M` `1 Hz = 10.853` | `10 Hz = 1.770` | **`100 kHz = 1.277`** | `10 MHz = 1.294`。
-  - TI `SLPS730` 校准 `KF = 2.6e-18`：`OUT_100K` `1 Hz = 12.074` | **`10 Hz = 2.696`** | **`100 kHz = 1.276`**；`OUT_10M` `1 Hz = 12.775` | **`10 Hz = 2.749`** | **`100 kHz = 1.277`**。
-- **四轨输入参考 `PSRR`（`OUT_10M`, `dB`）**：
+  - 模型 `KF = 0.04e-18`：`OUT_100K` `10 Hz = 1.688` | **`100 kHz = 1.277`**；`OUT_10M` `10 Hz = 2.011` | **`100 kHz = 1.278`** | `10 MHz = 1.295`。
+  - TI `SLPS730` 校准 `KF = 2.6e-18`：`OUT_100K` **`10 Hz = 2.697`** | **`100 kHz = 1.278`**；`OUT_10M` **`10 Hz = 2.910`** | **`100 kHz = 1.278`** | `10 MHz = 1.295`。
+- **四轨输入参考 `PSRR`（`OUT_10M`, `dB`, `NOM / M1`）**：
 
 | 电源轨 | `100 Hz` | `1 kHz` | `10 kHz` | `100 kHz` | `1 MHz` | `10 MHz` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`+6V_FE`** | `128.3` | `113.5` | `96.9` | `76.9` | `56.9` | `36.7` |
-| **`-6V_FE`** | `139.6` | `120.2` | `100.2` | `80.2` | `60.1` | `38.7` |
-| **`+5V_POST`** | `117.4` | `116.9` | `106.2` | `86.5` | `66.6` | `50.7` |
-| **`-5V_POST`** | `146.8` | `130.5` | `110.6` | `90.6` | `70.6` | `52.9` |
+| **`+6V_FE`** | `128.2 / 110.2` | `113.6 / 114.4` | `97.7 / 97.7` | `86.1 / 86.1` | `85.2 / 85.2` | **`94.7 / 94.6`** |
+| **`-6V_FE`** | `139.4 / 109.0` | `120.2 / 124.1` | `100.9 / 100.9` | `89.3 / 89.3` | `88.3 / 88.3` | **`96.6 / 96.5`** |
+| **`+5V_POST`** | `114.7 / 114.7` | `114.5 / 114.5` | `106.6 / 106.6` | `95.5 / 95.5` | `94.7 / 94.7` | **`108.5 / 108.5`** |
+| **`-5V_POST`** | `146.7 / 146.7` | `130.5 / 130.5` | `111.3 / 111.3` | `99.6 / 99.6` | `98.8 / 98.8` | **`110.8 / 110.8`** |
 
-- **大信号与过载**（`Rs = 50 Ω`）：`3.5 mVpk @ 10 kHz` `OUT_10M ∈ [-1.4314, +1.4743] V`；`1 Vpk @ 10 kHz` `VSUM ∈ [-4.100, +4.063] V`。
+- **大信号与过载**（`Rs = 50 Ω`）：`3.5 mVpk @ 10 kHz` `OUT_10M ∈ [-1.4336, +1.4715] V`（`THD = 0.000000%`）；`1 Vpk @ 10 kHz` `I(R_in_b2b) = 5.97 mA`、`I(R_in_b3) = 10.41 mA`、`|V_id(OPA843)| = 0.8859 V`、`±6V_FE_FILT` 弹跳 `≤ 11.5 mVpp`、`±5V_POST_FILT` 弹跳 `≤ 26.8 mVpp`；极端 `Csum` 翻转 `I_b1 = 8.36 mA`、`I_b2 = 8.92 mA`、`I_buf = 4.32 mA`、`I_b2b = 7.70 mA`、`|V_id(OPA843)| = 1.1871 V`。
 
 ---
 
 ## 文件说明
-- `New_3Branch_100k_1M_10M.asc` / `.cir`：`v12` 主原理图与主网表。
-- `New_3Branch_with_7V_RC_Filter.cir`：`v12` `+6V_FE` `PSRR+` 测试网表（沿用原文件名保持兼容性）。
-- `New_3Branch_Noise_Breakdown.cir`：`v12` 噪声拆解网表（默认观察 `OUT_10M`）。
-- `pm6_pm5_bias_named.txt`：`v10–v12` 通用具名节点偏置文件（`3V_VGND_3Branch_bias_named.txt` 仅留作 `v9` 历史复现）。
-- `tests/audit_v12/`：`v12` 前置盲区核查（`#2` 输入钳位 4 盲区 + `#3` 无初值上电斜坡/灌流）。
-- `tests/signoff_v12/`：`v12` 自包含全量 Signoff 回归（直接读取 `v12` 主网表）。
+- `New_3Branch_100k_1M_10M.asc` / `.cir`：`v13` 主原理图与主网表。
+- `New_3Branch_with_7V_RC_Filter.cir`：`v13` `+6V_FE` `PSRR+` 测试网表（沿用原文件名保持兼容性）。
+- `New_3Branch_Noise_Breakdown.cir`：`v13` 噪声拆解网表（默认观察 `OUT_10M`）。
+- `pm6_pm5_bias_named.txt`：`v13` 具名节点偏置文件（`3V_VGND_3Branch_bias_named.txt` 仅留作 `v9` 历史复现）。
+- `tests/signoff_v13/`：`v13` 自包含全量 Signoff 回归（直接读取 `v13` 主网表）。
+- `tests/p1_envelope_v13/`：`v13` P1 包络仿真与 BOM 选型红线。
+- `tests/audit_v12/`、`tests/signoff_v12/`、`tests/p0_stability_direct/`：`v12` 验证归档。
 - `tests/input_clamp_v11/`、`tests/comp_v11/`、`tests/rail_pm6_pm5/`：历史验证归档。
