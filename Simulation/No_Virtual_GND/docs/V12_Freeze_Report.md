@@ -7,6 +7,7 @@
 > **关联报告**：  
 > - 前置盲区核查：[AUDIT_V12_RESULTS.md](../tests/audit_v12/AUDIT_V12_RESULTS.md)  
 > - 自包含全量回归：[SIGNOFF_V12_RESULTS.md](../tests/signoff_v12/SIGNOFF_V12_RESULTS.md)  
+> - 剩余 P0 核查（稳定性盲区 + `Direct` 保护）：[P0_CHECKS_RESULTS.md](../tests/p0_stability_direct/P0_CHECKS_RESULTS.md)  
 > - 历史封版：[V11_Freeze_Report.md](V11_Freeze_Report.md) | [RAIL_PM6_PM5_RESULTS.md](../tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md) | [SIGNOFF_V8_RESULTS.md](../tests/signoff_v8/SIGNOFF_V8_RESULTS.md)
 
 ---
@@ -19,8 +20,8 @@
 | `v9` (`sim-v9-signoff`) | `+7 V` `22 Ω` RC 退耦 + `Cg_B*` 真实 ESR + 失配/过载终检 | ✅ 已完成 |
 | `v10` (`sim-v10-dual-rail`) | `4S (2S+2S)` 双域 **`±6.0 V FE + ±5.0 V Post`**，`Rd=1.3 kΩ`，`VG` 改接 GND | ✅ 已完成 |
 | `v11` (`sim-v11-signoff`) | 合入 `2.2 Ω + S1M + BAV199` 两级钳位、移除虚假 `C10/C16`、重调 `C2/C14 = 3.9 pF` | ✅ 已完成 |
-| **`v12` (`sim-v12-signoff`)** | **`2×2.2 µF` CL23B + `Rbias=220 kΩ` + `R_iso_in=4.7 Ω` + `R_in_post=470 Ω` + 自包含回归 + 共地与 P1 硬件细则定案** | **✅ 本次定版** |
-| 下一阶段 | 同步至 `Hardware/LNA_Test/` KiCad 原理图与 4 层 PCB（含补测剩余 P0 项）→ DRC / 打样 / 实测 | ⏳ 待开展 |
+| **`v12` (`sim-v12-signoff`)** | **`2×2.2 µF` CL23B + `Rbias=220 kΩ` + `R_iso_in=4.7 Ω` + `R_in_post=470 Ω` + 自包含回归 + 共地/P1 细则 + 全部 4 项 P0 闭环** | **✅ 本次封版** |
+| 下一阶段 | 同步至 `Hardware/LNA_Test/` KiCad 原理图与 4 层 PCB → DRC / 打样 / 实测 | ⏳ 待开展 |
 
 ---
 
@@ -104,13 +105,20 @@
 
 ---
 
-## 六、剩余未决问题跟踪（`P0` 已清 2 项，余下集中清零）
+## 六、P0 核查闭环结果与二版可选演进（全部 4 项 P0 已闭环 ✅）
 
 - **原 P0-1（`U_B1`/`U_BUF` 拆分）**：✅ 已在 `.cir` 与 `.asc` 加上醒目封装拆分与 `Cf // Rf` 预留注释；实板 KiCad 原理图按此拆分并落地有源滤波即可。
 - **原 P0-2（`4S 2S+2S` 共地/充电/MCU 取电）**：✅ 架构已定案（MCU+模拟+机壳共地、外置双 `2S` 充电、上组 `2S` 微安 `3.3 V` LDO、MOS 选通 `7.0 V` 低电检测）。
-- **剩余待办 P0（进板最终核查）**：
-  1. **稳定性盲区补测**：`JFE2140` 高 `I_DSS/gm` + `0 °C` 低温 + `C2` 负容差叠加角、拔线开路 `Rs = ∞` 双通道耦合、`U1/U15 + BCM847` 与 `U_BUF` 环路相位裕度（确认是否需把 `C2/C14` 放宽至 `4.3 pF`）。
-  2. **`Direct` 直通模式安全约束**：如 `Hardware/LNA_Test/Direct.kicad_sch` 保留直通路径，严禁绕过 `R_lim_in` 限流保护，须加独立限流或物理防呆。
+- **原 P0-3（稳定性盲区补测，详表见 [P0_CHECKS_RESULTS.md](../tests/p0_stability_direct/P0_CHECKS_RESULTS.md)）**：✅ 已闭环，全程无自激、无 `-180°` 穿越（`≤ 300 MHz`）：
+  - `JFE2140` 高 `I_DSS/gm (25 mA)` + `0 °C` + `C2 -0.25 pF` + `C10 = 0.2 pF` 极端叠加：`PM = 40.99°`（`3.9 pF`）、`42.87°`（`4.3 pF`）、`44.54°`（`4.7 pF`）；**`v12` 保持 `3.9 pF` 不变**，若实板遇到高 `I_DSS` 批次需压平尖峰（`+1.18 → +0.14 dB`），可贴片换用 `4.3–4.7 pF`；
+  - `MMBFJ309` 浅夹断 `-1.0 V`（未调 `VG`）时 `Vds(U2) = 0.506 V`，再次印证 **手筛 + `R40/R4` 三焊盘跳线调 `VG`** 必留；
+  - 输入拔线开路 `Rs = ∞`（`PM = 49.92°`）与 `1 m` 开路同轴 `100 pF`（`PM = 49.28°`）均稳定无振铃；
+  - 尾电流环 `U1 + U4`（原 `R8 = 10 Ω`）：**`PM = 87.54°`**（**保持不变，勿加 `47 Ω + 100 pF`**）；
+  - 后级缓冲 `U_BUF`：`0 / 5 / 15 pF` 负载下 `PM = 47.49° / 44.76° / 39.73°` → **新增 PCB 硬约束：`BUF_OUT → OPA843` 走线务必 `< 5 mm`（`< 3 pF`）**。
+- **原 P0-4（`Direct` 直通防护，详表见 [P0_CHECKS_RESULTS.md](../tests/p0_stability_direct/P0_CHECKS_RESULTS.md)）**：✅ 已闭环：
+  - 原 `VIN → VIN_INT` 旁路（`I_BAV = 16.69 A`, `I_JFE = 39.7 / 84.7 mA`）**严禁使用**；
+  - 仅旁路 `Cin`（`VIN_LIM → VIN_AC`）瞬态安全（`I_BAV = 0.023 A`），但持续 `12 V` DC 会烧毁 `2.2 Ω`（`33.7 W`）与 `S1M`（`3.89 A`）；
+  - **定案**：若保留 `Direct` 直通模式，必须接 `VIN_LIM → VIN_AC` 且支路串联小 **`PTC`**（冷阻 `~4.7 Ω`），或首版直接取消直通继电器。
 - **P2（已知模型局限与二版可选）**：
   1. **模型局限**：`OPA843_LT2410.lib` 无真实 PSRR（偏乐观 ~40 dB）与温漂；`BCM847.lib` 无温漂；`jfex140.lib` 默认 `KF = 0.04e-18`（已用 `2.6e-18` 双口径校准）；含 4 颗 LDO 压损满电真实静态发热约 **`~1.0 W`**（非仅后级负载 `0.643 W`）。
   2. **二版可选**：`BCM847DS` 共基极 Cascode 替代手筛 `MMBFJ309` 对比（须先核查 `1–10 Hz` 基极 `1/f` 电流噪声）、`DC Servo` 替代 4×`470 µF` 反馈电解、`48 V` 背靠背 MOS 光伏驱动、`6S 4–5 mA` 极限白噪升级、重命名 `New_3Branch_with_7V_RC_Filter.cir`。

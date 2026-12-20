@@ -30,6 +30,7 @@
 | `Simulation/No_Virtual_GND/docs/V12_Freeze_Report.md` | **`v12` 封版与未决问题总报告（首选入口）** |
 | `Simulation/No_Virtual_GND/tests/audit_v12/AUDIT_V12_RESULTS.md` | `v12` 前置核查（`#2` 输入盲区 + `#3` 上电斜坡/灌流） |
 | `Simulation/No_Virtual_GND/tests/signoff_v12/SIGNOFF_V12_RESULTS.md` | `v12` 自包含全量 Signoff 报告（可直接复现） |
+| `Simulation/No_Virtual_GND/tests/p0_stability_direct/P0_CHECKS_RESULTS.md` | **`v12` P0 盲区核查（高 `gm`/开路/副环路/`Direct PTC`）** |
 | `Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md` | `v11` 历史封版报告 |
 | `Simulation/No_Virtual_GND/tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md` | `v11` 两级输入钳位 5 方案对比报告 |
 | `Simulation/No_Virtual_GND/tests/comp_v11/COMP_V11_RESULTS.md` | `v11` 补偿重调与 Tian 稳定性报告 |
@@ -70,9 +71,9 @@
 - **`U_B1` / `U_BUF` 拆分注释**：已在 `.cir` 与 `.asc` 标明**严禁共封装**及预留 `Cf // Rf_B1/Rf_B2` 焊盘，待 KiCad 原理图落地。
 - **`4S (2S+2S)` 共地与供电方案**：已定案 **MCU + 模拟前端 + 机壳共地**、可拆卸外置双 `2S` 充电、上组 `2S` 微安 `3.3 V` LDO 取电与 MOS 选通 `7.0 V` 报警。
 
-### 剩余待办 P0（进 4 层板最终核查）
-1. **稳定性盲区补测**：`JFE2140` 高 `I_DSS/gm` + `0 °C` 低温 + `C2` 负容差角、拔线开路 `Rs = ∞` 双通道耦合、以及 `U1/U15+BCM847` 与 `U_BUF` 环路裕度。
-2. **`Direct` 直通模式**严禁绕过 `R_lim_in` 限流保护（须加独立限流或物理防呆）。
+### 已闭环 P0（原 P0-3 & P0-4，详表见 [P0_CHECKS_RESULTS.md](Simulation/No_Virtual_GND/tests/p0_stability_direct/P0_CHECKS_RESULTS.md)）
+- **稳定性盲区核查 ✅**：高 `gm (25 mA)` + `0 °C` + `C2 -0.25 pF` + `C10=0.2 pF` 最坏 `PM = 40.99°`（`3.9 pF`），无自激/无 `-180°` 穿越（高 `I_DSS` 批次可微调至 `4.3–4.7 pF`）；拔线开路 `Rs=∞`（`49.92°`）与 `100 pF` 开路同轴（`49.28°`）均稳定；尾电流环 `U1+U4`（`R8=10 Ω`）`PM = 87.54°`；`U_BUF` 在 `0/5/15 pF` 负载下 `PM = 47.49°/44.76°/39.73°` → **新增布局硬约束：`BUF_OUT → OPA843` 走线 `< 5 mm`（`< 3 pF`）**。
+- **`Direct` 直通防护 ✅**：严禁 `VIN → VIN_INT`（`I_BAV=16.69 A`）；若保留直通模式，必须走 `VIN_LIM → VIN_AC` 且支路串联小 **`PTC`**（冷阻 `~4.7 Ω`），或首版直接取消直通继电器。
 
 ### P1 硬件 / BOM / 控制硬约束（详规见总报告第五节）
 - **BOM**：`R_lim_in = 2.2 Ω` **1206 抗浪涌**；`Rd = 1.3 kΩ` **`0.1%` 薄膜/MELF**；`S1M` 抽检低漏电（禁 `ES1D`/`MURS120`）；`Cfilt/C3/C11` 用 1210/1812 高耐压 X7R 或固态/钽（防偏压降容与微音）；`Csum/Cg` **无极性 BP/NP**；**`-6V_FE` 补对称高频退耦**。
@@ -82,3 +83,11 @@
 ### P2（已知模型局限与二版可选）
 - 模型局限：`OPA843` 无真实 PSRR/温漂；`BCM847` 无温漂；`jfex140.lib` 默认 `KF` 偏乐观（已用 `2.6e-18` 校准）；满电含 LDO 发热约 `~1.0 W`。
 - 二版可选：`BCM847DS` 共基极 Cascode 对比、`DC Servo` 替代 4×`470 µF` 电解、`48 V` 背靠背 MOS 光伏驱动、`6S 4–5 mA` 白噪升级、重命名 `New_3Branch_with_7V_RC_Filter.cir`。
+
+---
+
+## 4. 换电脑拉取与下一步开工步骤
+1. 拉取最新提交与标签：`git pull origin main --tags`（确认 `main` 指向最新提交且 `sim-v12-signoff` 已对齐）。
+2. 先读本文件与 [V12_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V12_Freeze_Report.md) 即可掌握全部定版参数、BOM 硬约束与 PCB 布局红线。
+3. 如需重跑仿真：在 LTspice GUI `Settings → Search Paths` 中将 Symbol 与 Library 搜索路径同时指向 `<仓库根目录>\Simulation\models`，直接运行 `Simulation/No_Virtual_GND/tests/signoff_v12/run_signoff_v12.py` 或 `tests/p0_stability_direct/run_p0_checks.py`。
+4. **下一步**：正式进入 `Hardware/LNA_Test/` KiCad 原理图与 4 层 PCB 同步（**注**：旧电脑 `Hardware/LNA_Test/` 仍有未提交本地草稿，未推送到远程，换电脑后如需要请单独拷贝或按 `v12` 清单直接同步）。
