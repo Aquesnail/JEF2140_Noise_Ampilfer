@@ -99,8 +99,9 @@ R_bleed VIN_INT 0 10Meg
 X§D_prot 0 0 VIN_INT BAV199
 
 * ============================================================================
-* NEW 3-BRANCH POST-STAGE (v10: ±5.0V_POST independent domain, Realistic Csum/Cg ESR)
-* Post-stage ICs: 2x OPA1612 (U_B1+U_BUF, U_B2a+U_B2b) + 1x OPA843 (U_B3)
+* NEW 3-BRANCH POST-STAGE (v12: ±5.0V_POST independent domain, R_in_post=470R, Realistic Csum/Cg ESR)
+* PCB 封装分配约束：严禁 U_B1(80x, 易饱和) 与 U_BUF(OUT_10M 缓冲) 共用同一颗双运放 OPA1612！
+* 推荐实板拆分：U_B1 独立 OPA1611 (或独立 OPA1612)、U_BUF 独立 OPA1611 (或独立 OPA1612)、U_B2a+U_B2b 共用 OPA1612。
 * ============================================================================
 
 * --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN) ---
@@ -114,7 +115,8 @@ Rsum2 OUT2_AC VSUM 220R
 
 Rsum_gnd VSUM 0 10K
 
-* --- Branch 1: OPA1612 #1A, 80 V/V (Total ~3200 V/V = 70.0 dB) + RC LPF (100 kHz) ---
+* --- Branch 1: 独立 OPA1611 (或独立 OPA1612, 禁与 U_BUF 共封装), 80 V/V (70.0 dB) + 100 kHz LPF ---
+* PCB 备注：在 Rf_B1 两端预留并联小电容 Cf_B1 焊盘作反馈环内主低通，防带外高频打饱和后级
 R_in_b1 VSUM VSUM_B1 470R
 X§U_B1 VSUM_B1 B1_FB 5V_POST -5V_POST B1_AMP OPA161x
 Rf_B1 B1_AMP B1_FB 7.9K
@@ -124,7 +126,8 @@ Cg_B1c B1_CG 0 100nF Rser=20m Lser=1nH
 Rlp_B1 B1_AMP OUT_100K 160R
 Clp_B1 OUT_100K 0 10nF
 
-* --- Branch 2: OPA1612 #2A + #2B Cascade, 10x * 8x = 80 V/V (Total 70.0 dB) + 1 MHz LPF ---
+* --- Branch 2: OPA1612 #2A + #2B Cascade, 10x * 8x = 80 V/V (70.0 dB) + 1 MHz LPF ---
+* PCB 备注：在 Rf_B2a/Rf_B2b 两端预留并联小电容焊盘作反馈环内低通；Clp_B2 接 1m 线(115pF)时改 820pF 对齐 1.0 MHz
 R_in_b2 VSUM VSUM_B2 470R
 X§U_B2a VSUM_B2 B2a_FB 5V_POST -5V_POST B2a_OUT OPA161x
 Rf_B2a B2a_OUT B2a_FB 900R
@@ -141,7 +144,7 @@ Cg_B2bc B2b_CG 0 100nF Rser=20m Lser=1nH
 Rlp_B2 B2b_OUT OUT_1M 160R
 Clp_B2 OUT_1M 0 1nF
 
-* --- Branch 3: OPA1612 #1B Unity-Gain Buffer (isolates VSUM) + OPA843 21 V/V (Wideband) ---
+* --- Branch 3: 独立 OPA1611 U_BUF (禁与 U_B1 共封装, 隔离 VSUM) + OPA843 21 V/V (Wideband) ---
 R_in_buf VSUM VSUM_BUF 470R
 X§U_BUF VSUM_BUF BUF_OUT 5V_POST -5V_POST BUF_OUT OPA161x
 X§U_B3 BUF_OUT B3_FB 5V_POST -5V_POST OUT_10M_AMP OPA843
