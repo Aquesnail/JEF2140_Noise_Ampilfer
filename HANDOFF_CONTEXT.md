@@ -1,16 +1,16 @@
-# JFE2140 超低噪声前置放大器 — 跨电脑交接文档（`v11` 两级钳位 + 重调补偿）
+# JFE2140 超低噪声前置放大器 — 跨电脑交接文档（`v11` 封版基线）
 
 > **更新日期**：2026-12-20  
-> **当前分支**：`sim/v11-input-clamp`（基于 `main` / 标签 `sim-v10-dual-rail` / commit `1489f03`）  
-> **当前里程碑**：完成 `v11` 两级输入钳位（`2.2 Ω + S1M + BAV199`）集成、移除假占位电容 `C10/C16 (2 pF)`、重调密勒补偿 `C2/C14 = 3.9 pF`（与 `C55/C56 = 10 pF` 协同），并通过 Tian 环路、压力矩阵、`M1/M2/M3` 工艺角、噪声、四轨 PSRR、大信号及 `.cir/.asc` 精确一致性校验。  
-> **用途**：在新电脑拉取仓库后先读本文件，即可无缝衔接全部参数、实测数据与待办清单。
+> **当前分支 / 标签**：`main`（封版标签 **`sim-v11-signoff`**）  
+> **当前里程碑**：`v11` 仿真正式封版——完成 `4S (2S+2S)` 双域供电（`±6.0 V FE + ±5.0 V Post`）、两级输入钳位（`2.2 Ω + S1M + BAV199`，额定 **`12 V` 全工况 + `24 V` 偶发裕量**）、移除假占位电容 `C10/C16 (2 pF)`、重调密勒补偿 `C2/C14 = 3.9 pF`（`C55/C56 = 10 pF`），并通过 Tian 稳定性、压力矩阵、`M1/M2/M3` 工艺角、噪声、四轨 PSRR、大信号及 `.cir/.asc` 精确一致性校验。  
+> **用途**：在新电脑拉取仓库后先读本文件与 [V11_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md)，即可无缝衔接全部参数、实测数据与 KiCad 同步清单。
 
 ---
 
 ## 0. 快速恢复指南
 - **唯一共享模型库**：`<仓库根目录>\Simulation\models`（在 LTspice GUI `Settings → Search Paths` 中同时填入 Symbol 与 Library 搜索路径）。
 - **批处理命令**：无头运行务必加 `-b`；`.cir` 使用 **UTF-8**（保留 `X§`），`.asc` 使用 **UTF-16-LE（无 BOM）** 且单位写 ASCII `u`。
-- **关键标签/分支**：`sim/v11-input-clamp`（当前 `v11` 分支，待用户评审后决定是否合入 `main`）、`sim-v10-dual-rail`（`v10` 基线）、`sim-v9-signoff`（`+7V/-3V` 旧封版）、`sim-v8-baseline`、`backup-pre-reorg-20261219`。
+- **关键标签/分支**：`sim-v11-signoff`（当前 `main` 封版基线）、`sim-v10-dual-rail`、`sim-v9-signoff`、`sim-v8-baseline`、`backup-pre-reorg-20261219`。
 - **`.gitignore`**：已忽略 `*.raw`、`*.op.raw`、`*.log`、`*.plt`、`*.db`、`*.net`、`__pycache__/`、`*.pyc`。
 
 ---
@@ -27,7 +27,8 @@
 | `Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt` | **`v10/v11` 具名节点偏置文件** |
 | `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt` | `v9` 历史偏置文件 |
 | `Simulation/No_Virtual_GND/README.md` | `v11` 改动与实测摘要 |
-| `Simulation/No_Virtual_GND/tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md` | **`v11` 两级输入钳位 5 方案对比报告** |
+| `Simulation/No_Virtual_GND/docs/V11_Freeze_Report.md` | **`v11` 封版与进度总报告（含已否决路径与 KiCad 核对清单）** |
+| `Simulation/No_Virtual_GND/tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md` | `v11` 两级输入钳位 5 方案对比报告 |
 | `Simulation/No_Virtual_GND/tests/comp_v11/COMP_V11_RESULTS.md` | **`v11` 补偿重调、Tian 稳定性与全量 Signoff 报告** |
 | `Simulation/No_Virtual_GND/tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md` | `v10` 双域供电全套 6 组验证报告 |
 | `Simulation/No_Virtual_GND/tests/signoff_v8/SIGNOFF_V8_RESULTS.md` | `v8/v9` 终检报告 |
@@ -49,9 +50,9 @@
 - **补偿网络（`v11` 定版）**：移除虚假正反馈占位电容 `C10/C16 (2 pF)`；**`C2/C14 = 3.9 pF`**（NP0/C0G），**`C55`（原 `C§1pF`）/`C56 = 10 pF`**。Tian `PM = 48.99°`（`+6.37°` vs `v10_ref`），全程至 `300 MHz` 无 `-180°` 穿越，`100 µV` 阶跃过冲 `6.99%`（vs `8.26%`），中频峰化 `+0.005 dB`。
 
 ### 2.3 两级输入钳位保护与三路后级
-- **输入网络（`v11` 定版 `C2_2R2_S1M_BAV199`）**：`R_lim_in = 2.2 Ω`（永久限流）+ `R_pre = 100 Ω // R_run_sw` + `4×2.2 µF` 隔直 + `Rbias_ac = 1 MΩ` + **一级反并联 `S1M/1N4007`（`I_FSM = 30 A`, `|Z_in| @ 10 Hz = 905 kΩ`）** + `R_relay` + **二级 `BAV199`**。
-  - `12 V` `RUN` 态掉电反冲：`I_S1 = 3.834 A`，`I_BAV = 0.112 A`（下降 `127×`），`I_JFE = 4 mA`。
-  - `+48 V` `RUN` 态硬插：`I_S1 = 14.417 A`，`I_BAV = 2.140 A`（原 `60.877 A`），`I_JFE = 2 mA`（原 `327 mA`）。
+- **输入网络（`v11` 定版 `C2_2R2_S1M_BAV199`，`12 V` 全工况 + `24 V` 偶发裕量）**：`R_lim_in = 2.2 Ω`（**1206 封装**）+ `R_pre = 100 Ω // R_run_sw`（**`G6KU-2` 双触点并联**）+ `4×2.2 µF` 隔直（50/63 V 薄膜 + 50 V C0G）+ `Rbias_ac = 1 MΩ` + **一级反并联 `S1M/1N4007`（`I_FSM = 30 A`, `|Z_in| @ 10 Hz = 905 kΩ`）** + `R_relay` + **二级 `BAV199`**。
+  - `12 V` `RUN` 态掉电反冲：`I_S1 = 3.834 A`，`I_BAV = 0.112 A`（下降 `127×`），`I_JFE = 4 mA`，`E_pulse ≈ 0.64 mJ`。
+  - `24 V` 偶发热插拔裕量：`I_S1 = 7.519 A`，`I_BAV = 0.626 A`，`I_JFE = 1 mA`（`48 V` 硬热插拔超出本版设计范围，暂不引入背靠背 MOS 光伏驱动）。
 - **无源合路 `VSUM`**：`Csum1/2 = 220 µF (Rser=50 mΩ, Lser=20 nH) // 100 nF + 220 Ω`（对地 `10 kΩ`）。
 - **三路后级（2× `OPA1612` + 1× `OPA843`）**：
   - `OUT_100K`：`70.00 dB`，`98.0 kHz`，`100 kHz e_n,in = 1.243 nV/√Hz`（DS `KF=2.6e-18` 下 `10 Hz = 2.506 nV/√Hz`）。
@@ -61,12 +62,11 @@
 ---
 
 ## 3. 进入 KiCad PCB 前待收口事项
-1. **同步 `v11` 至 `Hardware/LNA_Test/`**：双域电源（`±6.0 V FE + ±5.0 V Post`）、`R_lim_in = 2.2 Ω` + 反并联 `S1M` + `BAV199`、移除 `C10/C16`（PCB 走线务必将 `VO1+/VO2+` 远离 `OUT1/OUT2`）、`C2/C14 = 3.9 pF` NP0/C0G、`C55/C56 = 10 pF` NP0/C0G、预留 `R40` 接正/负轨三焊盘跳线。
+1. **同步 `v11` 至 `Hardware/LNA_Test/`**：双域电源（`±6.0 V FE + ±5.0 V Post`）、`R_lim_in = 2.2 Ω`（1206）+ `R_run_sw`（`G6KU-2` 双触点并联）+ 反并联 `S1M` + `BAV199`、移除 `C10/C16`（PCB 走线务必将 `VO1+/VO2+` 远离 `OUT1/OUT2`）、`C2/C14 = 3.9 pF` NP0/C0G、`C55/C56 = 10 pF` NP0/C0G、预留 `R40` 接正/负轨三焊盘跳线。
 2. **器件选型约束**：
-   - `S1M`（或低漏电 `1N4007` 级硅管）实测确认室温低漏电；**禁用 `ES1D` / `MURS120`**（`Is` 过大破坏低频阻抗与 `1 Hz` 噪声）。
+   - `S1M`（或低漏电 `1N4007` 级硅管）实测确认室温低漏电；**禁用 `ES1D` / `MURS120`**（`Is` 过大破坏低频阻抗与 `1 Hz` 噪声）；
+   - `Cin`（`12 V` / `24 V` 范围）：`4×2.2 µF` 选 **50/63 V** 薄膜（优先 PP/MKP），`100 nF / 10 nF` 选 **50 V C0G/NP0**；
    - `Csum1/2` 与 `Cg_B*` 必须使用 **无极性（BP/NP）电容**（防反压损坏）；
-   - `Cin` 优先选 **PP/MKP**（低介质吸收、低 `1 Hz` 损耗）而非 `5 mm` PET；
    - `OUT_10M` 输出评估可切换隔直/保护，防开机或过载直流打坏 `50 Ω` 频谱仪；
    - 测量期间 `STM32G071` 进 `STOP` 停振，快充复位经继电器/干簧管隔离；
-   - `jfex140.lib` 的 `KF` 评估真实 `10 Hz` 噪声时按 TI `SLPS730` 取 `2.6e-18`。
-3. **分支合并确认**：评审 `sim/v11-input-clamp` 后再决定是否合入 `main` 及打标签（如 `sim-v11-clamp-comp`）。
+   - `jfex140.lib` 的 `KF` 评估真实 `10 Hz` 噪声时按 TI `SLPS730` 取 `2.6e-18`（预期 `10 Hz ≈ 2.506–2.563 nV/√Hz`）。

@@ -1,12 +1,14 @@
-# 新方案 `v11`（两级输入钳位 + 去假电容重调补偿）：`±6.0 V` 前端 + `±5.0 V` 后级 + `2.2 Ω + S1M + BAV199`
+# 新方案 `v11`（封版）：`±6.0 V FE + ±5.0 V Post` + `2.2 Ω + S1M + BAV199` + 去 `C10/C16` 重调补偿
 
-> **当前分支**：`sim/v11-input-clamp`（基于 `main` / 标签 `sim-v10-dual-rail` / commit `1489f03`）  
+> **当前分支**：`main`（封版标签 **`sim-v11-signoff`**）  
+> **额定输入保护范围**：`12 V` 全工况可靠防护（含 `RUN` 态掉电反冲）+ `24 V` 偶发热插拔裕量（`R_lim_in` 用 1206，`R_run_sw` 用 `G6KU-2` 双触点并联，`Cin` 用 50/63 V 薄膜 + 50 V C0G）  
+> **`v11` 封版与进度总报告**：[docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md)  
 > **`v11` 两级输入钳位对比报告**：[tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md](tests/input_clamp_v11/INPUT_CLAMP_V11_RESULTS.md)  
 > **`v11` 补偿重调与 Tian 稳定性报告**：[tests/comp_v11/COMP_V11_RESULTS.md](tests/comp_v11/COMP_V11_RESULTS.md)  
 > **`v10` 双域供电验证报告**：[tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md)  
 > **`v8/v9` 终检验收报告**：[tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
 > **目录与共享库**：唯一共享模型库位于 `Simulation/models/`；废弃旧工程归档于 `Simulation/archive/LTspice_deprecated_20261219.zip`。  
-> **历史演进**：`v1–v5` → `v6` → `v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → **`v11` (`sim/v11-input-clamp`)**
+> **历史演进**：`v1–v5` → `v6` → `v7` → `v8` (`sim-v8-baseline`) → `v9` (`sim-v9-signoff`) → `v10` (`sim-v10-dual-rail`) → **`v11` (`sim-v11-signoff`)**
 
 ---
 
@@ -35,8 +37,8 @@
   - 工艺角（`NOM / M1 / M2 / M3`）：`Vds ≥ 1.131 V`，`U5 CM ≥ +0.663 V`，`U1 CM = +2.519 V`，`PM = 48.17°–54.21°`。
 - **输入阻抗与浪涌保护**（`C2_2R2_S1M_BAV199`，`R_src = 0.5 Ω`）：
   - `|Z_in| @ 10 Hz = 905.0 kΩ`（`v10` 为 `909.1 kΩ`）。
-  - `RUN` 态 `12 V` 掉电反冲：`I_S1 = 3.834 A`，`I_BAV = 0.112 A`（较 `v10` 的 `14.195 A` 下降 **`127×`**），`I_JFE = 4 mA`。
-  - `RUN` 态硬插 `+48 V`：`I_S1 = 14.417 A`（`< 30 A`），`I_BAV = 2.140 A`（原 `60.877 A`），`I_JFE = 2 mA`（原 `327 mA`）。
+  - `RUN` 态 `12 V` 掉电反冲：`I_S1 = 3.834 A`，`I_BAV = 0.112 A`（较 `v10` 的 `14.195 A` 下降 **`127×`**），`I_JFE = 4 mA`，`E_pulse ≈ 0.64 mJ`。
+  - `24 V` 偶发热插拔裕量：`I_S1 = 7.519 A`，`I_BAV = 0.626 A`，`I_JFE = 1 mA`（`48 V` 硬热插拔超出本版设计范围）。
 - **输入等效噪声 `e_n,in`（`nV/√Hz`, `R_s = 0 Ω`）**：
   - 仓内 `KF = 0.04e-18`：`OUT_100K` `1 Hz = 3.157` | `10 Hz = 1.362` | `100 kHz = 1.243`（`+0.015` vs `v10`）| `10 MHz = 1.261`；`OUT_10M` `1 Hz = 5.191` | `10 Hz = 1.464` | `100 kHz = 1.243` | `10 MHz = 1.263`。
   - 手册 `KF = 2.6e-18`（TI `SLPS730`）：`OUT_100K` `10 Hz = 2.506`、`OUT_10M` `10 Hz = 2.563`（白噪平台不变）。
