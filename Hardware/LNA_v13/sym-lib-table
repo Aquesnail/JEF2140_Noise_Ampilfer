@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "lcsc_imported") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/symbols/lcsc_imported.kicad_sym") (options "") (descr "LCSC Manager imported components"))
+	(lib (name "stm32") (type "KiCad") (uri "${KIPRJMOD}/libs/project/lna_mcu.kicad_sym") (options "") (descr "CubeMX generated STM32G071 symbol"))
+	(lib (name "lna_v13_parts") (type "KiCad") (uri "${KIPRJMOD}/libs/project/lna_v13_parts.kicad_sym") (options "") (descr "Custom v13 symbols (TPS7A4901/TPS7A3001)"))
+)
