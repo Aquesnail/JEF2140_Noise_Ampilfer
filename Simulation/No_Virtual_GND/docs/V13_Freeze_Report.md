@@ -5,6 +5,7 @@
 > **额定输入保护范围**：`12 V` 全工况可靠防护（含关机态/`RUN` 态掉电反冲与 `S1M` 正向恢复滞后）+ `24 V` 偶发裕量。
 > **接地架构（已定案）**：**`STM32G071`（MCU）+ 模拟前端（`4S 2S+2S` 居中抽头 `GND = 0 V`）+ 金属屏蔽机壳三者共地**。
 > **关联报告**：
+> - `v1 → v13` 迭代汇总与项目进度：[Iteration_Summary_v1_to_v13.md](Iteration_Summary_v1_to_v13.md)
 > - `v13` 自包含全量回归：[SIGNOFF_V13_RESULTS.md](../tests/signoff_v13/SIGNOFF_V13_RESULTS.md)
 > - `v13` P1 包络与 BOM 红线：[P1_ENVELOPE_V13_RESULTS.md](../tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md)
 > - `v12` 历史封版与细则：[V12_Freeze_Report.md](V12_Freeze_Report.md)
@@ -83,4 +84,8 @@
 1. **`CL23B`（PET）介质吸收实测**：`0.5%–1.0%` 介质吸收需在首版实测阶段重点观测 `1–10 Hz` 过载建立与基线拖尾。
 2. **极端浅夹断高 `gm` 角**：若实测 `JFE2140` 批次落在 `VTO = -0.6 V, I_DSS = 20 mA` 且 `0 °C` 下 `OUT_10M` 有明显尖峰，可将 `C2/C14` 贴片由 `3.9 pF` 微调至 `4.7 pF`。
 3. **极端 `Csum` 翻转下的 `OPA843` `|V_id|`**：`-1 V × 300 ms → +1 V` 瞬态下为 `1.1871 V`（距 `±1.2 V` 绝对最大值仅 `12.9 mV`），常规 `1 Vpk` 正弦过载仅 `0.8859 V`；首版若需更宽裕量，可实测对比改用低 `V_f` 肖特基/快恢复钳位。
-4. **脚本与命名清理（P2）**：历史脚本（`audit_v12`、`comp_v11`、`input_clamp_v11`、`rail_pm6_pm5`）含旧电脑绝对路径；`New_3Branch_with_7V_RC_Filter.cir` 仍沿用旧名；`pm6_pm5_bias_named.txt` 已更新为 `v13` 偏置。
+4. **外部审查口径校准（首板实测与选型参考）**：
+   - **`THD = 0.000000%`**：`OPA843` / `OPA161x` 行为级宏模型不预测真实谐波失真，且 `.four 10k` 仅测单频点；该结果仅用于确认 `BAV99` 在 `3.5 mVpk` 满量程下未误导通，真实 `HD2/HD3` 须在首板实测（`10 kHz / 1 MHz / 10 MHz`）。
+   - **低频噪声口径**：`jfex140.lib` 默认 `KF` 在早期提交中曾由 `0.2e-18` 改为 `0.04e-18`，低频噪声一律以 TI `SLPS730` 校准的 `KF = 2.6e-18` 为理论下限；`1 Hz` 噪声主要由 `Rbias_ac = 220 kΩ`（约 `9.68 nV/√Hz`）贡献，实板还会叠加继电器热电势、电容漏电/介质吸收与助焊剂漏电。若非常关注 `< 10 Hz`，可将 `Rbias_ac` 增至 `1 MΩ`（配合 `1 kΩ` 归零按键与低漏电 `S1M` 筛选）。
+   - **选型/贴片可选优化**：空间允许时优先用 **CBB/MKP（聚丙烯）** 替代 `CL23B`（PET）；继电器选**磁保持版 `G6KU-2`** 以降低线圈自热热电势；若接频谱仪追求 `100 kHz / 1 MHz` `< -1 dB` 平坦度，贴片时将 `Cf/Clp` 整体缩小约 `30%`。
+5. **脚本与命名清理（P2）**：历史脚本（`audit_v12`、`comp_v11`、`input_clamp_v11`、`rail_pm6_pm5`）含旧电脑绝对路径；`New_3Branch_with_7V_RC_Filter.cir` 仍沿用旧名；`pm6_pm5_bias_named.txt` 已更新为 `v13` 偏置。

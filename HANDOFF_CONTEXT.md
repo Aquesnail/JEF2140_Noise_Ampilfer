@@ -28,6 +28,7 @@
 | `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt` | `v9` 历史偏置文件 |
 | `Simulation/No_Virtual_GND/README.md` | `v13` 改动与实测摘要 |
 | `Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md` | **`v13` 加固与封版总报告（首选入口）** |
+| `Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md` | **`v1 → v13` 迭代汇总、外部审查校准与项目进度报告** |
 | `Simulation/No_Virtual_GND/tests/signoff_v13/SIGNOFF_V13_RESULTS.md` | **`v13` 自包含全量 Signoff 报告（含 7 环 Tian / 四轨 PSRR / OOB / THD / `ol_flip` / 全工况掉电）** |
 | `Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md` | **`v13` P1 包络仿真与 BOM 选型红线报告** |
 | `Simulation/No_Virtual_GND/docs/V12_Freeze_Report.md` | `v12` 历史封版报告 |
@@ -89,8 +90,15 @@
 
 ---
 
-## 4. 换电脑拉取与下一步开工步骤
-1. 拉取最新提交与标签：`git pull origin main --tags`（确认 `main` 指向最新提交且 `sim-v13-signoff` 已对齐；当前标签暂仅打在本地）。
-2. 先读本文件、[V13_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md) 与 [P1_ENVELOPE_V13_RESULTS.md](Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md) 即可掌握全部定版参数、BOM 硬约束与 PCB 布局红线。
+## 4. 项目进度与换电脑拉取步骤
+
+| 阶段 | 状态 | 说明 |
+| :--- | :---: | :--- |
+| 仿真 `v1 → v13`（含 5 P0 + 2 P1 打磨 + P1 包络） | ✅ 已封版 | `sim-v13-signoff`（`d8af4bd`），`.asc ↔ .cir` `0.000e+00 dB` |
+| 外部审查复核与客观口径校准 | ✅ 已归档 | 见 [Iteration_Summary_v1_to_v13.md](Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md)（`THD` / `KF` / `Rbias` / `CBB/MKP` / 磁保持 `G6KU-2`） |
+| `Hardware/LNA_Test/` KiCad 同步 → DRC → 打样 → 首测 | ⏳ 待开展 | 按 `v13` 定版参数与 BOM/PCB 红线实施 |
+
+1. 拉取最新提交与标签：`git pull origin main --tags`（确认 `main` 指向最新提交且 `sim-v13-signoff` 仍对齐 `d8af4bd`；当前提交与标签暂仅打在本地）。
+2. 先读本文件、[Iteration_Summary_v1_to_v13.md](Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md)、[V13_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md) 与 [P1_ENVELOPE_V13_RESULTS.md](Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md) 即可掌握全部定版参数、BOM 硬约束与 PCB 布局红线。
 3. 如需重跑仿真：在 LTspice GUI `Settings → Search Paths` 中将 Symbol 与 Library 搜索路径同时指向 `<仓库根目录>\Simulation\models`，直接运行 `Simulation/No_Virtual_GND/tests/signoff_v13/run_signoff_v13.py` 或 `tests/p1_envelope_v13/run_p1_envelope_v13.py`。
 4. **下一步**：正式进入 `Hardware/LNA_Test/` KiCad 原理图与 4 层 PCB 同步（按 `v13` 定版参数与 BOM 红线合入）。
