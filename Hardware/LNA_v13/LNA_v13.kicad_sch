@@ -24,6 +24,17 @@
 		)
 		(uuid "07080d79-ab9c-52fe-a7fb-b52776c6effe")
 	)
+	(text "1. TPS7A3001DGNR (C33835) PowerPAD (pin 9) MUST connect to GND, NOT -VIN. All negative-rail tantalum caps (C119051) have '+' (pin 1) to GND.\n2. C1581022 (220uF BP electrolytic): verify exact diameter/lead pitch in LCSC before PCB layout. 470uF slots built as 2x220uF + 1x100uF BP (=540uF).\n3. U_B1 and U_BUF are strictly SEPARATE OPA1612AxD packages (unused half = grounded unity follower, NOT driving any input guard ring).\n4. Keep BUF_OUT -> OPA843 trace < 5mm (< 3pF). Keep VO1+/VO2+ far from OUT1/OUT2. Place 0603 DNP RC snubber at VIN_LIM -> GND.\n5. OUT_10M has DC offset (~20-80mV typ, up to +-1.9V overload): add silkscreen warning 'Use 50R DC Block with SA without DC block'.\n6. G6KU-2F-Y DC3 (K102 selector, Scheme B): NC (reset/power-up) = DIRECT (J102); NO (set >=100ms) = AC HPF (J101). Hand-match MMBFJ309 (-1.8V..-2.3V)."
+		(exclude_from_sim no)
+		(at 27.94 265.43 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "422e18ba-157e-558a-9d2c-f2c4ba794853")
+	)
 	(text "JFE2140 Ultra-Low-Noise Preamp (v13, sim-v13-signoff)"
 		(exclude_from_sim no)
 		(at 20.32 17.78 0)
@@ -59,16 +70,391 @@
 		)
 		(uuid "95876ecb-bf98-53d4-890d-f1fda743c513")
 	)
-	(text "1. TPS7A3001DGNR (C33835) PowerPAD (pin 9) MUST connect to GND, NOT -VIN. All negative-rail tantalum caps (C119051) have '+' (pin 1) to GND.\n2. C1581022 (220uF BP electrolytic): verify exact diameter/lead pitch in LCSC before PCB layout. 470uF slots built as 2x220uF + 1x100uF BP (=540uF).\n3. U_B1 and U_BUF are strictly SEPARATE OPA1612AxD packages (unused half = grounded unity follower, NOT driving any input guard ring).\n4. Keep BUF_OUT -> OPA843 trace < 5mm (< 3pF). Keep VO1+/VO2+ far from OUT1/OUT2. Place 0603 DNP RC snubber at VIN_LIM -> GND.\n5. OUT_10M has DC offset (~20-80mV typ, up to +-1.9V overload): add silkscreen warning 'Use 50R DC Block with SA without DC block'.\n6. G6KU-2F-Y DC3 (K102 selector, Scheme B): NC (reset/power-up) = DIRECT (J102); NO (set >=100ms) = AC HPF (J101). Hand-match MMBFJ309 (-1.8V..-2.3V)."
-		(exclude_from_sim no)
-		(at 27.94 265.43 0)
+	(wire
+		(pts
+			(xy 127 152.4) (xy 121.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04b47dfb-1556-5b09-91f5-8c612a3d3fd4")
+	)
+	(wire
+		(pts
+			(xy 127 162.56) (xy 121.92 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1422ad2f-3cb3-5769-8550-1c66086fd00a")
+	)
+	(wire
+		(pts
+			(xy 127 81.28) (xy 121.92 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26e19653-b567-53d1-ac73-915d3dd62e17")
+	)
+	(wire
+		(pts
+			(xy 127 142.24) (xy 121.92 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d7b5fd-65bd-56bd-82f5-8eedfc8cd767")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 121.92 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d3b6cc-1ff1-5dc0-9d94-65e93e537d55")
+	)
+	(wire
+		(pts
+			(xy 198.12 86.36) (xy 203.2 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "764028a5-37ad-5783-aa22-733c9c7597e7")
+	)
+	(wire
+		(pts
+			(xy 127 101.6) (xy 121.92 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c79a9f-4a91-5139-b679-cd64cf979396")
+	)
+	(wire
+		(pts
+			(xy 127 91.44) (xy 121.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf30f34-1127-5633-9a46-3965ff6a0f2e")
+	)
+	(wire
+		(pts
+			(xy 127 172.72) (xy 121.92 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9422503-62fe-5f35-93cc-3837c10ef085")
+	)
+	(wire
+		(pts
+			(xy 198.12 157.48) (xy 203.2 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbf76e18-a3c0-5c38-8645-c50863c65933")
+	)
+	(global_label "6V_FE_FILT"
+		(shape input)
+		(at 121.92 91.44 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
-				(size 1.3 1.3)
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c63aa07-7be9-5b29-81eb-06d8588df19b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "OUT_CH1"
+		(shape output)
+		(at 203.2 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "422e18ba-157e-558a-9d2c-f2c4ba794853")
+		(uuid "2c90b14d-8edc-52dd-bea8-fb4e93bfd1bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 211.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "6V_FE_FILT"
+		(shape input)
+		(at 121.92 162.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3196e088-b223-519f-bf21-7f71c4fac93e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VIN_INT"
+		(shape input)
+		(at 121.92 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a1b04a9-bf93-5b8c-b45c-46e0de3fadac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "6V_JFET"
+		(shape input)
+		(at 121.92 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5ae3824e-ea05-5eec-8b39-949d72c5e0be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "-6V_FE_FILT"
+		(shape input)
+		(at 121.92 172.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6024d816-2b06-59a4-a002-3fc426f50d11")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "OUT_CH2"
+		(shape output)
+		(at 203.2 157.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d6c3249-2d56-5615-9f70-00dfd20a1a60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 211.2 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VIN_INT"
+		(shape input)
+		(at 121.92 142.24 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7da072b1-d1e6-53c6-b019-09c42ee21a0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "-6V_FE_FILT"
+		(shape input)
+		(at 121.92 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7fcd07bb-fcb5-5ea3-981d-049e3175e4e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "6V_JFET"
+		(shape input)
+		(at 121.92 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e09200c7-a324-581e-b04f-c88c833198cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 236.22 60.96)
+		(size 73.66 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "14db8441-baf7-5d76-a31c-7510c31bfb63")
+		(property "Sheetname" "03_Post_3Branch"
+			(at 236.22 59.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Post_3Branch.kicad_sch"
+			(at 236.22 113.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d"
+					(page "5")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 25.4 60.96)
@@ -112,102 +498,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 127 60.96)
-		(size 71.12 50.8)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(color 245 248 255 1)
-		)
-		(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
-		(property "Sheetname" "FE_CH1"
-			(at 127 59.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.8 1.8)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "02_FE_Channel.kicad_sch"
-			(at 127 113.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VIN_INT" input
-			(at 127 71.12 180)
-			(uuid "98656de1-4c5e-5495-9613-68d4aae88ada")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "6V_JFET" input
-			(at 127 81.28 180)
-			(uuid "97e7e615-58b3-5c80-b132-c218e9b53db3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "6V_FE_FILT" input
-			(at 127 91.44 180)
-			(uuid "d683b928-8ebd-53bc-9e57-4c02d9eca334")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "-6V_FE_FILT" input
-			(at 127 101.6 180)
-			(uuid "33d9d42b-59c3-560f-ae82-33f384899175")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "OUT_CH" output
-			(at 198.12 86.36 0)
-			(uuid "d5e1f1eb-2e5d-585d-8d37-a37e98553c21")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d"
-					(page "3")
 				)
 			)
 		)
@@ -309,8 +599,8 @@
 		)
 	)
 	(sheet
-		(at 236.22 60.96)
-		(size 73.66 50.8)
+		(at 172.72 195.58)
+		(size 137.16 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -322,9 +612,9 @@
 		(fill
 			(color 245 248 255 1)
 		)
-		(uuid "14db8441-baf7-5d76-a31c-7510c31bfb63")
-		(property "Sheetname" "03_Post_3Branch"
-			(at 236.22 59.46 0)
+		(uuid "878a9951-ba82-5e5e-b317-f34658c6b375")
+		(property "Sheetname" "05_MCU_Control"
+			(at 172.72 194.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -335,8 +625,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "03_Post_3Branch.kicad_sch"
-			(at 236.22 113.26 0)
+		(property "Sheetfile" "05_MCU_Control.kicad_sch"
+			(at 172.72 242.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -349,7 +639,7 @@
 		(instances
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d"
-					(page "5")
+					(page "7")
 				)
 			)
 		)
@@ -401,8 +691,8 @@
 		)
 	)
 	(sheet
-		(at 172.72 195.58)
-		(size 137.16 45.72)
+		(at 127 60.96)
+		(size 71.12 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -414,9 +704,9 @@
 		(fill
 			(color 245 248 255 1)
 		)
-		(uuid "878a9951-ba82-5e5e-b317-f34658c6b375")
-		(property "Sheetname" "05_MCU_Control"
-			(at 172.72 194.08 0)
+		(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
+		(property "Sheetname" "FE_CH1"
+			(at 127 59.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -427,8 +717,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "05_MCU_Control.kicad_sch"
-			(at 172.72 242.8 0)
+		(property "Sheetfile" "02_FE_Channel.kicad_sch"
+			(at 127 113.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -438,351 +728,61 @@
 				(justify left top)
 			)
 		)
+		(pin "VIN_INT" input
+			(at 127 71.12 180)
+			(uuid "98656de1-4c5e-5495-9613-68d4aae88ada")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_JFET" input
+			(at 127 81.28 180)
+			(uuid "97e7e615-58b3-5c80-b132-c218e9b53db3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_FE_FILT" input
+			(at 127 91.44 180)
+			(uuid "d683b928-8ebd-53bc-9e57-4c02d9eca334")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "-6V_FE_FILT" input
+			(at 127 101.6 180)
+			(uuid "33d9d42b-59c3-560f-ae82-33f384899175")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT_CH" output
+			(at 198.12 86.36 0)
+			(uuid "d5e1f1eb-2e5d-585d-8d37-a37e98553c21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d"
-					(page "7")
+					(page "3")
 				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 127 71.12) (xy 121.92 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37d3b6cc-1ff1-5dc0-9d94-65e93e537d55")
-	)
-	(wire
-		(pts
-			(xy 127 81.28) (xy 121.92 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26e19653-b567-53d1-ac73-915d3dd62e17")
-	)
-	(wire
-		(pts
-			(xy 127 91.44) (xy 121.92 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acf30f34-1127-5633-9a46-3965ff6a0f2e")
-	)
-	(wire
-		(pts
-			(xy 127 101.6) (xy 121.92 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95c79a9f-4a91-5139-b679-cd64cf979396")
-	)
-	(wire
-		(pts
-			(xy 198.12 86.36) (xy 203.2 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "764028a5-37ad-5783-aa22-733c9c7597e7")
-	)
-	(wire
-		(pts
-			(xy 127 142.24) (xy 121.92 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36d7b5fd-65bd-56bd-82f5-8eedfc8cd767")
-	)
-	(wire
-		(pts
-			(xy 127 152.4) (xy 121.92 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04b47dfb-1556-5b09-91f5-8c612a3d3fd4")
-	)
-	(wire
-		(pts
-			(xy 127 162.56) (xy 121.92 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1422ad2f-3cb3-5769-8550-1c66086fd00a")
-	)
-	(wire
-		(pts
-			(xy 127 172.72) (xy 121.92 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9422503-62fe-5f35-93cc-3837c10ef085")
-	)
-	(wire
-		(pts
-			(xy 198.12 157.48) (xy 203.2 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbf76e18-a3c0-5c38-8645-c50863c65933")
-	)
-	(global_label "VIN_INT"
-		(shape input)
-		(at 121.92 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a1b04a9-bf93-5b8c-b45c-46e0de3fadac")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "6V_JFET"
-		(shape input)
-		(at 121.92 81.28 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5ae3824e-ea05-5eec-8b39-949d72c5e0be")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "6V_FE_FILT"
-		(shape input)
-		(at 121.92 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2c63aa07-7be9-5b29-81eb-06d8588df19b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "-6V_FE_FILT"
-		(shape input)
-		(at 121.92 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7fcd07bb-fcb5-5ea3-981d-049e3175e4e0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "OUT_CH1"
-		(shape output)
-		(at 203.2 86.36 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2c90b14d-8edc-52dd-bea8-fb4e93bfd1bc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.2 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VIN_INT"
-		(shape input)
-		(at 121.92 142.24 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7da072b1-d1e6-53c6-b019-09c42ee21a0f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "6V_JFET"
-		(shape input)
-		(at 121.92 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e09200c7-a324-581e-b04f-c88c833198cd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "6V_FE_FILT"
-		(shape input)
-		(at 121.92 162.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3196e088-b223-519f-bf21-7f71c4fac93e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "-6V_FE_FILT"
-		(shape input)
-		(at 121.92 172.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6024d816-2b06-59a4-a002-3fc426f50d11")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.92 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "OUT_CH2"
-		(shape output)
-		(at 203.2 157.48 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d6c3249-2d56-5615-9f70-00dfd20a1a60")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.2 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
