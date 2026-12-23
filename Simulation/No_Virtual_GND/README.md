@@ -3,6 +3,7 @@
 > **当前状态**：`v13` 已通过自包含全量 Signoff 与 `.asc ↔ .cir` 精确一致校验（`0.000e+00 dB`），已在本地提交并打标签 **`sim-v13-signoff`**（暂未推送远程）。  
 > **额定输入保护范围**：`12 V` 全工况可靠防护（含关机态/`RUN` 态掉电反冲与 `S1M` 正向恢复滞后）+ `24 V` 偶发裕量（`48 V` 硬热插拔超出本版设计范围）。  
 > **`v13` 封版总报告**：[docs/V13_Freeze_Report.md](docs/V13_Freeze_Report.md)  
+> **`v13` 封版后上板准备（SHG 补偿闭环 + BOM 瘦身 P0/P1）**：[docs/V13_PostSignoff_BoardPrep_Report.md](docs/V13_PostSignoff_BoardPrep_Report.md)  
 > **`v1 → v13` 迭代汇总与进度**：[docs/Iteration_Summary_v1_to_v13.md](docs/Iteration_Summary_v1_to_v13.md)  
 > **`v13` 自包含全量 Signoff**：[tests/signoff_v13/SIGNOFF_V13_RESULTS.md](tests/signoff_v13/SIGNOFF_V13_RESULTS.md)  
 > **`v13` P1 包络与 BOM 红线**：[tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md](tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md)  
@@ -56,3 +57,5 @@
 - `tests/p1_envelope_v13/`：`v13` P1 包络仿真与 BOM 选型红线。
 - `tests/audit_v12/`、`tests/signoff_v12/`、`tests/p0_stability_direct/`：`v12` 验证归档。
 - `tests/input_clamp_v11/`、`tests/comp_v11/`、`tests/rail_pm6_pm5/`：历史验证归档。
+- `tests/shg_c55_v13/`：`v13` 封版后 SHG 极端批次补偿扫参与 C55=22p 兜底闭环（7 路 Tian + 噪声 + 阶跃）。
+- `tests/bom_slim_v13/`：`v13` 封版后 BOM 瘦身 P0（Csum 47µF）/ P1（钽→X7R+0.47Ω 阻尼）改前/改后对照。

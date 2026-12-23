@@ -38,3 +38,8 @@ _autosave-*
 !Simulation/archive/*.zip
 __pycache__/
 *.pyc
+
+# ---------------------------------------------------------------------------
+# Claude Code scratch workspace (probe decks, transient results, agent scratch)
+# ---------------------------------------------------------------------------
+.claude/

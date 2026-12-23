@@ -1,7 +1,7 @@
 # JFE2140 超低噪声前置放大器 — 跨电脑交接文档（`v13` 定版基线 `sim-v13-signoff`）
 
-> **更新日期**：2026-12-20  
-> **当前分支 / 标签**：`main`（已升级至 **`v13`** 并通过全量 Signoff，已在本地提交并打标签 **`sim-v13-signoff`**，暂未推送远程）  
+> **更新日期**：2026-12-23  
+> **当前分支 / 标签**：`main`（已升级至 **`v13`** 并通过全量 Signoff，封版标签 **`sim-v13-signoff`**；封版后新增上板准备验证，见 [V13_PostSignoff_BoardPrep_Report.md](Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md)）  
 > **当前里程碑**：`v13` 完成 5 项 P0 加固 + 2 项 P1 打磨优化——`R_in_u1/u15 = 1 kΩ + C_u1/u15_inp = 10 nF`（`±6V_FE` 掉电倒灌 `105.61 → 4.00 mA`，`U1 PM = 87.53°`）、`R_in_b1/b2/b2b = 680 Ω`（`Csum` 饱充翻转 `≤ 8.92 mA`）、`R_in_b3 = 220 Ω + BAV99`（`1 Vpk` `|V_id(OPA843)| ≤ 0.8859 V`）、环内有源滤波（`Cf_B1=120pF / Cf_B2a=82pF / Cf_B2b=100pF`）、四轨对称阻尼铁氧体磁珠（`±6V_FE` + `±5V_POST`，`10 MHz PSRR = 94.7 / 96.6 / 108.5 / 110.8 dB`），`.asc ↔ .cir` 最大差异 **`0.000e+00 dB`**。  
 > **用途**：在新电脑拉取仓库后先读本文件与 [V13_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md)，即可无缝衔接全部参数、实测数据、P1 BOM 红线与 KiCad 同步清单。
 
@@ -28,6 +28,9 @@
 | `Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt` | `v9` 历史偏置文件 |
 | `Simulation/No_Virtual_GND/README.md` | `v13` 改动与实测摘要 |
 | `Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md` | **`v13` 加固与封版总报告（首选入口）** |
+| `Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md` | **`v13` 封版后上板准备报告（SHG 补偿闭环 + BOM 瘦身 P0/P1 + 签核口径瑕疵）** |
+| `Simulation/No_Virtual_GND/tests/shg_c55_v13/` | SHG 极端批次补偿扫参 + C55=22p 兜底闭环（可复现脚本与数据） |
+| `Simulation/No_Virtual_GND/tests/bom_slim_v13/` | BOM 瘦身 P0（Csum 47µF）/ P1（钽→X7R+0.47Ω）改前后对照（可复现脚本与数据） |
 | `Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md` | **`v1 → v13` 迭代汇总、外部审查校准与项目进度报告** |
 | `Simulation/No_Virtual_GND/tests/signoff_v13/SIGNOFF_V13_RESULTS.md` | **`v13` 自包含全量 Signoff 报告（含 7 环 Tian / 四轨 PSRR / OOB / THD / `ol_flip` / 全工况掉电）** |
 | `Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md` | **`v13` P1 包络仿真与 BOM 选型红线报告** |
@@ -96,7 +99,10 @@
 | :--- | :---: | :--- |
 | 仿真 `v1 → v13`（含 5 P0 + 2 P1 打磨 + P1 包络） | ✅ 已封版 | `sim-v13-signoff`（`d8af4bd`），`.asc ↔ .cir` `0.000e+00 dB` |
 | 外部审查复核与客观口径校准 | ✅ 已归档 | 见 [Iteration_Summary_v1_to_v13.md](Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md)（`THD` / `KF` / `Rbias` / `CBB/MKP` / 磁保持 `G6KU-2`） |
-| `Hardware/LNA_Test/` KiCad 同步 → DRC → 打样 → 首测 | ⏳ 待开展 | 按 `v13` 定版参数与 BOM/PCB 红线实施 |
+| 封版后 SHG 极端批次补偿闭环 | ✅ 已验证 | C55/C56=22p 按批次选贴替代未验证的"C2→4.7pF"；7 路 Tian+噪声+阶跃全过，见 [V13_PostSignoff_BoardPrep_Report.md](Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md) 第一节 |
+| 封版后 BOM 瘦身 P0/P1 验证 | ✅ 已验证 | Csum 47µF + 钽→X7R+0.47Ω 阻尼，AC 零损失/恢复改善/PSRR 中段 −3.8dB 可接受；位号清单见报告 2.4 节 |
+| BOM 瘦身 P2/P3/P4 | ⏳ 待开展 | P2（1M Cg→2.2µF）/ P3（10M Cg→100nF，须重扫 U_B3 Tian）/ P4（100k 挡，先定 3Hz 规格） |
+| `Hardware/LNA_v13/` KiCad 同步 → DRC → 打样 → 首测 | ⏳ 进行中 | 按 `v13` 定版参数 + BOM/PCB 红线 + P0/P1 位号清单实施；磁珠 AG/PG 型号归属待核 |
 
 1. 拉取最新提交与标签：`git pull origin main --tags`（确认 `main` 指向最新提交且 `sim-v13-signoff` 仍对齐 `d8af4bd`；当前提交与标签暂仅打在本地）。
 2. 先读本文件、[Iteration_Summary_v1_to_v13.md](Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md)、[V13_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md) 与 [P1_ENVELOPE_V13_RESULTS.md](Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md) 即可掌握全部定版参数、BOM 硬约束与 PCB 布局红线。
