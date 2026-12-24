@@ -5,6 +5,7 @@
 > **`v13` 封版总报告**：[docs/V13_Freeze_Report.md](docs/V13_Freeze_Report.md)  
 > **`v13` 封版后上板准备（SHG 补偿闭环 + BOM 瘦身 P0/P1）**：[docs/V13_PostSignoff_BoardPrep_Report.md](docs/V13_PostSignoff_BoardPrep_Report.md)  
 > **🔴 阻塞画板：OPA843 差分输入低温超绝对最大值（定版自带隐患 + 钳位修法）**：[docs/V13_ColdTemp_AbsMax_Hazard.md](docs/V13_ColdTemp_AbsMax_Hazard.md)  
+> **精简审查（防御性堆料反向验证，只读分析未改动仿真）**：[docs/V13_Simplification_Review.md](docs/V13_Simplification_Review.md)  
 > **`v1 → v13` 迭代汇总与进度**：[docs/Iteration_Summary_v1_to_v13.md](docs/Iteration_Summary_v1_to_v13.md)  
 > **`v13` 自包含全量 Signoff**：[tests/signoff_v13/SIGNOFF_V13_RESULTS.md](tests/signoff_v13/SIGNOFF_V13_RESULTS.md)  
 > **`v13` P1 包络与 BOM 红线**：[tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md](tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md)  
@@ -61,3 +62,4 @@
 - `tests/shg_c55_v13/`：`v13` 封版后 SHG 极端批次补偿扫参与 C55=22p 兜底闭环（7 路 Tian + 噪声 + 阶跃）。
 - `tests/bom_slim_v13/`：`v13` 封版后 BOM 瘦身 P0（Csum 47µF）/ P1（钽→X7R+0.47Ω 阻尼）改前/改后对照。
 - `tests/p3_fix_v13/`：**OPA843 低温超 abs-max 隐患复现 + 5 条修复路径扫参 + 跨输入钳位全验证**（含 P2/P3 BOM 瘦身验证）。
+- `tests/simplify_v13/`：**精简审查：14 个删元件变体（信号侧）+ 去耦 PSRR 验证（电源侧）**，识别死重与吃性能的冗余。

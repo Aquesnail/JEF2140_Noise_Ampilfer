@@ -1,0 +1,23 @@
+=== 去耦电容的本职：PSRR 与轨传递峰化（删 10n/100n 后） ===
+--- BASE ---
+  +6V_FE    xfer_pk= -0.0011dB @      0.0kHz  PSRR 100k/1M/10M = 86.1/85.2/94.6
+  -6V_FE    xfer_pk= -0.0006dB @      0.0kHz  PSRR 100k/1M/10M = 89.3/88.3/96.5
+  +5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 95.5/94.7/108.5
+  -5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 99.6/98.7/110.8
+--- no10n ---
+  +6V_FE    xfer_pk= -0.0011dB @      0.0kHz  PSRR 100k/1M/10M = 86.1/85.1/94.1
+  -6V_FE    xfer_pk= -0.0006dB @      0.0kHz  PSRR 100k/1M/10M = 89.3/88.3/96.0
+  +5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 95.5/94.7/108.0
+  -5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 99.6/98.7/110.3
+--- no100n ---
+  +6V_FE    xfer_pk= -0.0011dB @      0.0kHz  PSRR 100k/1M/10M = 86.1/85.1/83.5
+  -6V_FE    xfer_pk= -0.0006dB @      0.0kHz  PSRR 100k/1M/10M = 89.3/88.2/85.3
+  +5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 95.5/94.6/97.3
+  -5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 99.6/98.6/99.6
+--- no_both ---
+  +6V_FE    xfer_pk= -0.0011dB @      0.0kHz  PSRR 100k/1M/10M = 86.1/85.1/84.0
+  -6V_FE    xfer_pk= -0.0006dB @      0.0kHz  PSRR 100k/1M/10M = 89.3/88.2/85.8
+  +5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 95.5/94.6/97.8
+  -5V_POST  xfer_pk= -0.0000dB @      0.0kHz  PSRR 100k/1M/10M = 99.6/98.6/100.1
+
+[exited with code 0]

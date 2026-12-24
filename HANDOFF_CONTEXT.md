@@ -40,6 +40,8 @@
 | `Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md` | **封版后上板准备报告（SHG 闭环 + BOM P0/P1 + 方法学瑕疵 + 位号清单）** |
 | `Simulation/No_Virtual_GND/docs/V13_ColdTemp_AbsMax_Hazard.md` | **🔴 阻塞画板的安全隐患报告（OPA843 低温超 abs-max + 钳位修法 + 5 路径对比）** |
 | `Simulation/No_Virtual_GND/tests/p3_fix_v13/` | **隐患复现与钳位修法全套可复现脚本与数据（含 P2/P3 验证、5 路径扫参、钳位全验证）** |
+| `Simulation/No_Virtual_GND/docs/V13_Simplification_Review.md` | **精简审查报告（防御性堆料反向验证：10 颗可删 / 5 颗边际 / 3 类必留 / 4 颗寄生占位待查 KiCad）** |
+| `Simulation/No_Virtual_GND/tests/simplify_v13/` | 精简审查可复现脚本与数据（14 删元件变体 + 去耦 PSRR 验证） |
 | `Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md` | `v1 → v13` 迭代汇总、外部审查校准与进度 |
 | `Simulation/No_Virtual_GND/tests/signoff_v13/` | **v13 自包含全量 Signoff（脚本 + 7 环 Tian/四轨 PSRR/OOB/THD/ol_flip/掉电）** |
 | `Simulation/No_Virtual_GND/tests/p1_envelope_v13/` | **v13 P1 包络仿真与 BOM 选型红线** |
