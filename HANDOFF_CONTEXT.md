@@ -3,6 +3,11 @@
 > **更新日期**：2026-12-23
 > **当前分支 / 标签**：`main`，**已推送远程** `origin/main`（HEAD `03a667a`）。封版标签 **`sim-v13-signoff`** 指向封版基线 `d8af4bd`；`main` 在其后另有封版后增量（`a4e6642` 原理图整理 + `03a667a` 上板准备验证）。**标签 ≠ main HEAD 是正常的**：标签冻结封版那一刻，main 继续演进。
 > **当前里程碑**：`v13` 完成 5 项 P0 加固 + 2 项 P1 打磨（详见 [V13_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md)）；封版后新增 **SHG 极端批次补偿闭环**（C55/C56=22p 按批次选贴）与 **BOM 瘦身 P0/P1 验证**（Csum 47µF + 钽→X7R+0.47Ω 阻尼），详见 [V13_PostSignoff_BoardPrep_Report.md](Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md)。
+>
+> ## 🔴 阻塞画板：OPA843 差分输入低温超绝对最大值
+> **`v13` 定版自带隐患，与 BOM 瘦身无关，保留原 BOM 也修不好。** 极性翻转工况下 `|V_id(OPA843)|` 在 **约 20°C 以下即超手册 ±1.2V**（10°C=1.2395V / 0°C=1.2702V / −20°C=1.3308V），签核只测了 27°C 单点（余量仅 12.9mV）。已用 20× 步长细化证实非数值伪影。失效机理为**发射结反向偏置导致的累积性 β 退化**——会悄悄抬高底噪与失调，不冒烟、不可逆。
+> **必修方案（已全温度全工况验证）**：跨 `B3_INP`↔`B3_FB`（OPA843 同相端↔反相端）**反并联 2 颗 BAV99**，复用已有料号。噪声**零影响**、频响**零损失**、最坏余量 **+452mV**（提升 35×）。代价：`U_B3` PM 83.73→74.65°（充裕）、**`U_BUF` PM 46.36→44.96°（全设计最低，布局须留意）**。
+> **详见 [V13_ColdTemp_AbsMax_Hazard.md](Simulation/No_Virtual_GND/docs/V13_ColdTemp_AbsMax_Hazard.md)（含机理、5 条修复路径对比、24 组应力数据）。画板前必须先加此钳位。**
 > **用途**：新电脑/新智能体拉取仓库后**先读本文件**，再按第 1 节索引深入。本文件含操作级陷阱（第 5 节）、存疑数字（第 6 节）、板-仿偏差（第 7 节）、操作约束（第 8 节）——**这些是接手必读，不要跳过**。
 
 ---
@@ -33,6 +38,8 @@
 | `Simulation/No_Virtual_GND/README.md` | `v13` 改动与实测摘要 |
 | `Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md` | **`v13` 加固与封版总报告（首选入口）** |
 | `Simulation/No_Virtual_GND/docs/V13_PostSignoff_BoardPrep_Report.md` | **封版后上板准备报告（SHG 闭环 + BOM P0/P1 + 方法学瑕疵 + 位号清单）** |
+| `Simulation/No_Virtual_GND/docs/V13_ColdTemp_AbsMax_Hazard.md` | **🔴 阻塞画板的安全隐患报告（OPA843 低温超 abs-max + 钳位修法 + 5 路径对比）** |
+| `Simulation/No_Virtual_GND/tests/p3_fix_v13/` | **隐患复现与钳位修法全套可复现脚本与数据（含 P2/P3 验证、5 路径扫参、钳位全验证）** |
 | `Simulation/No_Virtual_GND/docs/Iteration_Summary_v1_to_v13.md` | `v1 → v13` 迭代汇总、外部审查校准与进度 |
 | `Simulation/No_Virtual_GND/tests/signoff_v13/` | **v13 自包含全量 Signoff（脚本 + 7 环 Tian/四轨 PSRR/OOB/THD/ol_flip/掉电）** |
 | `Simulation/No_Virtual_GND/tests/p1_envelope_v13/` | **v13 P1 包络仿真与 BOM 选型红线** |
@@ -76,6 +83,11 @@
 ---
 
 ## 3. 下一步待办清单与硬约束
+
+### P0-0（🔴 阻塞项，先于一切 BOM 优化）
+- **跨 OPA843 差分输入加钳位**：`D_clp B3_INP B3_FB BAV99` + `D_cln B3_FB B3_INP BAV99`（原对地钳位 `D_b3p/D_b3n` 保留）。修 `v13` 定版自带的低温超 abs-max 隐患，见 [V13_ColdTemp_AbsMax_Hazard.md](Simulation/No_Virtual_GND/docs/V13_ColdTemp_AbsMax_Hazard.md)。
+- **`U_BUF` 布局**：加钳位后 PM 46.36→**44.96°**，成为全设计最低裕度。`BUF_OUT → OPA843` `<5mm` 红线严格执行，钳位器件就近放置。
+- **首板必测**：0°C / −20°C 极性翻转下实测 `|V_id(OPA843)|`，确认钳位生效。
 
 ### P0（KiCad 原理图与 4 层 PCB 严格合入项）
 - **保护与限流**：`2.2 Ω (1206)` + `S1M` + `R_relay` + `4.7 Ω` + `BAV199`；`R_in_b1/b2/b2b = 680 Ω`、`R_in_buf = 470 Ω`、`R_in_b3 = 220 Ω + 反并联 BAV99`；`R_in_u1/u15 = 1 kΩ` + `C_u1_inp/u15_inp = 10 nF C0G` 接 `-6V_FE_FILT`。
@@ -131,6 +143,10 @@
 6. **PSRR 归一化**：签核用 `20log10(av1k_linear / |Vout_rail(f)|)`，av1k 来自信号 AC。若用 `-20log10|Vout|`（隐含 av=1）会差一个 av1k_db（OUT_10M 约 52.36dB）。
 7. **SHG 角 C2 硬编码**：`build_netlist` SHG 分支硬编码 C2=3.65pF（=3.9-0.25 容差下限）、C10/C16=0.2pF（走线寄生上限），无扫参入口。要扫 C2/C55 须自行开放参数（见 tests/shg_c55_v13/sweep_shg.py 做法）。
 8. **scope 负载仅在脚本**：出厂主网表无 1MΩ//115pF 示波器负载，签核 harness 在 `load_v13_base()` 里追加。直接跑出厂 .asc/.cir 的 OUT_100K/OUT_1M 频响与签核不同。
+9. **`ac_metrics` 固定用 1kHz 参考**：一旦改动使低频拐点上移（如 Cg 减小），1kHz 落入滚降区，`pkMid`/`f_hi`/`err@10M` 全部失真。本轮 P3 曾报出 `pkMid +22.07dB` 的假峰化——实为 `52.36(通带) − 30.29(1kHz滚降值)` 的算术差，绝对增益平台与出厂逐位相同。**改拐点后须用通带内参考（如 1MHz）重算。**
+10. **abs-max 判据必须全温度扫描**：单 27°C 点不足以判余量。凡余量 <100mV 的绝对最大值判据，至少扫 27/10/0/−20°C。本轮据此发现定版自带的低温超限隐患。
+11. **"稳定"≠"不损坏"**：Tian 测小信号自激，abs-max 测大信号损伤，两类独立失效。7 路 Tian 全过（U_B3 83.73°）仍可能超 abs-max。两类都要查。
+12. **`s.build` 默认 `shg=True`**：写新探针若未显式传 `shg=False`，会静默跑成 SHG 角（U5 PM 37.11° 而非 NOM 49.34°）。本轮曾因此差点误判基线。
 
 ---
 
@@ -139,7 +155,9 @@
 | 数字 | 星号 | 出处 |
 | :--- | :--- | :--- |
 | `THD = 0.000000%` | **宏模型假象**：OPA843/OPA161x 行为级宏模型不预测真实谐波失真，`.four 10k` 仅单频点；只用于确认 BAV99 在 3.5mVpk 未误导通。真实 HD2/HD3 须首板实测 | V13_Freeze_Report 残留项 |
-| `\|V_id(OPA843)\| = 1.1871V`（ol_flip） | **距 abs-max ±1.2V 仅 12.9mV（1%）**；且宏模型不预测真实 slew/温度，冷态 Vf 升高可能更逼近极限 | SIGNOFF_V13 第七节 |
+| `\|V_id(OPA843)\| = 1.1871V`（ol_flip） | **🔴 已证实：约 20°C 以下超 abs-max**（10°C=1.2395 / 0°C=1.2702 / −20°C=1.3308V）。签核仅测 27°C 单点。**必修钳位，见隐患报告** | SIGNOFF_V13 第七节 + [隐患报告](Simulation/No_Virtual_GND/docs/V13_ColdTemp_AbsMax_Hazard.md) |
+| `U_BUF PM = 46.36°` | **加跨输入钳位后降至 44.96°**，成为全设计最低裕度（低于 45° 门槛 0.04°），布局寄生须留意 | 钳位全验证 B 项 |
+| `pkMid` / `f_hi` / `err@10M`（改低频拐点后） | **1kHz 参考失效**：拐点上移后 1kHz 落入滚降区，产生 `+22dB` 等伪影。须改用通带参考 | 第 5 节陷阱 9 |
 | `U_B3 Tian PM = 83.73°` | **自检差 -2.7~-3.2dB**（其余环路 ≤0.2dB），探针有效性存疑，PM 可信度待核 | SIGNOFF_V13 第二节 |
 | `SHG PM = 37.11°` | **Rs=0 口径**；Rs=50 下 36.01°（低 1.1°）；全套最低 PM 却被标"参考角" | 第 5 节陷阱 1 |
 | 低频噪声 1Hz/10Hz 头条值 | **KF=2.6e-18 校准口径**；出厂 .cir 跑的是 KF=0.04e-18 乐观值，两者不可混 | 第 5 节陷阱 3 |
@@ -168,6 +186,8 @@ PRINCIPLE: 主网表 New_3Branch_100k_1M_10M.cir / .asc / 模型库 Simulation/m
            所有验证用只读探针，网表变换在内存/scratch 完成，不回写主文件。
 PROBE:     探针网表与临时产物落 .claude/scratch/（已 gitignore）；收编进 tests/ 的脚本须用仓库相对路径。
            探针脚本不得含删除操作（unlink/rmtree/shutil）；原签核 cleanup_tmp 的删除逻辑不要继承。
+REQUIRED:  画板前必须先加 OPA843 差分输入钳位（D_clp/D_cln: B3_INP<->B3_FB 反并联 BAV99）。
+           v13 定版在约 20C 以下超 abs-max，属阻塞项，不是首板观察项。
 FORBIDDEN: C206（10nF C0G，U1 环 PM 关键件）绝不动。
            C207/C208（VG 旁路钽）保留钽或换薄膜/C0G，不换 X7R（压电微音风险）。
            C_u1_inp/C_u15_inp（10nF C0G 接 -6V_FE_FILT）绝不动。
