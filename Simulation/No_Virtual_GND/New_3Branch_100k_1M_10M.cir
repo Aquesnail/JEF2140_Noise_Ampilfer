@@ -1,4 +1,4 @@
-* JFE2140 Composite Front-End (v14: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail X7R+0.47R FB, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B no Cin_hf, Rbias=220K, 2.2R+S1M+4.7R+BAV199, Csum=10uF BP, v14 Overload Fast Recovery: STM32G071 COMP1/2 330K/78.7K/33K+47nF + 2x G6KU-2F-Y K103/K401, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+GND&Cross-Input BAV99, Active Cf_B1/B2a/B2b, Cg=440uF/220uF/1uF, C2/C14=3.9pF, C55/C56=10pF [SHG:22pF], 50R OUT_10M) + 3-Branch Post-Stage
+* JFE2140 Composite Front-End (v14 FINAL: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail X7R+0.47R FB, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 5x470nF 50V 1206 C0G [2.35uF], Rbias=1Meg, 2.2R+S1M+4.7R+BAV199, Csum=10uF BP, v14 Fast Recovery: STM32G071 COMP1/2 330K/78.7K/33K+47nF + 2x GAQY221S PhotoMOS [100R+6pF], R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+GND&Cross-Input BAV99, Active Cf_B1/B2a/B2b, Cg=440uF/220uF/1uF, C2/C14=3.9pF, C55/C56=10pF [SHG:22pF], 50R OUT_10M) + 3-Branch Post-Stage
 X§U2 N011 N013 N015 6V_JFET -6V_FE_FILT JFEx140
 X§U3 N012 N014 N015 6V_JFET -6V_FE_FILT JFEx140
 R6 6V_JFET VO1- 1.3K
@@ -109,16 +109,19 @@ Cfilt_22u 6V_JFET 0 10uF Rser=20m Lser=1nH
 Cfilt_100n 6V_JFET 0 100nF Rser=20m Lser=1nH
 Cfilt_10n 6V_JFET 0 10nF Rser=20m Lser=0.6nH
 * ============================================================================
-* INPUT DC-BLOCKING (2x 2.2uF CL23B 63V) + 2.2R LIMITER + S1M + 4.7R ISO + BAV199 TWO-STAGE CLAMP
+* INPUT DC-BLOCKING (5x 470nF 50V 1206 C0G = 2.35uF, zero DA) + 1Meg BIAS + 2.2R LIMITER + onsemi S1M + 4.7R ISO + BAV199 TWO-STAGE CLAMP
 * ============================================================================
 R_lim_in VIN VIN_LIM 2.2R
 R_pre VIN_LIM VIN_PRE 100R
 * RUN mode: short R_pre (comment out R_run_sw for PRECHARGE mode: +12V surge <= 120mA)
 R_run_sw VIN_LIM VIN_PRE 0.05
-Cin1a VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
-Cin1b VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1a VIN_PRE VIN_AC 470nF Rser=8m Lser=1.2nH
+Cin1b VIN_PRE VIN_AC 470nF Rser=8m Lser=1.2nH
+Cin1c VIN_PRE VIN_AC 470nF Rser=8m Lser=1.2nH
+Cin1d VIN_PRE VIN_AC 470nF Rser=8m Lser=1.2nH
+Cin1e VIN_PRE VIN_AC 470nF Rser=8m Lser=1.2nH
 * v13-r3: removed Cin_hf1 (100nF) & Cin_hf2 (10nF) to eliminate 7.82 MHz parallel LC anti-resonance (Re=0.97R)
-Rbias_ac VIN_AC 0 220K
+Rbias_ac VIN_AC 0 1Meg
 * Stage-1 high-surge anti-parallel silicon clamp (S1M / 1N4007 class, I_FSM=30A, r_0~201MOhm)
 D_s1p VIN_AC 0 S1M
 D_s1n 0 VIN_AC S1M
@@ -146,9 +149,11 @@ Csum2c OUT2 OUT2_AC 100nF Rser=20m Lser=1nH
 Rsum2 OUT2_AC VSUM 220R
 
 Rsum_gnd VSUM 0 10K
-* v14 Overload Fast Recovery: K103 (VIN_AC) & K401 (VSUM) open-contact capacitances + OUT1 -> STM32G071 COMP1/2 (PB2) divider
-C_k103_off VIN_AC 0 1pF
-C_k401_off VSUM 0 1pF
+* v14 Overload Fast Recovery: 2x SUPSiC GAQY221S PhotoMOS (R110/R420=100R + Cout=6pF OFF-state) + OUT1 -> STM32G071 COMP1/2 (PB2) divider
+R_k103_off VIN_AC N_K103_OFF 100R
+C_k103_off N_K103_OFF 0 6pF
+R_k401_off VSUM N_K401_OFF 100R
+C_k401_off N_K401_OFF 0 6pF
 V_3v3_cmp VDD_3V3 0 3.3
 R_cmp_in OUT1 CMP_IN 330K
 R_cmp_hi VDD_3V3 CMP_IN 78.7K

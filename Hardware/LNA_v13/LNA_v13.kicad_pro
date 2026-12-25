@@ -622,7 +622,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "\u4f4d\u53f7"
+      "sort_field": "位号"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -665,7 +665,7 @@
         "uuid": "c6ed8377-99a3-5428-b89d-c4db0e824b1d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C563,C566-568",
     "variants": []
   },
   "sheets": [
