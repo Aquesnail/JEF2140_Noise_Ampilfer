@@ -1,12 +1,13 @@
 # JFE2140 超低噪声前置放大器 — 跨电脑/跨智能体交接文档（`v14` 封板基线）
 
 > **更新日期**：2026-12-25
-> **当前分支 / 里程碑**：`main` 本地已演进至 **`v14` 封板基线**（未提交，待用户核对后提交；历史基线 `b606650` 为 `v13-r3`、`d8af4bd` 为 `sim-v13-signoff`）。
+> **当前分支 / 里程碑**：`main` 已演进至 **`v14` 封板基线（含单管 `BC847` 尾流环方案 A 加固）**（历史基线 `b606650` 为 `v13-r3`、`d8af4bd` 为 `sim-v13-signoff`）。
 > **重大状态变更（`v13-r3 → v14`）**：
-> - ✅ **输入端全面升级（`5×470 nF 50 V 1206 C0G + 1 MΩ MELF + onsemi S1M`）**：彻底消灭 `CL23B`（PET）介质吸收回弹与高温漏电饱和；全频段底噪优于 `v13-r3`（`DS KF=2.6e-18`：`10 Hz = 2.703`、`100 kHz = 1.284 nV/√Hz`，`RMS 10 Hz–100 kHz = 0.406 µVrms`）；`|Z_in| @ 10 Hz = 905.0 kΩ`（`4.2×` 提升）；`+12 V` 浪涌能量降 **`2.3×`**（`0.085 mJ`、`2.31 A`）。
+> - ✅ **输入端全面升级（`5×470 nF 50 V 1206 C0G + 1 MΩ MELF + onsemi S1M`）**：彻底消灭 `CL23B`（PET）介质吸收回弹与高温漏电饱和；全频段底噪优于 `v13-r3`（`DS KF=2.6e-18`：`10 Hz = 2.703`、`100 kHz = 1.285 nV/√Hz`，`RMS 10 Hz–100 kHz = 0.406 µVrms`）；`|Z_in| @ 10 Hz = 905.0 kΩ`（`4.2×` 提升）；`+12 V` 浪涌能量降 **`2.3×`**（`0.085 mJ`、`2.31 A`）。
 > - ✅ **全自动毫秒级过载恢复闭环落地**：`Csum1/2` 减至 `10 µF BP`；新增 `STM32G071` 内置 `COMP1/COMP2` 窗口检测（`PB2`）+ **`2× SUPSiC GAQY221S`（`SOP-4` PhotoMOS，`R110/R420 = 100 Ω`，`PB4/PB5` 经 `R606/R607 300 Ω` 直驱）**；删除 `U604 (116B)`、`C609`、`C610` 及面板按键 `SW101`、`R104`（手动归零改由固件复用 `SW601` 脉冲触发）。`OUT_10M` 过载恢复从 `5.42 s` 缩至 **`2.1–15.2 ms`**（最高 **`530×`**）。
-> - ✅ **仿真 ↔ KiCad 10 原理图全绿签核**：`.cir ↔ .asc` 在 `1 Hz – 100 MHz` 801 点精确等价（`max |ΔdB| = 5.507e-13 dB`）；`Hardware/LNA_v13/` 7 张分层图纸 **`kicad_sch_erc` `0` error / `0` warning**（224 器件）。
-> - ➡️ **当前所处阶段**：**用户正在手动进行 4 层 PCB Layout**（切勿擅自覆盖 `LNA_v13.kicad_pcb`，在 PCBnew 按 `F8` 即可同步 `v14` 原理图网表变更）。
+> - ✅ **尾电流源单管化与全工艺角加固（方案 A）**：`Q204/Q304` 由难布线的 `BCM847BS (SOT-363)` 换为单管 **`BC847C (SOT-23)`**（`BC847B/C` 通用），并在 `U201B/U301B` 尾流伺服环补 **`R213/R313 (1 kΩ 0603)` + `C213/C313 (47 pF C0G 0402)`** 局部高频反馈；修复 `Simulation/models/BC847.txt` 子电路引脚映射与 `BC847.asy`；全工艺角（`-20~+85 °C`、`BF=110~800`、`RB≤300 Ω`、`TF≤1.5 ns`、`C_em≤10 pF`）下 `U1 PM ≥ 80.45°`，`-6V_FE` `10 MHz` PSRR 提升至 **`98.6 dB`**。
+> - ✅ **仿真 ↔ KiCad 10 原理图全绿签核**：`.cir ↔ .asc` 在 `1 Hz – 100 MHz` 801 点精确等价（`max |ΔdB| = 5.758e-13 dB`）；`Hardware/LNA_v13/` 7 张分层图纸 **`kicad_sch_erc` `0` error**（228 器件）。
+> - ➡️ **当前所处阶段**：**用户正在手动进行 4 层 PCB Layout**（切勿擅自覆盖 `LNA_v13.kicad_pcb`；在 Eeschema 重载图纸后，于 PCBnew 按 `F8` 即可将 `Q204/Q304` 原位换为 `SOT-23` 并导入 `R213/R313`、`C213/C313`）。
 > **首选入口**：先读本文件，再读 [V14_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md)。
 
 ---
@@ -27,14 +28,15 @@
 | 路径（相对仓库根） | 说明 |
 | :--- | :--- |
 | `HANDOFF_CONTEXT.md` | 本交接文档（`v14` 封板基线） |
-| `Hardware/LNA_v13/` | **唯一活 KiCad 10 工程**（`rev v14`：`C102–C106` `5×470nF C0G`、`R105=1M`、`C401/403=10uF BP`、`K103/K401=GAQY221S`、`R606/607=300R`、`PB2 COMP1/2`，删 `SW101/R104/U604/C609/C610`；ERC `0` error / `0` warning） |
+| `Hardware/LNA_v13/` | **唯一活 KiCad 10 工程**（`rev v14`：`C102–C106` `5×470nF C0G`、`R105=1M`、`Q204/Q304=BC847C SOT-23`、`R213/R313=1K`、`C213/C313=47pF C0G`、`C401/403=10uF BP`、`K103/K401=GAQY221S`、`R606/607=300R`、`PB2 COMP1/2`；ERC `0` error，228 器件） |
 | `Hardware/LNA_v13/libs/project/lna_v13_parts.kicad_sym` | 项目自定义符号库（已含 `GAQY221S`、`Omron_G6KU-2` 等） |
 | `Hardware/archive/LNA_pre_v10/`、`LNA_Test_pre_v10/` | 归档旧版（v10 前拓扑，勿用） |
-| `Simulation/models/` | 唯一共享模型库（`BAV199/BCM847/jfex140/OPA161x/OPA843_LT2410` 等） |
-| `Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc` / `.cir` | **`v14` 终版仿真图形与主网表**（`.asc ↔ .cir` `1 Hz – 100 MHz` 801 点 `max \|ΔdB\| = 5.507e-13 dB`） |
+| `Simulation/models/` | 唯一共享模型库（`BAV199/BC847(已修子电路引脚)/BCM847/jfex140/OPA161x/OPA843_LT2410` 等） |
+| `Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc` / `.cir` | **`v14` 终版仿真图形与主网表**（`.asc ↔ .cir` `1 Hz – 100 MHz` 801 点 `max \|ΔdB\| = 5.758e-13 dB`） |
 | `Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt` | 具名节点偏置文件（加速 `.op` 收敛） |
 | `Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md` | **`v14` 封板报告（首选入口：全量签核指标、BOM 变更、KiCad 签核、Layout 铁律）** |
 | `Simulation/No_Virtual_GND/tests/signoff_v14/verify_v14.py` | **`v14` 终版一键可复现校验脚本**（自动定位 LTspice，零污染） |
+| `Simulation/No_Virtual_GND/tests/bjt_corner_v14/` | **`v14` 单管 `BC847` 全工艺角验证脚本与报告**（`run_bjt_corner_v14.py` + `BJT_CORNER_V14_RESULTS.md`） |
 | `Simulation/No_Virtual_GND/docs/V13_R3_Final_Freeze_Report.md` | `v13-r3` 历史封板报告（`D402` + BOM 瘦身 + 精简纠偏） |
 | `Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md` | `v13` 原始 5 P0 + 2 P1 加固报告 |
 
@@ -44,13 +46,13 @@
 
 ### 2.1 双域供电（`4S` 居中抽头 `2S+2S` → 4 颗独立 LDO + 对称阻尼磁珠）
 - **前端 `±6.0 V` + 后级 `±5.0 V`**：`TPS7A49/TPS7A30`（或 `TPS7A47/TPS7A33`），4 轨磁珠统一 **`BLM18PG601SN1D`**，出口 **`2× 0805 10 µF 25 V X7R` + `1× 0603 0.47 Ω` 串联阻尼（`R512–R515`）** 接地，并联 **`100 nF // 10 nF` C0G 直接接地**。
-  - 四轨传递峰化 `≤ 0.000 dB`；`10 MHz` PSRR = **`94.8 / 96.8 / 108.7 / 111.0 dB`**；`100 kHz–1 MHz` = `81.6–95.8 dB`。
-- **`6V_JFET`**：`+6V_FE_FILT` 经 `15 Ω` + `2× 10 µF 25 V X7R // 100 nF // 10 nF` 至 `5.86029 V`。
+  - 四轨传递峰化 `≤ 0.000 dB`；`10 MHz` PSRR = **`94.8 / 98.6 / 108.7 / 111.0 dB`**；`100 kHz–1 MHz` = `81.6–95.8 dB`。
+- **`6V_JFET`**：`+6V_FE_FILT` 经 `15 Ω` + `2× 10 µF 25 V X7R // 100 nF // 10 nF` 至 `5.86034 V`。
 - **接地与充电边界**：**MCU + 模拟中点 GND + 金属屏蔽机壳在输入 SMA/BNC 外壳单点共地**；采用可拆卸外置双 2S 平衡充电（严禁非隔离板载 4S USB 充电地直连 GND）；测量期 `STM32G071` 进 `STOP`（`< 10 µA`）。
 
-### 2.2 双路并联差分前端（`JFE2140 + MMBFJ309 + OPA1612`）
-- `Rd = 1.3 kΩ`（0.1% 薄膜/MELF），尾电流 `R9/R19 = 1.15 kΩ`，`N_TB` 旁路换 `0805 10 µF 25 V X7R`；**`VG` 旁路 `C207–208 / C307–308` 保留钽电容**；**`C206/C306`（`10 nF C0G` 接 `-6V_FE_FILT`）严禁改动**。
-- `C2/C14 = 3.9 pF`、`C55/C56 = 10 pF` 出厂；**SHG 极端批次兜底**：若首板 `100 µV` 阶跃过冲 `> 15%`，按批次选贴 **`C55/C56 = 22 pF` (0402 C0G)**（实测 `SHG 0 °C U5 PM = 45.48°`）。
+### 2.2 双路并联差分前端（`JFE2140 + MMBFJ309 + BC847C + OPA1612`）
+- `Rd = 1.3 kΩ`（0.1% 薄膜/MELF），尾电流管 **`Q204/Q304 = BC847C`（`SOT-23` 单管，`BC847B/C` 通用）** + `R9/R19 = 1.15 kΩ` + 尾流环局部高频反馈 **`R213/R313 = 1 kΩ (0603)` + `C213/C313 = 47 pF C0G (0402)`**（`-20~+85 °C` 最坏 BJT 角 + `10 pF` 寄生下 `U1 PM ≥ 80.45°`）；`N_TB` 旁路 `0805 10 µF 25 V X7R`；**`VG` 旁路 `C207–208 / C307–308` 保留钽电容**；**`C206/C306`（`10 nF C0G` 接 `-6V_FE_FILT`）严禁改动**。
+- `C2/C14 = 3.9 pF`、`C55/C56 = 10 pF` 出厂；**SHG 极端批次兜底**：若首板 `100 µV` 阶跃过冲 `> 15%`，按批次选贴 **`C55/C56 = 22 pF` (0402 C0G)**（实测 `SHG 0 °C U5 PM = 45.49°`）。
 
 ### 2.3 输入保护、自动快放与三路后级（`v14` 终版参数）
 - **输入与自动快放**：
@@ -63,11 +65,11 @@
   - `OUT_1M`：`69.974 dB` / **`11.18 Hz – 0.9827 MHz`**（每级 `Cg = 1×220 µF BP + 100 nF`，`100 Hz = -0.044 dB`）；
   - `OUT_10M`（`50 Ω`）：`52.334 dB` / **`1.579 kHz – 11.9063 MHz`**（`Cg = 2×470 nF 1206 C0G`，`10 kHz = -0.075 dB`，`10 MHz = -1.324 dB`）；
   - **`OPA843` 双重钳位**：`R_in_b3 = 220 Ω` + 对地 `D401 (BAV99)` + 跨输入 `D402 (BAV99)`，`-20 °C` 极性翻转 `|V_id| = 0.6926 V`（裕量 **`+507.4 mV`**）。
-- **稳定性（7 环 Tian, `Rs=0`）**：`U5 = 49.09°`、`U1 = 87.53°`、**`U_BUF = 45.70°`**、`U_B1 = 69.10°`、`U_B2a = 71.92°`、`U_B2b = 71.61°`、`U_B3 = 74.78°`。
-- **噪声（`DS KF=2.6e-18`, `Rs=0`）**：`27 °C`: `1 Hz = 12.38`、`10 Hz = 2.703`、`100 Hz = 1.461`、`1 kHz = 1.302`、`100 kHz = 1.284`、`10 MHz = 1.301 nV/√Hz`，`RMS (10 Hz–100 kHz) = 0.406 µVrms`；`55 °C` 高温 `S1M` 角（`r₀=500 kΩ`）：`10 Hz = 2.971`，`RMS = 0.406 µVrms`。
+- **稳定性（7 环 Tian, `Rs=0`）**：`U5 = 49.11°`、`U1 = 83.17°`（最坏慢角 `-20 °C + 10 pF` = `80.45°`）、**`U_BUF = 45.70°`**、`U_B1 = 69.10°`、`U_B2a = 71.92°`、`U_B2b = 71.61°`、`U_B3 = 74.78°`。
+- **噪声（`DS KF=2.6e-18`, `Rs=0`）**：`27 °C`: `1 Hz = 12.38`、`10 Hz = 2.703`、`100 Hz = 1.462`、`1 kHz = 1.302`、`100 kHz = 1.285`、`10 MHz = 1.302 nV/√Hz`，`RMS (10 Hz–100 kHz) = 0.406 µVrms`；`55 °C` 高温 `S1M` 角（`r₀=500 kΩ`）：`10 Hz = 2.972`，`RMS = 0.407 µVrms`。
 - **闭环自动恢复（`GAQY221S`, `40 ms` 脉冲）**：
-  - `+1 V / 2 ms`：`OUT_100K = 128.8 / 322.2 ms`、`OUT_1M = 100.4 / 166.4 ms`、**`OUT_10M = 2.1 / 3.7 ms`**；
-  - `+12 V` 热插拔：`OUT_100K = 38.6 / 287.4 ms`、`OUT_1M = 101.0 / 174.4 ms`、**`OUT_10M = 5.9 / 15.2 ms`**（`I_k103 ≤ 4.50 mA`）。
+  - `+1 V / 2 ms`：`OUT_100K = 128.9 / 322.2 ms`、`OUT_1M = 100.3 / 166.4 ms`、**`OUT_10M = 2.1 / 3.7 ms`**；
+  - `+12 V` 热插拔：`OUT_100K = 38.6 / 287.3 ms`、`OUT_1M = 101.0 / 174.3 ms`、**`OUT_10M = 5.9 / 15.2 ms`**（`I_k103 ≤ 4.95 mA`）。
 - **`+12 V` 热插拔浪涌**：`I_pk = 2.31 A`（`1.15 A`/触点）、`P_pk(R101) = 11.7 W`、`E(R101) = 0.085 mJ`、`max V(VIN_INT) = 0.890 V`。
 
 ---
@@ -90,8 +92,8 @@
 | 阶段 | 状态 | 说明 |
 | :--- | :---: | :--- |
 | 仿真 `v1 → v13-r3`（含 Blocker 闭环 + BOM/精简裁决） | ✅ 已封版 | 历史提交 `b606650` |
-| **`v14` 升级（`5×470nF C0G + 1M + GAQY221S` 自动快放）仿真签核** | ✅ 已完成 | [V14_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md) + [verify_v14.py](Simulation/No_Virtual_GND/tests/signoff_v14/verify_v14.py) |
-| **`Hardware/LNA_v13/` 原理图 `v14` 同步与 ERC 签核** | ✅ 已完成 | 7 张图纸，**ERC `0` error / `0` warning**，224 器件 |
+| **`v14` 升级（`5×470nF C0G + 1M + GAQY221S` + 单管 `BC847` 方案 A）仿真签核** | ✅ 已完成 | [V14_Freeze_Report.md](Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md) + [verify_v14.py](Simulation/No_Virtual_GND/tests/signoff_v14/verify_v14.py) + [BJT_CORNER_V14_RESULTS.md](Simulation/No_Virtual_GND/tests/bjt_corner_v14/BJT_CORNER_V14_RESULTS.md) |
+| **`Hardware/LNA_v13/` 原理图 `v14` 同步与 ERC 签核** | ✅ 已完成 | 7 张图纸，**ERC `0` error**，228 器件（含 `Q204/Q304=BC847C`、`R213/R313`、`C213/C313`） |
 | **4 层 PCB 手工布局布线 → DRC → 打样首测** | 🔄 **进行中** | **用户手工布板中**（切勿用自动布线器或覆盖 `.kicad_pcb`；在 PCBnew 按 `F8` 更新网表即可） |
 | `STM32G071` 固件（`STOP` 休眠 + `COMP1/2` 唤醒 + `GAQY221S` `40–50 ms` 脉冲 + `SW601` 复位） | ⏳ 待开发 | 待首板打样后联调 |
 

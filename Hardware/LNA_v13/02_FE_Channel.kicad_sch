@@ -840,6 +840,249 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_BJT:BC847"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BC847"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NPN Small Signal Transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BC847_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BC847_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_BJT:BC847BS"
 			(pin_names
 				(offset 0)
@@ -2034,18 +2277,6 @@
 		(color 0 0 0 0)
 		(uuid "f1d6c8b3-6741-5fea-97d0-17234bdc62f8")
 	)
-	(junction
-		(at 157.48 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f27d4787-d60b-5a7e-ab06-01e869cd2943")
-	)
-	(junction
-		(at 149.86 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f502ec17-8428-5569-90ec-6c8645037891")
-	)
 	(wire
 		(pts
 			(xy 139.7 74.93) (xy 139.7 101.6)
@@ -2115,16 +2346,6 @@
 			(type default)
 		)
 		(uuid "0b8a66c0-680e-5f99-b24c-632a30e43e6d")
-	)
-	(wire
-		(pts
-			(xy 157.48 190.5) (xy 182.88 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c55533e-ecc6-50a0-9198-6d311a8fd4a8")
 	)
 	(wire
 		(pts
@@ -2235,16 +2456,6 @@
 			(type default)
 		)
 		(uuid "2f5fcb2a-e509-540e-841f-cae0c7eff937")
-	)
-	(wire
-		(pts
-			(xy 149.86 175.26) (xy 149.86 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "305bea73-f0ab-5bfb-b8a2-7d87560b5581")
 	)
 	(wire
 		(pts
@@ -2378,13 +2589,55 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 190.5) (xy 91.44 190.5)
+			(xy 157.48 190.5) (xy 140.97 190.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51db894c-27d2-588e-9fa5-e71d04844b13")
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000001")
+	)
+	(wire
+		(pts
+			(xy 133.35 190.5) (xy 91.44 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000002")
+	)
+	(wire
+		(pts
+			(xy 118.11 175.26) (xy 118.11 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000003")
+	)
+	(wire
+		(pts
+			(xy 118.11 186.69) (xy 118.11 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000004")
+	)
+	(junction
+		(at 118.11 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b4e2a10-5c31-4d88-a712-400000000001")
+	)
+	(junction
+		(at 118.11 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b4e2a10-5c31-4d88-a712-400000000002")
 	)
 	(wire
 		(pts
@@ -2588,16 +2841,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 185.42) (xy 175.26 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a23f293-4d3e-5dae-b1ec-0e4156b736dc")
-	)
-	(wire
-		(pts
 			(xy 135.89 175.26) (xy 149.86 175.26)
 		)
 		(stroke
@@ -2655,16 +2898,6 @@
 			(type default)
 		)
 		(uuid "98562c39-8493-5771-81e0-b63737316d5f")
-	)
-	(wire
-		(pts
-			(xy 157.48 160.02) (xy 182.88 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d3d9dd6-bd1e-5188-982b-77188d87da9f")
 	)
 	(wire
 		(pts
@@ -2745,16 +2978,6 @@
 			(type default)
 		)
 		(uuid "af169817-2c2a-5f2f-b343-2fff620e048b")
-	)
-	(wire
-		(pts
-			(xy 175.26 185.42) (xy 175.26 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b621b6a4-858d-51a2-b368-0c6b561495e0")
 	)
 	(wire
 		(pts
@@ -2928,16 +3151,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 160.02) (xy 182.88 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e824cf3b-cfcc-5619-8abe-a1247397bbca")
-	)
-	(wire
-		(pts
 			(xy 139.7 147.32) (xy 175.26 147.32)
 		)
 		(stroke
@@ -2985,16 +3198,6 @@
 			(type default)
 		)
 		(uuid "f0a55a71-17d9-5520-bebb-e5ca7429311b")
-	)
-	(wire
-		(pts
-			(xy 182.88 190.5) (xy 182.88 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9a7cd93-56b3-5943-912e-ebd7e9a2d42a")
 	)
 	(wire
 		(pts
@@ -3229,103 +3432,6 @@
 			(justify left)
 		)
 		(uuid "e7aa6811-e158-56d9-ba94-36d035a1ce33")
-	)
-	(symbol
-		(lib_id "Transistor_BJT:BC847BS")
-		(at 180.34 175.26 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "028a44bf-0dc3-5386-90cb-320048b8f905")
-		(property "Reference" "Q204"
-			(at 185.42 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BCM847BS"
-			(at 185.42 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 180.34 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC847BS.pdf"
-			(at 180.34 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
-			(at 180.34 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "330d2c39-a752-56fa-a70a-bfd2912e576a")
-		)
-		(pin "4"
-			(uuid "699bea63-e251-5503-88a1-fd50fcc5de80")
-		)
-		(pin "5"
-			(uuid "a95b3d7d-b828-57f9-a0e0-8d584e9659a4")
-		)
-		(pin "1"
-			(uuid "77622a27-90dc-4be4-8c3c-1ec4006dee69")
-		)
-		(pin "2"
-			(uuid "1b738bda-89b8-4097-9ea1-72bfcee81a69")
-		)
-		(pin "6"
-			(uuid "0864b43b-978a-4c36-b67a-a3e8e952941a")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
-					(reference "Q304")
-					(unit 2)
-				)
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
-					(reference "Q204")
-					(unit 2)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3859,7 +3965,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC847BS")
+		(lib_id "Transistor_BJT:BC847")
 		(at 154.94 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -3870,28 +3976,28 @@
 		(dnp no)
 		(uuid "22fef897-4a5b-5ebe-8911-7c5dd349c058")
 		(property "Reference" "Q204"
-			(at 149.86 167.64 0)
+			(at 160.02 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "BCM847BS"
-			(at 149.86 182.88 0)
+		(property "Value" "BC847C"
+			(at 160.02 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 154.94 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3902,7 +4008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC847BS.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC847_BC547_SER.pdf"
 			(at 154.94 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3913,7 +4019,29 @@
 				)
 			)
 		)
-		(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
+		(property "Description" "0.1A Ic, 45V Vce, NPN Transistor, SOT-23 (BC847B/C compatible)"
+			(at 154.94 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 154.94 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
 			(at 154.94 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3925,22 +4053,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "62b6cc19-88c4-57de-aa43-21d1d3158228")
+			(uuid "841a1d88-47f2-5a32-9b14-1a2b3c4d5e01")
 		)
 		(pin "2"
-			(uuid "371d0637-03b1-54df-8e33-d5eb37da8cf7")
-		)
-		(pin "6"
-			(uuid "4818b43f-0aec-5dff-8853-65031b151030")
-		)
-		(pin "4"
-			(uuid "2fc8e961-8562-4852-810b-c2f0661403d3")
+			(uuid "841a1d88-47f2-5a32-9b14-1a2b3c4d5e02")
 		)
 		(pin "3"
-			(uuid "4cb9380e-a300-4ef1-a587-d2e265897f42")
-		)
-		(pin "5"
-			(uuid "8da23647-296e-418a-98f3-56aa8a7c4d12")
+			(uuid "841a1d88-47f2-5a32-9b14-1a2b3c4d5e03")
 		)
 		(instances
 			(project "LNA_v13"
@@ -3950,6 +4069,174 @@
 				)
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
 					(reference "Q204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b4e2a10-5c31-4d88-a712-100000000213")
+		(property "Reference" "R213"
+			(at 137.16 187.452 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 137.16 193.548 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tail servo local HF feedback isolator (pairs with C213 47pF, PM >= 80 deg across BC847 corners)"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b4e2a10-5c31-4d88-a712-100000010213")
+		)
+		(pin "2"
+			(uuid "9b4e2a10-5c31-4d88-a712-100000020213")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "R313")
+					(unit 1)
+				)
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "R213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 118.11 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b4e2a10-5c31-4d88-a712-200000000213")
+		(property "Reference" "C213"
+			(at 120.904 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47pF C0G"
+			(at 120.904 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tail servo local HF feedback cap (pairs with R213 1K, PM >= 80 deg across BC847 corners)"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b4e2a10-5c31-4d88-a712-200000010213")
+		)
+		(pin "2"
+			(uuid "9b4e2a10-5c31-4d88-a712-200000020213")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "C313")
+					(unit 1)
+				)
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "C213")
 					(unit 1)
 				)
 			)

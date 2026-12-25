@@ -31,9 +31,11 @@
 * saturation area and reverse mode operation
 * and do not reflect physical devices.
 *
-.SUBCKT BC847 b e c
-Q1 b e c MAIN 0.8636
-Q2 11 2 33 MAIN 0.1364
+* Note: Fixed subcircuit pin mapping (1=C, 2=B, 3=E, matching standard SPICE BJT order
+* and BC847.asy) and added 1/f noise parameters (KF=1.44E-14, AF=1 from Nexperia BCM847).
+.SUBCKT BC847 1 2 3
+Q1 1 2 3 MAIN 0.8636
+Q2 11 2 3 MAIN 0.1364
 RQ 11 1 324.8
 D1 2 1 DIODE
 *
@@ -76,6 +78,8 @@ D1 2 1 DIODE
 + VJS = 0.75
 + MJS = 0.333
 + FC = 0.78
++ KF = 1.44E-14
++ AF = 1
 .MODEL DIODE D
 + IS = 1.365E-15
 + N = 0.988

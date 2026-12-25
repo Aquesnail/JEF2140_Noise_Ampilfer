@@ -24,9 +24,9 @@ Enforce linear left-to-right signal flow and strict domain isolation:
 - **Zone B — Dual Symmetric Front-End (Center-Left, Shield-Can Ready)**: `FE_CH1` & `FE_CH2`.
   - Split `VIN_INT` symmetrically from `K102` (pins 11/21) to `R201` and `R301` (equal trace length, shortest possible).
   - **Strict Channel Cloning**: Layout `FE_CH1` (`Q201-Q204`, `U201`, `R201-R212`, `C201-C212`) first, then clone/mirror exact relative coordinates to `FE_CH2` (`Q301-Q304`, `U301`, `R301-R312`, `C301-C312`).
-  - **Thermal Symmetry**: Keep `Q201/Q301` (`JFE2140D`), `Q202/Q203` (`MMBFJ309`), `R204/R205` (`1.3K 0.1% MELF`), and `Q204/Q304` (`BCM847BS`) tightly grouped and equidistant from heat sources (`U501-U504`).
+  - **Thermal Symmetry**: Keep `Q201/Q301` (`JFE2140D`), `Q202/Q203` (`MMBFJ309`), `R204/R205` (`1.3K 0.1% MELF`), and `Q204/Q304` (`BC847C`, SOT-23) tightly grouped and equidistant from heat sources (`U501-U504`).
   - **Zero-Parasitic Nodes**: Place `C202/C302` (`3.9pF C0G`) spanning directly between `U201/U301` pin 1 and pin 2. Keep `VO_M` and `VO_P` traces ultra-short (<4 mm) and length/geometry-matched.
-  - **Stability Critical Return**: Place `C206/C306` (`10nF C0G`) directly between `U201/U301` pin 5 and pin 4 (`-6V_FE_FILT`) with a direct local return (do not route via distant power plane).
+  - **Stability Critical Return**: Place `C206/C306` (`10nF C0G`) directly between `U201/U301` pin 5 and pin 4 (`-6V_FE_FILT`) with a direct local return (do not route via distant power plane). Place `C213/C313` (`47pF C0G`) tight across `U201/U301` pin 7–pin 6 and `R213/R313` (`1K`) right at `U201/U301` pin 6 (`BC847` tail-servo local HF feedback, `PM ≥ 80°` across BJT corners).
 - **Zone C — Summing & 3-Branch Post-Stage (Center-Right to Right Edge)**:
   - Keep `VSUM` (`R401/R402/R403/R404/R408/R415/R420`) as a compact star node.
   - **800 MHz Danger Zone (`U404` OPA843 + `J403` OUT_10M)**:
