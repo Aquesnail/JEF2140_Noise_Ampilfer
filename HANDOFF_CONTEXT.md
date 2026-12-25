@@ -29,7 +29,7 @@
 | `Hardware/LNA_v13/` | **唯一活 KiCad 10 工程**（`rev v13-r3`，已合入 `D402`、P0/P1、删 `C104/C105`、`Cg=440u/220u/2x470nF`、`FB=BLM18PG601SN1D`、`C102/C103` 5mm `C5372007`；ERC `0` error） |
 | `Hardware/archive/LNA_pre_v10/`、`LNA_Test_pre_v10/` | 归档旧版（v10 前拓扑，勿用） |
 | `Simulation/models/` | 唯一共享模型库（`BAV199/BCM847/jfex140/OPA161x/OPA843_LT2410` 等） |
-| `Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir` | **`v13-r3` 终版仿真主网表**（已与 `Hardware/LNA_v13/` 对齐；注：`.asc` 图形尚未同步，以 `.cir` 为准） |
+| `Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc` / `.cir` | **`v13-r3` 终版仿真图形与主网表**（`.asc` ↔ `.cir` 已在 `1 Hz – 100 MHz` 801 点全频段验证完全等价，`max \|ΔdB\| ≤ 6.1e-13 dB`，并与 `Hardware/LNA_v13/` 对齐） |
 | `Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt` | `v13` 具名节点偏置文件 |
 | `Simulation/No_Virtual_GND/docs/V13_R3_Final_Freeze_Report.md` | **`v13` 终版封板报告（首选入口：全量复测 + 精简纠偏 + KiCad/BOM 签核 + `v14` 路线图）** |
 | `Simulation/No_Virtual_GND/tests/combo_v13r3/verify_v13r3.py` | **`v13-r3` 终版可复现校验脚本**（跨电脑自动定位 LTspice，零污染） |
@@ -96,7 +96,7 @@
 ## 5. 已知陷阱与复现口径（操作级，写探针必读）
 
 1. **Rs 口径混用**：原 `run_signoff_v13.py` AC 列 `rs=50`，Tian 列默认 `rs=0`（SHG 37.11°@Rs0 vs 36.01°@Rs50；NOM 49.34°@Rs0 vs 48.87°@Rs50）。
-2. **`.asc` 未同步 `v13-r3`**：当前以 `.cir` 为仿真主网表基准，勿用 `.asc` 做 `v13-r3` 回归。
+2. **`.asc` 已同步 `v13-r3`**：`1 Hz – 100 MHz` 801 点全频段与 `.cir` 一致（`max |ΔdB| ≤ 6.1e-13 dB`），LTspice GUI 打开即可直接运行。
 3. **KF 口径差异**：出厂 `jfex140.lib` 为 `KF=0.04e-18`；数据手册校准 `1/10 Hz` 头条噪声用 `KF=2.6e-18`，两者不可混比。
 4. **三个网表变换暗坑**：Tian 须改运放输出引脚名 `*_DRV`；`Rs>0` 须将 `R_lim_in` 上端改接 `VIN_SRC`；`f_hi` 取通带参考以上**第一个**下穿 `-3 dB` 点。
 5. **恢复测试口径**：激励 `PULSE(0 1 2m 10u 10u 2m 100)` + `.tran 0 15 0 1m`，须从末尾**反向**扫描找最后超阈时刻。
