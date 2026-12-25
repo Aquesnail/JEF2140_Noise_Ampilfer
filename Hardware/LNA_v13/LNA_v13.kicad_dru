@@ -1,0 +1,192 @@
+(version 1)
+
+# ==============================================================================
+# JFE2140 Ultra-Low-Noise Wideband LNA (v13) — Custom DRC Rules (.kicad_dru)
+# Board Outline     : 80.0 x 60.0 mm (X=[61.50, 141.50], Y=[57.75, 117.75])
+# Stackup (Primary) : JLCPCB 4-Layer JLC04161H-7628 (H1=0.2104mm, er=4.6, 1oz)
+# Stackup (Optional): JLCPCB 4-Layer JLC04161H-3313 (H1=0.0994mm, er=4.05, 1oz)
+# Layer Assignment  :
+#   L1 F.Cu   — Critical Analog/RF Signals, Analog Chain, Local Kelvin Returns
+#   L2 In1.Cu — Unbroken Solid GND Reference Plane (targeted cutouts only)
+#   L3 In2.Cu — 4-Rail Power Distribution + Secondary GND Fill
+#   L4 B.Cu   — Power/MCU Sections (isolated from Zone B & U404), Perimeter Coils
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 0. JLCPCB 4-Layer Manufacturing Baseline & Edge-Mount SMA Exception
+# ------------------------------------------------------------------------------
+(rule "JLC_4L_Baseline"
+    (constraint clearance (min 0.15mm))
+    (constraint track_width (min 0.15mm))
+    (constraint via_diameter (min 0.45mm))
+    (constraint via_hole (min 0.25mm))
+    (constraint annular_width (min 0.10mm))
+    (constraint edge_clearance (min 0.50mm))
+)
+
+(rule "SMA_EdgeMount_Clearance_Exception"
+    (condition "A.memberOfFootprint('J101') || A.memberOfFootprint('J102') || A.memberOfFootprint('J401') || A.memberOfFootprint('J402') || A.memberOfFootprint('J403')")
+    (constraint edge_clearance (min 0.0mm))
+)
+
+# ------------------------------------------------------------------------------
+# 1. L2 (In1.Cu) Solid Unbroken Analog GND Plane Enforcement
+#    Hard Prohibition #3: No signal or power tracks/zones allowed on In1.Cu
+# ------------------------------------------------------------------------------
+(rule "L2_GND_Plane_Only_GND"
+    (layer "In1.Cu")
+    (condition "A.NetName != 'GND'")
+    (constraint disallow track zone)
+)
+
+# ------------------------------------------------------------------------------
+# 2. 50-Ohm Controlled Impedance Traces (Primary: JLC04161H-7628 on F.Cu)
+#    JLC04161H-7628 (H1=0.2104mm, er=4.6, 1oz Cu, with soldermask):
+#      - 50R CPWG (side GND gap = 0.25mm): W_opt = 0.32mm (0.30..0.36mm)
+#      - 50R Microstrip (no side pour):    W_opt = 0.34mm
+#    --- Optional switch to JLC04161H-3313 (H1=0.0994mm, er=4.05, 1oz Cu) ---
+#      Change track_width to: (min 0.135mm) (opt 0.150mm) (max 0.170mm)
+#      Change CPWG gap to   : (min 0.15mm)  (opt 0.18mm)
+# ------------------------------------------------------------------------------
+(rule "RF_50R_OUT10M_Width"
+    (layer "F.Cu")
+    (condition "A.NetName == 'Net-(J403-In)'")
+    (constraint track_width (min 0.30mm) (opt 0.32mm) (max 0.36mm))
+)
+
+(rule "RF_50R_OUT10M_CPWG_Gap"
+    (layer "F.Cu")
+    (condition "A.NetName == 'Net-(J403-In)' && A.Type == 'Track' && B.NetName == 'GND'")
+    (constraint clearance (min 0.23mm) (opt 0.25mm))
+)
+
+(rule "RF_50R_SMA_Launch_Nets"
+    (layer "F.Cu")
+    (condition "A.NetName == '/01_Input_Protect/VIN_RAW' || A.NetName == '/01_Input_Protect/VIN_DIR_RAW' || A.NetName == 'Net-(J401-In)' || A.NetName == 'Net-(J402-In)'")
+    (constraint track_width (min 0.30mm) (opt 0.32mm) (max 0.36mm))
+)
+
+(rule "RF_50R_OUT10M_No_Bottom_Layer"
+    (layer "B.Cu")
+    (condition "A.NetName == 'Net-(J403-In)'")
+    (constraint disallow track)
+)
+
+(rule "RF_50R_OUT10M_No_Inner_Layer"
+    (layer inner)
+    (condition "A.NetName == 'Net-(J403-In)'")
+    (constraint disallow track)
+)
+
+# ------------------------------------------------------------------------------
+# 3. High-Z Input Protection & JFET Gate Clearance (VIN_INT / VIN_AC / VIN_DIRECT)
+#    Reduces surface leakage and stray capacitance to adjacent copper / pours.
+# ------------------------------------------------------------------------------
+(rule "HIZ_Input_Track_Clearance"
+    (condition "(A.NetName == 'VIN_INT' || A.NetName == '/01_Input_Protect/VIN_AC' || A.NetName == '/01_Input_Protect/VIN_AC_ISO' || A.NetName == '/01_Input_Protect/VIN_DIRECT' || A.NetName == 'Net-(Q201-Pad4)' || A.NetName == 'Net-(Q301-Pad4)') && A.Type == 'Track' && A.Parent != B.Parent")
+    (constraint clearance (min 0.50mm) (opt 0.60mm))
+)
+
+(rule "HIZ_Input_Zone_Clearance"
+    (condition "(A.NetName == 'VIN_INT' || A.NetName == '/01_Input_Protect/VIN_AC' || A.NetName == '/01_Input_Protect/VIN_AC_ISO' || A.NetName == '/01_Input_Protect/VIN_DIRECT') && B.Type == 'Zone'")
+    (constraint clearance (min 0.50mm))
+)
+
+(rule "HIZ_Input_Track_Width"
+    (condition "A.NetName == 'VIN_INT' || A.NetName == 'Net-(Q201-Pad4)' || A.NetName == 'Net-(Q301-Pad4)'")
+    (constraint track_width (min 0.20mm) (opt 0.25mm) (max 0.35mm))
+)
+
+# ------------------------------------------------------------------------------
+# 4. Wideband & Zero-Parasitic Critical Nodes (VO_M/VO_P, U404, BUF_OUT, VSUM)
+#    Slim trace width (<0.25mm) + elevated clearance; isolate VO_M/P from OUT_CH1/2
+# ------------------------------------------------------------------------------
+(rule "Wideband_ZeroParasitic_Track_Geometry"
+    (condition "A.NetName == '/FE_CH1/VO_M' || A.NetName == '/FE_CH1/VO_P' || A.NetName == '/FE_CH2/VO_M' || A.NetName == '/FE_CH2/VO_P' || A.NetName == '/03_Post_3Branch/B3_INP' || A.NetName == 'Net-(D402-A)' || A.NetName == 'Net-(R417-Pad2)' || A.NetName == 'Net-(U403A--)' || A.NetName == '/03_Post_3Branch/VSUM'")
+    (constraint track_width (min 0.18mm) (opt 0.20mm) (max 0.25mm))
+)
+
+(rule "Wideband_ZeroParasitic_Clearance"
+    (condition "(A.NetName == '/FE_CH1/VO_M' || A.NetName == '/FE_CH1/VO_P' || A.NetName == '/FE_CH2/VO_M' || A.NetName == '/FE_CH2/VO_P' || A.NetName == '/03_Post_3Branch/B3_INP' || A.NetName == 'Net-(D402-A)' || A.NetName == 'Net-(U403A--)') && A.Type == 'Track' && A.Parent != B.Parent")
+    (constraint clearance (min 0.30mm) (opt 0.40mm))
+)
+
+(rule "FE_VO_to_OUT_AntiPosFeedback_Clearance"
+    (condition "(A.NetName == '/FE_CH1/VO_M' || A.NetName == '/FE_CH1/VO_P' || A.NetName == '/FE_CH2/VO_M' || A.NetName == '/FE_CH2/VO_P') && (B.NetName == 'OUT_CH1' || B.NetName == 'OUT_CH2') && A.Parent != B.Parent")
+    (constraint clearance (min 0.60mm) (opt 0.80mm))
+)
+
+# ------------------------------------------------------------------------------
+# 5. Power Rail Track Widths & Clearances (L3 In2.Cu Primary)
+# ------------------------------------------------------------------------------
+(rule "PWR_Battery_Main_Width"
+    (condition "A.NetName == '+2S_BAT' || A.NetName == '-2S_BAT' || A.NetName == '+2S_SW' || A.NetName == '-2S_SW'")
+    (constraint track_width (min 0.50mm) (opt 0.80mm))
+    (constraint clearance (min 0.25mm))
+)
+
+(rule "PWR_Analog_4Rail_Width"
+    (condition "A.NetName == '6V_FE_FILT' || A.NetName == '-6V_FE_FILT' || A.NetName == '6V_JFET' || A.NetName == '5V_POST_FILT' || A.NetName == '-5V_POST_FILT' || A.NetName == '/04_Power_4Rail/6V_FE' || A.NetName == '/04_Power_4Rail/-6V_FE' || A.NetName == '/04_Power_4Rail/5V_POST' || A.NetName == '/04_Power_4Rail/-5V_POST'")
+    (constraint track_width (min 0.30mm) (opt 0.50mm))
+    (constraint clearance (min 0.20mm))
+)
+
+(rule "PWR_Digital_3V3_Width"
+    (condition "A.NetName == '+3V3'")
+    (constraint track_width (min 0.30mm) (opt 0.40mm))
+    (constraint clearance (min 0.20mm))
+)
+
+# ------------------------------------------------------------------------------
+# 6. Relay Coil Pairs (K1/K2/K3_COIL_P/N) — Tightly Coupled on B.Cu Only
+#    Keep P/N within each pair at 0.15-0.20mm gap; isolate >=0.40mm from others.
+# ------------------------------------------------------------------------------
+(rule "Relay_Coil_Track_Width"
+    (condition "A.NetName == 'K1_COIL_P' || A.NetName == 'K1_COIL_N' || A.NetName == 'K2_COIL_P' || A.NetName == 'K2_COIL_N' || A.NetName == 'K3_COIL_P' || A.NetName == 'K3_COIL_N'")
+    (constraint track_width (min 0.25mm) (opt 0.30mm))
+)
+
+(rule "Relay_Coil_Clearance_To_Other_Nets"
+    (condition "(A.NetName == 'K1_COIL_P' || A.NetName == 'K1_COIL_N' || A.NetName == 'K2_COIL_P' || A.NetName == 'K2_COIL_N' || A.NetName == 'K3_COIL_P' || A.NetName == 'K3_COIL_N') && !(B.NetName == 'K1_COIL_P' || B.NetName == 'K1_COIL_N' || B.NetName == 'K2_COIL_P' || B.NetName == 'K2_COIL_N' || B.NetName == 'K3_COIL_P' || B.NetName == 'K3_COIL_N') && A.Type == 'Track' && A.Parent != B.Parent")
+    (constraint clearance (min 0.40mm) (opt 0.50mm))
+)
+
+(rule "Relay_Coil_No_Inner_Planes"
+    (layer inner)
+    (condition "A.NetName == 'K1_COIL_P' || A.NetName == 'K1_COIL_N' || A.NetName == 'K2_COIL_P' || A.NetName == 'K2_COIL_N' || A.NetName == 'K3_COIL_P' || A.NetName == 'K3_COIL_N'")
+    (constraint disallow track)
+)
+
+# ------------------------------------------------------------------------------
+# 7. Digital & Relay-Coil Exclusion Inside Sensitive Analog Rule Areas
+#    Named Rule Areas (Stage 3, board-local coords relative to (61.50, 57.75)):
+#      - ZONE_A_HIZ_INPUT   : rel [2.0, 17.0, 24.5, 44.0] (High-Z VIN_AC/DIR/INT)
+#      - ZONE_B_FE_SENSITIVE: rel [25.0, 5.2, 50.0, 51.5] (Entire FE_CH1/FE_CH2)
+#      - ZONE_C_U404_RF     : rel [51.0, 38.0, 78.5, 58.0] (U403 + U404 + J403)
+# ------------------------------------------------------------------------------
+(rule "Disallow_Digital_In_Analog_Keepout_Areas"
+    (condition "(A.NetName == '+3V3' || A.NetName == '/05_MCU_Control/SWCLK' || A.NetName == '/05_MCU_Control/SWDIO' || A.NetName == '/05_MCU_Control/NRST' || A.NetName == '/05_MCU_Control/BTN_MODE' || A.NetName == '/05_MCU_Control/LED_STAT' || A.NetName == 'K1_SET' || A.NetName == 'K1_RST' || A.NetName == 'K2_SET' || A.NetName == 'K2_RST' || A.NetName == 'K3_SET' || A.NetName == 'K3_RST' || A.NetName == 'BAT_ADC' || A.NetName == 'CMP_IN') && (A.intersectsArea('ZONE_A_HIZ_INPUT') || A.intersectsArea('ZONE_B_FE_SENSITIVE') || A.intersectsArea('ZONE_C_U404_RF'))")
+    (constraint disallow track via zone)
+)
+
+(rule "Disallow_Relay_Coils_In_Analog_Keepout_Areas"
+    (condition "(A.NetName == 'K1_COIL_P' || A.NetName == 'K1_COIL_N' || A.NetName == 'K2_COIL_P' || A.NetName == 'K2_COIL_N' || A.NetName == 'K3_COIL_P' || A.NetName == 'K3_COIL_N') && (A.intersectsArea('ZONE_A_HIZ_INPUT') || A.intersectsArea('ZONE_B_FE_SENSITIVE') || A.intersectsArea('ZONE_C_U404_RF'))")
+    (constraint disallow track via zone)
+)
+
+# ------------------------------------------------------------------------------
+# 8. Targeted Inner-Plane Copper Void Enforcement (Stage 3 Rule Areas)
+#      - U404_L2L3_VOID : Directly under U404 pins 2/3/6 & R417/R418/D402
+#      - FE_VO_L2_VOID  : Directly under FE_CH1/FE_CH2 VO_M/VO_P & C202/C302
+# ------------------------------------------------------------------------------
+(rule "U404_800MHz_L2_L3_Plane_Void"
+    (layer inner)
+    (condition "A.intersectsArea('U404_L2L3_VOID')")
+    (constraint disallow zone track)
+)
+
+(rule "FE_VO_L2_Plane_Void"
+    (layer "In1.Cu")
+    (condition "A.intersectsArea('FE_VO_L2_VOID')")
+    (constraint disallow zone track)
+)

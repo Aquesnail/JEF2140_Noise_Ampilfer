@@ -1,4 +1,4 @@
-* JFE2140 Composite Front-End (v13-r3 Final: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail Sym Ferrite-Bead + X7R+0.47R Damping, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B no Cin_hf, Rbias=220K, 2.2R+S1M+4.7R+BAV199, Csum=47uF BP, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+GND&Cross-Input BAV99, Active In-Loop Cf_B1/B2a/B2b, Cg=440uF/220uF/1uF, C2/C14=3.9pF, C55/C56=10pF [SHG:22pF], 50R OUT_10M) + 3-Branch Post-Stage
+* JFE2140 Composite Front-End (v14: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail X7R+0.47R FB, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B no Cin_hf, Rbias=220K, 2.2R+S1M+4.7R+BAV199, Csum=10uF BP, v14 Overload Fast Recovery: STM32G071 COMP1/2 330K/78.7K/33K+47nF + 2x G6KU-2F-Y K103/K401, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+GND&Cross-Input BAV99, Active Cf_B1/B2a/B2b, Cg=440uF/220uF/1uF, C2/C14=3.9pF, C55/C56=10pF [SHG:22pF], 50R OUT_10M) + 3-Branch Post-Stage
 X§U2 N011 N013 N015 6V_JFET -6V_FE_FILT JFEx140
 X§U3 N012 N014 N015 6V_JFET -6V_FE_FILT JFEx140
 R6 6V_JFET VO1- 1.3K
@@ -136,16 +136,24 @@ X§D_prot 0 0 VIN_INT BAV199
 * 推荐实板拆分：U_B1 独立 OPA1611 (或独立 OPA1612)、U_BUF 独立 OPA1611 (或独立 OPA1612)、U_B2a+U_B2b 共用 OPA1612。
 * ============================================================================
 
-* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN; v13-r3 P0: 47uF BP) ---
-Csum1 OUT1 OUT1_AC 47uF Rser=0.15 Lser=15nH
+* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN; v14: Csum=10uF BP + K103/K401 fast discharge OFF-state parasitics + STM32G071 COMP1/2 window divider) ---
+Csum1 OUT1 OUT1_AC 10uF Rser=0.15 Lser=10nH
 Csum1c OUT1 OUT1_AC 100nF Rser=20m Lser=1nH
 Rsum1 OUT1_AC VSUM 220R
 
-Csum2 OUT2 OUT2_AC 47uF Rser=0.15 Lser=15nH
+Csum2 OUT2 OUT2_AC 10uF Rser=0.15 Lser=10nH
 Csum2c OUT2 OUT2_AC 100nF Rser=20m Lser=1nH
 Rsum2 OUT2_AC VSUM 220R
 
 Rsum_gnd VSUM 0 10K
+* v14 Overload Fast Recovery: K103 (VIN_AC) & K401 (VSUM) open-contact capacitances + OUT1 -> STM32G071 COMP1/2 (PB2) divider
+C_k103_off VIN_AC 0 1pF
+C_k401_off VSUM 0 1pF
+V_3v3_cmp VDD_3V3 0 3.3
+R_cmp_in OUT1 CMP_IN 330K
+R_cmp_hi VDD_3V3 CMP_IN 78.7K
+R_cmp_lo CMP_IN 0 33K
+C_cmp_flt CMP_IN 0 47nF
 
 * --- Branch 1: 独立 OPA1611 (或独立 OPA1612, 禁与 U_BUF 共封装), 80 V/V (70.0 dB) + Active Cf_B1=120pF + 100 kHz LPF (Clp_B1=5.6nF) ---
 R_in_b1 VSUM VSUM_B1 680R
