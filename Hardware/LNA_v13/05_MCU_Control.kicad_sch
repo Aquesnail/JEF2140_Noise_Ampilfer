@@ -4198,7 +4198,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 360.68 203.2 0)
 		(unit 1)
 		(body_style 1)
@@ -4219,7 +4219,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 363.22 204.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4230,7 +4230,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 360.68 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -4263,7 +4263,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 360.68 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -4847,7 +4847,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 360.68 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -4868,7 +4868,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 363.22 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +4879,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 360.68 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4912,7 +4912,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 360.68 147.32 0)
 			(hide yes)
 			(show_name no)

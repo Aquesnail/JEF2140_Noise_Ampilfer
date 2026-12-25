@@ -1936,12 +1936,6 @@
 		(uuid "3f0d2c0b-e0c2-59f7-b0dd-a613e4407353")
 	)
 	(junction
-		(at 187.96 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "49e51ac1-eb9c-51a4-a98b-cbd2934c4321")
-	)
-	(junction
 		(at 370.84 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1952,12 +1946,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d37f49c-71b4-58ff-abfb-cd9c5cd878f2")
-	)
-	(junction
-		(at 187.96 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "611d65a0-f097-5af7-a23f-0e1c3e3c8eb9")
 	)
 	(junction
 		(at 335.28 139.7)
@@ -1976,12 +1964,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b82d9bb-527f-4546-8e9a-1aff30c606c3")
-	)
-	(junction
-		(at 144.78 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ed5415e-6901-57ef-8b7c-f7215c6e8228")
 	)
 	(junction
 		(at 259.08 88.9)
@@ -2012,12 +1994,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b87025c2-fc18-50c4-87da-435c9dd33a08")
-	)
-	(junction
-		(at 144.78 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bfa6f40e-d34a-58e4-bf48-d246b2a5f540")
 	)
 	(junction
 		(at 73.66 119.38)
@@ -2263,17 +2239,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 104.14) (xy 187.96 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3474c447-8e88-55f2-969a-52fb89a4e897")
-	)
-	(wire
-		(pts
-			(xy 144.78 58.42) (xy 144.78 104.14)
+			(xy 144.78 58.42) (xy 144.78 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2413,16 +2379,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 88.9) (xy 187.96 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e18f50c-047b-5cc0-b0a8-f9021f365a33")
-	)
-	(wire
-		(pts
 			(xy 132.08 76.2) (xy 132.08 88.9)
 		)
 		(stroke
@@ -2523,16 +2479,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 88.9) (xy 162.56 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92faa428-24b6-5eb9-949f-c3d8ca4464d6")
-	)
-	(wire
-		(pts
 			(xy 259.08 88.9) (xy 259.08 110.49)
 		)
 		(stroke
@@ -2623,7 +2569,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 58.42) (xy 187.96 104.14)
+			(xy 187.96 58.42) (xy 187.96 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2700,16 +2646,6 @@
 			(type default)
 		)
 		(uuid "d2f71bb0-9452-55e5-916d-9e57f76c328c")
-	)
-	(wire
-		(pts
-			(xy 144.78 104.14) (xy 162.56 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d90f8165-1d77-5452-a2e2-fc7ba76ed22a")
 	)
 	(wire
 		(pts
@@ -3322,7 +3258,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_FKS3_FKP3"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm"
 			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3344,7 +3280,18 @@
 				)
 			)
 		)
-		(property "Description" "CL23B 63V PET (verify pitch)"
+		(property "Description" "2.2uF 63V 5mm PET film (Faratronic CL23B C241J225J2SC000)"
+			(at 166.37 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5372007"
 			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4264,85 +4211,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 166.37 104.14 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e3f9072-820c-5cf2-ad25-367a26b8979c")
-		(property "Reference" "C105"
-			(at 166.37 101.092 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10nF C0G"
-			(at 166.37 107.188 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 166.37 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V C0G 0402"
-			(at 166.37 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71193233-7d7e-542e-9452-2159c872169c")
-		)
-		(pin "2"
-			(uuid "f438f4b3-00c8-5837-8eb8-33a4048806cb")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/1e1f70c8-7c95-5952-9ecd-2f99adf75f43"
-					(reference "C105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 205.74 134.62 90)
 		(unit 1)
@@ -4574,96 +4442,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/1e1f70c8-7c95-5952-9ecd-2f99adf75f43"
 					(reference "#PWR01002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 166.37 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6be91ec-ee16-5461-90e7-99903f7ca2fd")
-		(property "Reference" "C104"
-			(at 166.37 85.852 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF C0G"
-			(at 166.37 91.948 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 166.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V C0G 1206"
-			(at 166.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C51704730"
-			(at 166.37 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c35a1e6-3a6c-525b-b015-7e712c333aa1")
-		)
-		(pin "2"
-			(uuid "a1b73c01-7b39-5f02-9022-aa6253e7fb5d")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/1e1f70c8-7c95-5952-9ecd-2f99adf75f43"
-					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -4949,7 +4727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_FKS3_FKP3"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W6.0mm_P5.00mm"
 			(at 166.37 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4971,7 +4749,18 @@
 				)
 			)
 		)
-		(property "Description" "CL23B 63V PET (verify pitch)"
+		(property "Description" "2.2uF 63V 5mm PET film (Faratronic CL23B C241J225J2SC000)"
+			(at 166.37 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5372007"
 			(at 166.37 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5729,5 +5518,17 @@
 				)
 			)
 		)
+	)
+	(junction
+		(at 144.78 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26f0a102-dee0-4b1c-9760-2974fe93c3cd")
+	)
+	(junction
+		(at 187.96 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e3f5edf-77d1-475a-bab8-cc41f95b517b")
 	)
 )

@@ -1478,12 +1478,6 @@
 		(uuid "0a90c9ce-2c95-5684-8b18-207d7afaf563")
 	)
 	(junction
-		(at 149.86 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b7f9059-1abf-52db-9ad6-4c71dff2dc53")
-	)
-	(junction
 		(at 91.44 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1502,12 +1496,6 @@
 		(uuid "1aacbce1-392a-49e7-8d11-815afcb7d7b6")
 	)
 	(junction
-		(at 149.86 279.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1b76cb02-7a23-588c-a5ce-3d42dcc4204f")
-	)
-	(junction
 		(at 160.02 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1518,12 +1506,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "264ae70f-ab95-557c-9cf9-74992d722bf3")
-	)
-	(junction
-		(at 167.64 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30139fac-42d1-5fe8-9f5e-5aef97ecc4d8")
 	)
 	(junction
 		(at 266.7 55.88)
@@ -1580,18 +1562,6 @@
 		(uuid "44641d96-d872-5c12-8b08-e76ae02d7c4e")
 	)
 	(junction
-		(at 177.8 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4767eaa6-8733-5976-8d38-f9f64188a4dd")
-	)
-	(junction
-		(at 177.8 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4bce0a64-ba3a-58d2-96b1-9891235fc138")
-	)
-	(junction
 		(at 185.42 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1604,12 +1574,6 @@
 		(uuid "5bcc7fe4-b7b1-51b9-aa5d-7bfd2727fb60")
 	)
 	(junction
-		(at 91.44 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "663a060e-c557-5e69-b2a3-05c96cbfe162")
-	)
-	(junction
 		(at 119.38 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1620,24 +1584,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6822e4ec-611e-5610-a9b9-fa42fe77aa77")
-	)
-	(junction
-		(at 73.66 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "72cd17e9-f424-568e-aa86-ce320d91f4b8")
-	)
-	(junction
-		(at 195.58 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "83b38876-f0ec-5633-8df0-75aa268d0241")
-	)
-	(junction
-		(at 91.44 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "85f4dcde-03a0-5c12-8516-2f7a370a79c5")
 	)
 	(junction
 		(at 198.12 154.94)
@@ -1676,28 +1622,10 @@
 		(uuid "9c05dd9a-7741-4c9b-b89a-b2638843f17a")
 	)
 	(junction
-		(at 73.66 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d31a2fc-3ad0-5631-9675-1e3e84e27efc")
-	)
-	(junction
 		(at 274.32 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8b2b865-cb6c-52e2-bfd4-550c3f91c099")
-	)
-	(junction
-		(at 167.64 279.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0bbc21f-a068-5a2e-9d6e-4516f458d28d")
-	)
-	(junction
-		(at 195.58 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b85a8f39-428c-5e0d-90cf-af9b4ab71e93")
 	)
 	(junction
 		(at 160.02 139.7)
@@ -1706,22 +1634,10 @@
 		(uuid "c5bbab04-52ea-5644-913e-fec960794109")
 	)
 	(junction
-		(at 220.98 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9857cf4-aaba-5dbb-b878-eb764f9d2fa0")
-	)
-	(junction
 		(at 198.12 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce27e6c3-1720-5cef-a159-db2b065ca9c6")
-	)
-	(junction
-		(at 220.98 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d655303c-ba6d-5179-b065-d6da2eb736e6")
 	)
 	(junction
 		(at 185.42 38.1)
@@ -1791,16 +1707,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 269.24) (xy 185.42 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09f7f5b6-a1ec-5721-8962-e3cf24e4e3e9")
-	)
-	(wire
-		(pts
 			(xy 52.07 43.18) (xy 77.47 43.18)
 		)
 		(stroke
@@ -1828,16 +1734,6 @@
 			(type default)
 		)
 		(uuid "0c948884-b688-51ab-9371-81bdab876904")
-	)
-	(wire
-		(pts
-			(xy 167.64 276.86) (xy 167.64 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cd64179-bc41-5c35-9a50-e49e99fd6451")
 	)
 	(wire
 		(pts
@@ -1901,16 +1797,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 180.34) (xy 195.58 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "170b0ec5-dd97-50cf-bfb0-ec0fdc17c4c6")
-	)
-	(wire
-		(pts
 			(xy 154.94 53.34) (xy 166.37 53.34)
 		)
 		(stroke
@@ -1951,17 +1837,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 276.86) (xy 185.42 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cfd2e9f-dd8d-5f69-adb4-b37a1975d833")
-	)
-	(wire
-		(pts
-			(xy 132.08 266.7) (xy 185.42 266.7)
+			(xy 132.08 266.7) (xy 149.86 266.7)
 		)
 		(stroke
 			(width 0)
@@ -2151,16 +2027,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 180.34) (xy 73.66 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45436aa0-3fcc-5bd2-8d2c-36f5b2c63cff")
-	)
-	(wire
-		(pts
 			(xy 274.32 173.99) (xy 274.32 180.34)
 		)
 		(stroke
@@ -2311,23 +2177,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 279.4) (xy 185.42 279.4)
+			(xy 132.08 279.4) (xy 149.86 279.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5fac3d8c-1657-50f1-98a0-189f4944830a")
-	)
-	(wire
-		(pts
-			(xy 167.64 269.24) (xy 167.64 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "614e9c4f-5da0-50ce-8fcb-66a92f048892")
 	)
 	(wire
 		(pts
@@ -2518,16 +2374,6 @@
 			(type default)
 		)
 		(uuid "7e0c48fa-5dce-5e3d-a214-f649ca4ed865")
-	)
-	(wire
-		(pts
-			(xy 91.44 187.96) (xy 91.44 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fc19940-07cc-570a-8f4d-5ceea18ff3df")
 	)
 	(wire
 		(pts
@@ -2751,16 +2597,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 180.34) (xy 91.44 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d16fdeb-4139-5303-b50d-5ee85927aacb")
-	)
-	(wire
-		(pts
 			(xy 370.84 242.57) (xy 370.84 248.92)
 		)
 		(stroke
@@ -2788,16 +2624,6 @@
 			(type default)
 		)
 		(uuid "a46aab23-c188-5bed-ac9b-5b9cc398a2f0")
-	)
-	(wire
-		(pts
-			(xy 195.58 187.96) (xy 195.58 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5cf8ec9-fc43-55ad-aafb-7eb84c468edc")
 	)
 	(wire
 		(pts
@@ -2848,16 +2674,6 @@
 			(type default)
 		)
 		(uuid "ab036d74-d9ad-5f89-b995-45e6cd2292de")
-	)
-	(wire
-		(pts
-			(xy 177.8 187.96) (xy 177.8 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afd9392d-c302-55ff-8281-062a038ccab4")
 	)
 	(wire
 		(pts
@@ -2961,16 +2777,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 87.63) (xy 220.98 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9d1bf34-0570-5027-8350-e7957ef5c5d5")
-	)
-	(wire
-		(pts
 			(xy 132.08 248.92) (xy 132.08 255.27)
 		)
 		(stroke
@@ -2978,16 +2784,6 @@
 			(type default)
 		)
 		(uuid "ba79e45f-c414-5d87-9ca8-693e23f5140a")
-	)
-	(wire
-		(pts
-			(xy 177.8 180.34) (xy 177.8 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb14e885-95e0-5c6c-a0bd-3a03225fa884")
 	)
 	(wire
 		(pts
@@ -3138,26 +2934,6 @@
 			(type default)
 		)
 		(uuid "d9478cdb-3556-52cf-9b59-06446ee87e8d")
-	)
-	(wire
-		(pts
-			(xy 220.98 95.25) (xy 220.98 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "daf9d216-774e-5fd2-b18f-d18ba601a5e6")
-	)
-	(wire
-		(pts
-			(xy 73.66 187.96) (xy 73.66 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df6bf356-3c3e-5910-a4e5-ba2084d51dde")
 	)
 	(wire
 		(pts
@@ -4424,7 +4200,7 @@
 				)
 			)
 		)
-		(property "Value" "220uF BP"
+		(property "Value" "47uF BP"
 			(at 48.26 79.248 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4434,7 +4210,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4467,7 +4243,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1581022"
+		(property "LCSC" ""
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4488,98 +4264,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "C403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 185.42 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "23d69288-1824-58f5-b8ea-a86bc843026a")
-		(property "Reference" "C425"
-			(at 187.96 271.526 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF C0G"
-			(at 187.96 274.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 185.42 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V C0G 1206"
-			(at 185.42 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C51704730"
-			(at 185.42 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9554b2ec-8af5-5af7-9a41-f681f970a930")
-		)
-		(pin "2"
-			(uuid "cc6472d0-bf6b-53cf-bf06-91bdc064e33a")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C425")
 					(unit 1)
 				)
 			)
@@ -4874,7 +4558,7 @@
 				)
 			)
 		)
-		(property "Value" "220uF BP"
+		(property "Value" "47uF BP"
 			(at 48.26 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4884,7 +4568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 48.26 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4917,7 +4601,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1581022"
+		(property "LCSC" ""
 			(at 48.26 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6177,87 +5861,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 220.98 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66e9f7d4-975d-52c9-8c9d-22cde7989435")
-		(property "Reference" "C408"
-			(at 223.52 89.916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF BP"
-			(at 223.52 92.964 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 220.98 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100uF BP non-polar (verify pitch)"
-			(at 220.98 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35fa775a-5274-519d-9004-0948a6b75956")
-		)
-		(pin "2"
-			(uuid "9f379d22-3b90-5f42-96b2-58c96f88d4d7")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C408")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 132.08 279.4 0)
 		(unit 1)
@@ -7332,98 +6935,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 177.8 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e975490-2d09-5363-80d0-2047f08e7ec6")
-		(property "Reference" "C417"
-			(at 180.34 182.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220uF BP"
-			(at 180.34 185.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 177.8 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "C1581022 BP non-polar (verify pitch)"
-			(at 177.8 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1581022"
-			(at 177.8 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "647af8ad-187b-5090-ad94-a2b500540509")
-		)
-		(pin "2"
-			(uuid "dca828d3-d01a-5b3b-8c0f-712dc1583fec")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C417")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Amplifier_Operational:OPA1612AxD")
 		(at 71.12 154.94 0)
 		(unit 1)
@@ -7799,7 +7310,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF BP"
+		(property "Value" "470nF C0G"
 			(at 134.62 274.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7810,7 +7321,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 132.08 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -7832,7 +7343,7 @@
 				)
 			)
 		)
-		(property "Description" "C1581022 BP non-polar (verify pitch)"
+		(property "Description" "OUT_10M Cg bank (2x470nF C0G, f_lo~1.6kHz, replaces 3xTHT BP)"
 			(at 132.08 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -7843,7 +7354,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1581022"
+		(property "LCSC" ""
 			(at 132.08 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -7941,168 +7452,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "#PWR03006")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 91.44 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b8d5a3ff-c1af-5325-964d-6773d358f756")
-		(property "Reference" "C414"
-			(at 93.98 182.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF BP"
-			(at 93.98 185.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 91.44 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100uF BP non-polar (verify pitch)"
-			(at 91.44 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ae3dfa79-44c4-5d48-9796-f41576328068")
-		)
-		(pin "2"
-			(uuid "a5aac41e-e512-58a9-8c0c-f090d3bbe179")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C414")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 167.64 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b9277c0c-288b-532e-a6b1-f387fc3f133f")
-		(property "Reference" "C424"
-			(at 170.18 271.526 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF BP"
-			(at 170.18 274.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 167.64 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100uF BP non-polar (verify pitch)"
-			(at 167.64 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "583df9ae-b72c-5cd1-a96f-8cdb49e1ec01")
-		)
-		(pin "2"
-			(uuid "ca11f954-a325-508e-b113-1be40831faaa")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C424")
 					(unit 1)
 				)
 			)
@@ -8371,87 +7720,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "#PWR03001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 195.58 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bc92dd05-550a-5130-902b-54cc81d08ea3")
-		(property "Reference" "C418"
-			(at 198.12 182.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF BP"
-			(at 198.12 185.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100uF BP non-polar (verify pitch)"
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "efc996f8-cbf6-59c3-9014-5ac56a64eb19")
-		)
-		(pin "2"
-			(uuid "49ff927b-e325-5d12-b1dc-8fa07ff43811")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C418")
 					(unit 1)
 				)
 			)
@@ -9837,98 +9105,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 73.66 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1de6f0f-85d4-5933-b95d-afb00a497377")
-		(property "Reference" "C413"
-			(at 76.2 182.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220uF BP"
-			(at 76.2 185.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "C1581022 BP non-polar (verify pitch)"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1581022"
-			(at 73.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a5f3153-08c6-534c-9224-5d70afa9bdab")
-		)
-		(pin "2"
-			(uuid "ee447734-d4b0-540e-8252-f48b6741bc7c")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "C413")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 370.84 238.76 0)
 		(unit 1)
 		(body_style 1)
@@ -10203,7 +9379,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF BP"
+		(property "Value" "470nF C0G"
 			(at 152.4 274.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10214,7 +9390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 149.86 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -10236,7 +9412,7 @@
 				)
 			)
 		)
-		(property "Description" "C1581022 BP non-polar (verify pitch)"
+		(property "Description" "OUT_10M Cg bank (2x470nF C0G, f_lo~1.6kHz, replaces 3xTHT BP)"
 			(at 149.86 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -10247,7 +9423,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1581022"
+		(property "LCSC" ""
 			(at 149.86 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -10268,6 +9444,140 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "C423")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 119.38 236.22) (xy 119.38 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f942daa-3784-4a7b-9990-aa25276dd223")
+	)
+	(wire
+		(pts
+			(xy 111.76 231.14) (xy 111.76 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e84d527-f75f-44d7-bf13-d9aac5831ce3")
+	)
+	(wire
+		(pts
+			(xy 111.76 223.52) (xy 132.08 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae0a05e2-e7ac-47c8-89ad-92f116b143ae")
+	)
+	(wire
+		(pts
+			(xy 127.0 231.14) (xy 127.0 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c3542a9-d750-4727-b9c7-198cea2fcd18")
+	)
+	(junction
+		(at 127.0 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31dc3d53-23b2-47c2-950c-b3a38abca12f")
+	)
+	(junction
+		(at 132.08 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51d2f9b4-5839-4e68-a6f9-4fa31524d95e")
+	)
+	(symbol
+		(lib_id "Diode:BAV99")
+		(at 119.38 231.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c593cf1-dbb0-479b-a05d-0fdac9f6d49a")
+		(property "Reference" "D402"
+			(at 119.38 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAV99"
+			(at 119.38 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 119.38 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
+			(at 119.38 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cross-input anti-parallel clamp B3_INP<->B3_FB (caps OPA843 |Vid|<=0.75V down to -20C)"
+			(at 119.38 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f602b07-ca04-4a7d-a6a9-10c63b8409de")
+		)
+		(pin "2"
+			(uuid "7cca40b2-4975-45a1-a6c9-b8893363c4b6")
+		)
+		(pin "3"
+			(uuid "9c35f144-02d6-46a4-8d7f-4ba3f264b125")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
+					(reference "D402")
 					(unit 1)
 				)
 			)

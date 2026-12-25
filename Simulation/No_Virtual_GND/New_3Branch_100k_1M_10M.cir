@@ -1,4 +1,4 @@
-* JFE2140 Composite Front-End (v13: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail Sym Ferrite-Bead ±6V_FE_FILT/±5V_POST_FILT, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B, Rbias=220K, 2.2R+S1M+4.7R+BAV199, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+BAV99, Active In-Loop Cf_B1/B2a/B2b, No C10/C16, C2/C14=3.9pF, C55/C56=10pF, 50R OUT_10M, Realistic Cg/Csum ESR) + 3-Branch Post-Stage
+* JFE2140 Composite Front-End (v13-r3 Final: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail Sym Ferrite-Bead + X7R+0.47R Damping, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B no Cin_hf, Rbias=220K, 2.2R+S1M+4.7R+BAV199, Csum=47uF BP, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+GND&Cross-Input BAV99, Active In-Loop Cf_B1/B2a/B2b, Cg=440uF/220uF/1uF, C2/C14=3.9pF, C55/C56=10pF [SHG:22pF], 50R OUT_10M) + 3-Branch Post-Stage
 X§U2 N011 N013 N015 6V_JFET -6V_FE_FILT JFEx140
 X§U3 N012 N014 N015 6V_JFET -6V_FE_FILT JFEx140
 R6 6V_JFET VO1- 1.3K
@@ -8,7 +8,7 @@ R8 N019 N018 10R
 R9 N017 -6V_FE_FILT 1.15K
 R10 6V_FE_FILT N016 7.5K
 R11 N016 -6V_FE_FILT 4.53K
-C3 N016 -6V_FE_FILT 22uF Rser=20m Lser=2nH
+C3 N016 -6V_FE_FILT 10uF Rser=20m Lser=1nH
 * R_in_u1(1K) + C_u1_inp(10nF C0G -> -6V_FE_FILT): 防止 ±6V_FE 关机时 C3(22uF) 向 U1 同相端倒灌电流，同时维持尾电流环 PM ≈ 87.5°
 R_in_u1 N016 U1_INP 1K
 C_u1_inp U1_INP -6V_FE_FILT 10nF Rser=20m Lser=0.6nH
@@ -34,7 +34,7 @@ R18 N033 N032 10R
 R19 N031 -6V_FE_FILT 1.15K
 R20 6V_FE_FILT N030 7.5K
 R21 N030 -6V_FE_FILT 4.53K
-C11 N030 -6V_FE_FILT 22uF Rser=20m Lser=2nH
+C11 N030 -6V_FE_FILT 10uF Rser=20m Lser=1nH
 * R_in_u15(1K) + C_u15_inp(10nF C0G -> -6V_FE_FILT): 通道 2 同 R_in_u1/C_u1_inp
 R_in_u15 N030 U15_INP 1K
 C_u15_inp U15_INP -6V_FE_FILT 10nF Rser=20m Lser=0.6nH
@@ -77,35 +77,35 @@ V6 -5V_POST 0 -5V
 .lib ..\models\jfex140.lib
 .lib ..\models\OPA161x.LIB
 .lib ..\models\OPA843_LT2410.lib
-* --- Symmetric ±6V_FE Damped Ferrite-Bead Decoupling (v13: BLM18PG601SN1 / MPZ1608S601A class) ---
+* --- Symmetric ±6V_FE Damped Ferrite-Bead Decoupling (v13-r3: 2x10uF 25V X7R derated 9uF + 0.47R damping) ---
 Rfb_p6V 6V_FE 6V_FB1 0.25
 Lfb_p6V 6V_FB1 6V_FE_FILT 1.2uH
 Rfb_p6Vp 6V_FB1 6V_FE_FILT 600R
-Cfilt_p22u 6V_FE_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_p22u 6V_FE_FILT 0 9uF Rser=0.47 Lser=1nH
 Cfilt_p100n 6V_FE_FILT 0 100nF Rser=20m Lser=1nH
 Cfilt_p10n 6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH
 Rfb_n6V -6V_FE -6V_FB1 0.25
 Lfb_n6V -6V_FB1 -6V_FE_FILT 1.2uH
 Rfb_n6Vp -6V_FB1 -6V_FE_FILT 600R
-Cfilt_n22u -6V_FE_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_n22u -6V_FE_FILT 0 9uF Rser=0.47 Lser=1nH
 Cfilt_n100n -6V_FE_FILT 0 100nF Rser=20m Lser=1nH
 Cfilt_n10n -6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH
-* --- Symmetric ±5V_POST Damped Ferrite-Bead Decoupling (v13: BLM18PG601SN1 / MPZ1608S601A class) ---
+* --- Symmetric ±5V_POST Damped Ferrite-Bead Decoupling (v13-r3: 2x10uF 25V X7R derated 9uF + 0.47R damping) ---
 Rfb_p5V 5V_POST 5V_FB1 0.25
 Lfb_p5V 5V_FB1 5V_POST_FILT 1.2uH
 Rfb_p5Vp 5V_FB1 5V_POST_FILT 600R
-Cfilt_p5_22u 5V_POST_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_p5_22u 5V_POST_FILT 0 9uF Rser=0.47 Lser=1nH
 Cfilt_p5_100n 5V_POST_FILT 0 100nF Rser=20m Lser=1nH
 Cfilt_p5_10n 5V_POST_FILT 0 10nF Rser=20m Lser=0.6nH
 Rfb_n5V -5V_POST -5V_FB1 0.25
 Lfb_n5V -5V_FB1 -5V_POST_FILT 1.2uH
 Rfb_n5Vp -5V_FB1 -5V_POST_FILT 600R
-Cfilt_n5_22u -5V_POST_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_n5_22u -5V_POST_FILT 0 9uF Rser=0.47 Lser=1nH
 Cfilt_n5_100n -5V_POST_FILT 0 100nF Rser=20m Lser=1nH
 Cfilt_n5_10n -5V_POST_FILT 0 10nF Rser=20m Lser=0.6nH
-* --- +6V_FE_FILT JFET Drain RC Decoupling (v10: 15R + 22uF//100nF//10nF with realistic ESL) ---
+* --- +6V_FE_FILT JFET Drain RC Decoupling (v13-r3: 15R + 10uF X7R // 100nF // 10nF) ---
 Rfilt_6V 6V_FE_FILT 6V_JFET 15R
-Cfilt_22u 6V_JFET 0 22uF Rser=20m Lser=2nH
+Cfilt_22u 6V_JFET 0 10uF Rser=20m Lser=1nH
 Cfilt_100n 6V_JFET 0 100nF Rser=20m Lser=1nH
 Cfilt_10n 6V_JFET 0 10nF Rser=20m Lser=0.6nH
 * ============================================================================
@@ -117,8 +117,7 @@ R_pre VIN_LIM VIN_PRE 100R
 R_run_sw VIN_LIM VIN_PRE 0.05
 Cin1a VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
 Cin1b VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
-Cin_hf1 VIN_PRE VIN_AC 100nF Rser=10m Lser=1nH
-Cin_hf2 VIN_PRE VIN_AC 10nF Rser=10m Lser=0.8nH
+* v13-r3: removed Cin_hf1 (100nF) & Cin_hf2 (10nF) to eliminate 7.82 MHz parallel LC anti-resonance (Re=0.97R)
 Rbias_ac VIN_AC 0 220K
 * Stage-1 high-surge anti-parallel silicon clamp (S1M / 1N4007 class, I_FSM=30A, r_0~201MOhm)
 D_s1p VIN_AC 0 S1M
@@ -137,12 +136,12 @@ X§D_prot 0 0 VIN_INT BAV199
 * 推荐实板拆分：U_B1 独立 OPA1611 (或独立 OPA1612)、U_BUF 独立 OPA1611 (或独立 OPA1612)、U_B2a+U_B2b 共用 OPA1612。
 * ============================================================================
 
-* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN) ---
-Csum1 OUT1 OUT1_AC 220uF Rser=50m Lser=20nH
+* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN; v13-r3 P0: 47uF BP) ---
+Csum1 OUT1 OUT1_AC 47uF Rser=0.15 Lser=15nH
 Csum1c OUT1 OUT1_AC 100nF Rser=20m Lser=1nH
 Rsum1 OUT1_AC VSUM 220R
 
-Csum2 OUT2 OUT2_AC 220uF Rser=50m Lser=20nH
+Csum2 OUT2 OUT2_AC 47uF Rser=0.15 Lser=15nH
 Csum2c OUT2 OUT2_AC 100nF Rser=20m Lser=1nH
 Rsum2 OUT2_AC VSUM 220R
 
@@ -154,7 +153,7 @@ X§U_B1 VSUM_B1 B1_FB 5V_POST_FILT -5V_POST_FILT B1_AMP OPA161x
 Rf_B1 B1_AMP B1_FB 7.9K
 Cf_B1 B1_AMP B1_FB 120pF
 Rg_B1 B1_FB B1_CG 100R
-Cg_B1 B1_CG 0 470uF Rser=50m Lser=25nH
+Cg_B1 B1_CG 0 440uF Rser=0.10 Lser=15nH
 Cg_B1c B1_CG 0 100nF Rser=20m Lser=1nH
 Rlp_B1 B1_AMP OUT_100K 160R
 Clp_B1 OUT_100K 0 5.6nF
@@ -165,7 +164,7 @@ X§U_B2a VSUM_B2 B2a_FB 5V_POST_FILT -5V_POST_FILT B2a_OUT OPA161x
 Rf_B2a B2a_OUT B2a_FB 900R
 Cf_B2a B2a_OUT B2a_FB 82pF
 Rg_B2a B2a_FB B2a_CG 100R
-Cg_B2a B2a_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2a B2a_CG 0 220uF Rser=0.20 Lser=20nH
 Cg_B2ac B2a_CG 0 100nF Rser=20m Lser=1nH
 
 R_in_b2b B2a_OUT B2b_INP 680R
@@ -173,23 +172,25 @@ X§U_B2b B2b_INP B2b_FB 5V_POST_FILT -5V_POST_FILT B2b_OUT OPA161x
 Rf_B2b B2b_OUT B2b_FB 700R
 Cf_B2b B2b_OUT B2b_FB 100pF
 Rg_B2b B2b_FB B2b_CG 100R
-Cg_B2b B2b_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2b B2b_CG 0 220uF Rser=0.20 Lser=20nH
 Cg_B2bc B2b_CG 0 100nF Rser=20m Lser=1nH
 
 Rlp_B2 B2b_OUT OUT_1M 160R
 Clp_B2 OUT_1M 0 390pF
 
-* --- Branch 3: 独立 OPA1611 U_BUF (禁与 U_B1 共封装, 隔离 VSUM) + R_in_b3=220R + Anti-parallel BAV99 + OPA843 21 V/V (Wideband) ---
+* --- Branch 3: 独立 OPA1611 U_BUF (禁与 U_B1 共封装, 隔离 VSUM) + R_in_b3=220R + GND & Cross-Input BAV99 + OPA843 21 V/V (Wideband, Cg_B3=1uF C0G/Film) ---
 R_in_buf VSUM VSUM_BUF 470R
 X§U_BUF VSUM_BUF BUF_OUT 5V_POST_FILT -5V_POST_FILT BUF_OUT OPA161x
 R_in_b3 BUF_OUT B3_INP 220R
 D_b3p B3_INP 0 BAV99
 D_b3n 0 B3_INP BAV99
+* v13-r3 Blocker fix: cross-input anti-parallel BAV99 caps |V_id(OPA843)| <= 0.75V down to -20C
+D_clp B3_INP B3_FB BAV99
+D_cln B3_FB B3_INP BAV99
 X§U_B3 B3_INP B3_FB 5V_POST_FILT -5V_POST_FILT OUT_10M_AMP OPA843
 Rf_B3 OUT_10M_AMP B3_FB 2K
 Rg_B3 B3_FB B3_CG 100R
-Cg_B3 B3_CG 0 470uF Rser=50m Lser=25nH
-Cg_B3c B3_CG 0 100nF Rser=20m Lser=1nH
+Cg_B3 B3_CG 0 1uF Rser=15m Lser=2nH
 Rser_10M OUT_10M_AMP OUT_10M 50R
 * Intended loads: OUT_100K/OUT_1M -> 1Meg scope; OUT_10M -> 50R SA/scope (terminated: 52.37 dB)
 Rload_10M OUT_10M 0 50R

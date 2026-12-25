@@ -2387,22 +2387,10 @@
 		(uuid "3345788a-c2bf-505d-a2c6-72aa5b783e56")
 	)
 	(junction
-		(at 127 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34a5de68-031f-57c4-93fe-45f6f4ae8702")
-	)
-	(junction
 		(at 356.87 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37d585a8-8bf8-5e62-8fd0-d588df8e4dde")
-	)
-	(junction
-		(at 368.3 246.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b77cc5c-ff9f-5f98-8794-3b8b680e1710")
 	)
 	(junction
 		(at 104.14 165.1)
@@ -2415,18 +2403,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41c6ba0f-8c11-52b9-b8e2-ab19c829b5ab")
-	)
-	(junction
-		(at 368.3 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43fbe5e0-a92d-5aa4-9d3e-286063c5c195")
-	)
-	(junction
-		(at 165.1 246.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ac58109-45d9-5c8e-b50e-0c528339e5a9")
 	)
 	(junction
 		(at 289.56 43.18)
@@ -2445,12 +2421,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60cbea8a-b814-57fa-aebb-e7627736d96f")
-	)
-	(junction
-		(at 368.3 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6142ab34-9784-57bc-9443-33c96ccfa008")
 	)
 	(junction
 		(at 86.36 210.82)
@@ -2489,18 +2459,6 @@
 		(uuid "7564fafb-b98a-5c14-ac8f-bfb104f26755")
 	)
 	(junction
-		(at 165.1 210.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "800c861e-d875-5a4a-91c5-d13c05e9a3e3")
-	)
-	(junction
-		(at 368.3 210.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82a63cd5-dd4b-59f2-b43a-deaed0cb35d8")
-	)
-	(junction
 		(at 81.28 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2535,18 +2493,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4dcbd23-a9e5-5e39-9955-f0f833451c15")
-	)
-	(junction
-		(at 127 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a58bbc8b-da6d-5089-9c70-fb1df04ea5fb")
-	)
-	(junction
-		(at 368.3 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "abc529b4-e6fb-5ccf-b733-2afd1b55face")
 	)
 	(junction
 		(at 356.87 43.18)
@@ -2625,12 +2571,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca1b69d9-e4c2-5611-b2b4-b0a971d3dff8")
-	)
-	(junction
-		(at 368.3 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca838018-7a95-5620-940c-5177da651ef7")
 	)
 	(junction
 		(at 99.06 226.06)
@@ -2850,16 +2790,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 147.32) (xy 127 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13f79fcf-aafc-5ae2-be79-d6c75e4e4b0d")
-	)
-	(wire
-		(pts
 			(xy 251.46 234.95) (xy 251.46 246.38)
 		)
 		(stroke
@@ -2867,16 +2797,6 @@
 			(type default)
 		)
 		(uuid "14e4597b-3d2c-56c8-8f76-7f1ba25ad3a6")
-	)
-	(wire
-		(pts
-			(xy 356.87 232.41) (xy 356.87 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "167397bf-9d66-5514-aca7-3156b702e167")
 	)
 	(wire
 		(pts
@@ -2960,16 +2880,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 154.94) (xy 127 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "223500fc-153d-5be2-aa70-159405fddf92")
-	)
-	(wire
-		(pts
 			(xy 187.96 198.12) (xy 187.96 200.66)
 		)
 		(stroke
@@ -2987,16 +2897,6 @@
 			(type default)
 		)
 		(uuid "2708d993-c0a8-58de-8c15-fc19b68f376e")
-	)
-	(wire
-		(pts
-			(xy 356.87 148.59) (xy 356.87 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "276dcced-8455-5a8f-8021-64393cefc717")
 	)
 	(wire
 		(pts
@@ -3030,16 +2930,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 64.77) (xy 345.44 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c4c0bb1-c8ab-5694-9e24-8cad01dd8487")
-	)
-	(wire
-		(pts
 			(xy 60.96 241.3) (xy 66.04 241.3)
 		)
 		(stroke
@@ -3050,16 +2940,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 232.41) (xy 345.44 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d60189e-5981-5858-9f04-b873663d88a7")
-	)
-	(wire
-		(pts
 			(xy 345.44 246.38) (xy 391.16 246.38)
 		)
 		(stroke
@@ -3067,16 +2947,6 @@
 			(type default)
 		)
 		(uuid "2e0f59f3-9a91-5533-bcc8-81dd9e360c39")
-	)
-	(wire
-		(pts
-			(xy 368.3 232.41) (xy 368.3 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "314674ae-7e76-53fc-a208-11b92df65b54")
 	)
 	(wire
 		(pts
@@ -3170,16 +3040,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 232.41) (xy 165.1 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "450b4460-669e-5737-80ff-f503895e2cc0")
-	)
-	(wire
-		(pts
 			(xy 314.96 138.43) (xy 314.96 142.24)
 		)
 		(stroke
@@ -3207,16 +3067,6 @@
 			(type default)
 		)
 		(uuid "47bd4851-494c-5fde-ad7d-7f45c46b6f12")
-	)
-	(wire
-		(pts
-			(xy 165.1 224.79) (xy 165.1 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "484d7bdb-26c5-5e86-836a-2a21ef55c745")
 	)
 	(wire
 		(pts
@@ -3250,16 +3100,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 232.41) (xy 153.67 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "514da967-dc42-5392-90bc-4d93bd886ce0")
-	)
-	(wire
-		(pts
 			(xy 254 137.16) (xy 251.46 137.16)
 		)
 		(stroke
@@ -3287,16 +3127,6 @@
 			(type default)
 		)
 		(uuid "582a3141-5b0f-5d05-90c0-346717566602")
-	)
-	(wire
-		(pts
-			(xy 368.3 148.59) (xy 368.3 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59e1587e-7928-5313-896c-ad1010f01f13")
 	)
 	(wire
 		(pts
@@ -3377,16 +3207,6 @@
 			(type default)
 		)
 		(uuid "619cc8ee-d83d-5a16-becb-ffe48538850a")
-	)
-	(wire
-		(pts
-			(xy 368.3 57.15) (xy 368.3 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "631851a4-e608-5f59-8751-4a060b2a1f6a")
 	)
 	(wire
 		(pts
@@ -3500,16 +3320,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 140.97) (xy 368.3 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e15a4f0-c662-5457-ba46-3ca07f39cb72")
-	)
-	(wire
-		(pts
 			(xy 289.56 43.18) (xy 289.56 57.15)
 		)
 		(stroke
@@ -3570,16 +3380,6 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 64.77) (xy 356.87 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a896b25-2089-5de8-aad1-9e68a2fdb338")
-	)
-	(wire
-		(pts
 			(xy 379.73 148.59) (xy 379.73 162.56)
 		)
 		(stroke
@@ -3627,16 +3427,6 @@
 			(type default)
 		)
 		(uuid "882e449f-923e-5b98-947e-0bc96d88ca83")
-	)
-	(wire
-		(pts
-			(xy 368.3 64.77) (xy 368.3 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8911b729-ec66-5feb-abdd-a8a6f5470dad")
 	)
 	(wire
 		(pts
@@ -4210,26 +4000,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 224.79) (xy 368.3 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c950f46c-a8cb-51d0-8796-bc4b3d9d8d69")
-	)
-	(wire
-		(pts
-			(xy 142.24 232.41) (xy 142.24 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d032647c-2dae-5347-ae08-b9daf32cbe0c")
-	)
-	(wire
-		(pts
 			(xy 81.28 165.1) (xy 172.72 165.1)
 		)
 		(stroke
@@ -4257,16 +4027,6 @@
 			(type default)
 		)
 		(uuid "d11da457-76fe-5a60-9904-49969bd90d42")
-	)
-	(wire
-		(pts
-			(xy 345.44 148.59) (xy 345.44 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d32d1019-0aa9-5deb-a985-bf73a80b0598")
 	)
 	(wire
 		(pts
@@ -5395,7 +5155,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 104.14 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -5416,7 +5176,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 106.68 152.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5427,7 +5187,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 104.14 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5460,7 +5220,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 104.14 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5983,8 +5743,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 356.87 144.78 180)
+		(lib_id "Device:C")
+		(at 356.87 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6004,7 +5764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 359.41 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6015,7 +5775,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 356.87 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6048,7 +5808,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 356.87 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6244,8 +6004,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 289.56 144.78 180)
+		(lib_id "Device:C")
+		(at 289.56 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6265,7 +6025,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 292.354 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,7 +6036,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6309,7 +6069,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 289.56 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6533,98 +6293,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
 					(reference "U504")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 368.3 228.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b43b67a-6a26-553d-9cf2-53210174d2a1")
-		(property "Reference" "C543"
-			(at 370.84 227.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 370.84 230.124 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 368.3 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 368.3 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 16V 3x // damping tant"
-			(at 368.3 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C119051"
-			(at 368.3 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "215a9048-d277-5a4c-9261-bbf2543f6f3a")
-		)
-		(pin "2"
-			(uuid "d6bc0cb0-5881-50bc-9637-4bfea7409baa")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
-					(reference "C543")
 					(unit 1)
 				)
 			)
@@ -7105,7 +6773,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 238.76 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -7126,7 +6794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 241.554 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7137,7 +6805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 238.76 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7170,7 +6838,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 238.76 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7543,8 +7211,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 153.67 228.6 180)
+		(lib_id "Device:C")
+		(at 153.67 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7564,7 +7232,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 156.21 230.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7575,7 +7243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 153.67 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7608,7 +7276,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 153.67 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8232,8 +7900,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 345.44 144.78 180)
+		(lib_id "Device:C")
+		(at 345.44 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8253,7 +7921,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 347.98 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,7 +7932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 345.44 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8297,7 +7965,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 345.44 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8401,8 +8069,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 35.56 228.6 180)
+		(lib_id "Device:C")
+		(at 35.56 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8422,7 +8090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 38.354 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +8101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 35.56 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8466,7 +8134,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 35.56 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8493,7 +8161,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 345.44 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -8514,7 +8182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 347.98 230.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8525,7 +8193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 345.44 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +8226,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 345.44 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8747,8 +8415,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 142.24 228.6 180)
+		(lib_id "Device:C")
+		(at 142.24 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8768,7 +8436,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 144.78 230.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8779,7 +8447,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 142.24 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8812,7 +8480,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 142.24 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8920,7 +8588,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 289.56 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -8941,7 +8609,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 292.354 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8952,7 +8620,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 289.56 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8985,7 +8653,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 289.56 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9577,7 +9245,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 345.44 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -9598,7 +9266,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 347.98 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,7 +9277,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 345.44 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9642,7 +9310,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 345.44 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9823,7 +9491,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 289.56 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -9844,7 +9512,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 292.354 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9855,7 +9523,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 289.56 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9556,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 289.56 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -10401,7 +10069,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 139.7 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -10422,7 +10090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 142.24 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10433,7 +10101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 139.7 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10466,7 +10134,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 139.7 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10493,7 +10161,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 116.84 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -10514,7 +10182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 119.634 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10525,7 +10193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10558,7 +10226,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10579,98 +10247,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
 					(reference "C501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 127 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85d760db-0d3d-5b46-b458-9fb20546eb96")
-		(property "Reference" "C563"
-			(at 129.54 149.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF 16V"
-			(at 129.54 152.654 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 127 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3x // damping tant"
-			(at 127 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C119051"
-			(at 127 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c058df3-ff90-55e7-bc2d-e6bb575aef39")
-		)
-		(pin "2"
-			(uuid "76e39694-ec47-511b-a12d-620ac5bbd953")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
-					(reference "C563")
 					(unit 1)
 				)
 			)
@@ -10774,7 +10350,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18AG601"
+		(property "Value" "BLM18PG601SN1D"
 			(at 335.28 213.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10817,7 +10393,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19330"
+		(property "LCSC" ""
 			(at 335.28 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10975,7 +10551,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18AG601"
+		(property "Value" "BLM18PG601SN1D"
 			(at 132.08 213.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11018,7 +10594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19330"
+		(property "LCSC" ""
 			(at 132.08 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -11122,8 +10698,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 86.36 228.6 180)
+		(lib_id "Device:C")
+		(at 86.36 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11143,7 +10719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 89.154 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11154,7 +10730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 86.36 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11187,7 +10763,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 86.36 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11208,98 +10784,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
 					(reference "C519")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 368.3 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a162854c-addb-5dde-8dec-ebb602d1ecb0")
-		(property "Reference" "C523"
-			(at 370.84 59.436 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 370.84 62.484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 368.3 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 368.3 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 16V 3x // damping tant"
-			(at 368.3 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C119051"
-			(at 368.3 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca5a00d6-73a9-5c52-b91b-1cbf6c76df59")
-		)
-		(pin "2"
-			(uuid "42500e30-d354-522f-bf8d-c2ceb6fdac5b")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
-					(reference "C523")
 					(unit 1)
 				)
 			)
@@ -11965,7 +11449,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18AG601"
+		(property "Value" "BLM18PG601SN1D"
 			(at 335.28 130.048 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12008,7 +11492,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19330"
+		(property "LCSC" ""
 			(at 335.28 127 0)
 			(hide yes)
 			(show_name no)
@@ -12592,100 +12076,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 368.3 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cfc2e1ba-e787-5036-b0ff-06766747b0c1")
-		(property "Reference" "C533"
-			(at 370.84 143.256 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 370.84 146.304 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 368.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 368.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 16V 3x // damping tant"
-			(at 368.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C119051"
-			(at 368.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3bfd160-35a1-5cc4-aeb6-c80b57354a25")
-		)
-		(pin "2"
-			(uuid "713ed6a6-9078-518d-8f88-d36348b73b04")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
-					(reference "C533")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 238.76 144.78 180)
+		(lib_id "Device:C")
+		(at 238.76 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12705,7 +12097,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 241.554 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +12108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 238.76 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -12749,7 +12141,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 238.76 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -13015,7 +12407,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 356.87 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -13036,7 +12428,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 359.41 230.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13047,7 +12439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 356.87 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13080,7 +12472,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 356.87 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14060,7 +13452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 81.28 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -14081,7 +13473,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V X7R"
 			(at 83.82 152.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14092,7 +13484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14125,7 +13517,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14249,7 +13641,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18AG601"
+		(property "Value" "BLM18PG601SN1D"
 			(at 335.28 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14292,7 +13684,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19330"
+		(property "LCSC" ""
 			(at 335.28 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -14477,7 +13869,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 238.76 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -14498,7 +13890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 241.554 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14509,7 +13901,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 238.76 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14542,7 +13934,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 238.76 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14569,99 +13961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 165.1 228.6 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fc44f76a-ad40-5d61-a63b-31640c3ee142")
-		(property "Reference" "C553"
-			(at 167.64 227.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 167.64 230.124 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 165.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 16V 3x // damping tant"
-			(at 165.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C119051"
-			(at 165.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e8ec9a6-eb54-58f4-9ba0-20792464540e")
-		)
-		(pin "2"
-			(uuid "f105f167-c2ba-58dc-90c8-a89f922d9bb6")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
-					(reference "C553")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 356.87 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -14682,7 +13982,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 25V X7R"
 			(at 359.41 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14693,7 +13993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 356.87 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14726,7 +14026,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C119051"
+		(property "LCSC" ""
 			(at 356.87 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14747,6 +14047,506 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
 					(reference "C522")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 64.77) (xy 345.44 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51821c07-1280-4306-b0a3-8a10caed6840")
+	)
+	(wire
+		(pts
+			(xy 345.44 68.58) (xy 356.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c25b2f06-9837-40ad-90d0-12362d11f333")
+	)
+	(wire
+		(pts
+			(xy 356.87 64.77) (xy 356.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aae9ad01-4502-4137-bcc8-4d6af684b4ee")
+	)
+	(junction
+		(at 356.87 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b714d7ed-d4d2-4605-b03e-9f75dd7888fe")
+	)
+	(wire
+		(pts
+			(xy 356.87 76.2) (xy 356.87 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b42111e8-1214-4745-a593-821a91e54b4d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 356.87 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f18af69-7044-42f9-be52-ef283da98ecb")
+		(property "Reference" "R512"
+			(at 360.68 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.47R"
+			(at 360.68 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 356.87 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "+6V_FE_FILT X7R damping"
+			(at 356.87 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b794844-9381-47ba-95d9-37f178194048")
+		)
+		(pin "2"
+			(uuid "288fd215-0ae9-4b9a-983c-e9469baa29bd")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
+					(reference "R512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 148.59) (xy 345.44 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6fc4a51-21b7-4864-b778-85c5a1132c48")
+	)
+	(wire
+		(pts
+			(xy 345.44 152.4) (xy 356.87 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f8c956-49f3-401e-aa65-272fcac635f2")
+	)
+	(wire
+		(pts
+			(xy 356.87 148.59) (xy 356.87 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d362508c-27ed-4b9f-9542-7f0f7bb94d8e")
+	)
+	(junction
+		(at 356.87 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dda7b37-479f-4bfa-b2bb-fe9b0d0ed63c")
+	)
+	(wire
+		(pts
+			(xy 356.87 160.02) (xy 356.87 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0caae3dd-03ce-4ee0-9a7d-16b9c4fdc05b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 356.87 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c683882d-f771-4c53-be45-5fa6228b8fca")
+		(property "Reference" "R513"
+			(at 360.68 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.47R"
+			(at 360.68 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 356.87 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-6V_FE_FILT X7R damping"
+			(at 356.87 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9fc298be-4122-4334-9f03-7f527c4950a0")
+		)
+		(pin "2"
+			(uuid "adf76287-dcab-4144-99f0-5f41e89cab40")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
+					(reference "R513")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 232.41) (xy 345.44 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac5e214-866e-4f14-ae6d-b33ed63f54cc")
+	)
+	(wire
+		(pts
+			(xy 345.44 236.22) (xy 356.87 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0f00e14-6e7a-422c-b725-7b90fe21f220")
+	)
+	(wire
+		(pts
+			(xy 356.87 232.41) (xy 356.87 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01ca610-fd67-471e-aef7-cf54cc09129c")
+	)
+	(junction
+		(at 356.87 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7d2a75c-4b2e-491a-8b0a-fb57188b2e85")
+	)
+	(wire
+		(pts
+			(xy 356.87 243.84) (xy 356.87 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de044899-9c0d-45b9-bfa4-61bb30cd3a11")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 356.87 240.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c330982-3cbf-410f-9f9b-39c9d5475ae6")
+		(property "Reference" "R514"
+			(at 360.68 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.47R"
+			(at 360.68 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 356.87 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "+5V_POST_FILT X7R damping"
+			(at 356.87 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04526dd4-f5f4-4e7c-b5fd-cd1abb25dc3c")
+		)
+		(pin "2"
+			(uuid "5f6c1093-cb64-420d-a75d-a2ee0ed46f15")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
+					(reference "R514")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 142.24 232.41) (xy 142.24 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43526c28-ea64-4eb6-a08c-c0700c3ab82c")
+	)
+	(wire
+		(pts
+			(xy 142.24 236.22) (xy 153.67 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dd52fcb-40f2-428d-8aa3-e6f5fdc20abe")
+	)
+	(wire
+		(pts
+			(xy 153.67 232.41) (xy 153.67 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9ec9bf-43de-4c1b-b611-d9c188062955")
+	)
+	(junction
+		(at 153.67 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b796bd6d-5456-4798-88b5-78fcb8542239")
+	)
+	(wire
+		(pts
+			(xy 153.67 243.84) (xy 153.67 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eddea7d-c4a6-4484-b3d6-ab3b43494e27")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 240.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c14c26d1-e636-409a-aaac-d0acb07739d4")
+		(property "Reference" "R515"
+			(at 157.48 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.47R"
+			(at 157.48 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 153.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-5V_POST_FILT X7R damping"
+			(at 153.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aebdf79d-f884-410f-b7e6-6fd6051b7ed3")
+		)
+		(pin "2"
+			(uuid "c1392cc2-4fd7-4361-950b-4595790daf51")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/daf0b634-32f4-5cb1-8f68-2437e87d71f8"
+					(reference "R515")
 					(unit 1)
 				)
 			)
