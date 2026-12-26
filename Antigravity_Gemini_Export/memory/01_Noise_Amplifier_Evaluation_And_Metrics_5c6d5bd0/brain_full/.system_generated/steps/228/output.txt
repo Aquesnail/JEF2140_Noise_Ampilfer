@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+    asc_p.write_bytes(txt.encode('utf-16-le'))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\pathlib\__init__.py", line 796, in write_bytes
+    with self.open(mode='wb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Python314\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Projects\\JEF2140_Noise_Ampilfer\\Simulation\\No_Virtual_GND\\New_3Branch_100k_1M_10M.asc'
+export rc=0
+AC sim rc=1
+
+Simulation Failed: Trouble releasing nodesets
+Total elapsed time: 5.398 seconds.
+?? Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+
+

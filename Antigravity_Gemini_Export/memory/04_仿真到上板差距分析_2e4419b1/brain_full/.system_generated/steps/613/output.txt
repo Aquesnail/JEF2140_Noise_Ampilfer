@@ -1,0 +1,50 @@
+{
+  "count": 5,
+  "footprints": [
+    {
+      "ref": "R505",
+      "value": "32.4K 1%",
+      "x_mm": 132.245,
+      "y_mm": 93.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R305",
+      "value": "1.3K 0.1% MELF",
+      "x_mm": 73.035,
+      "y_mm": 135.315,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R203",
+      "value": "390R MELF",
+      "x_mm": 99.255,
+      "y_mm": 128.615,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C212",
+      "value": "10nF C0G",
+      "x_mm": 103.715,
+      "y_mm": 144.855,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R602",
+      "value": "100K",
+      "x_mm": 138.845,
+      "y_mm": 139.575,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    }
+  ]
+}

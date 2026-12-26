@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+Board: x=[61.50, 141.50], y=[57.75, 117.75] (80.0x60.0 mm)
+
+=== Connectors / Switches / Items inside board ===
+  J101   val=VIN_AC_SMA         pos=(  62.91,  70.50) ang= 180.0 layer=3 locked=False in_bd=True
+  J102   val=VIN_DIR_SMA        pos=(  62.41, 104.50) ang= 180.0 layer=3 locked=False in_bd=True
+  J401   val=OUT_100K           pos=( 136.84,  70.50) ang=   0.0 layer=3 locked=False in_bd=True
+  J402   val=OUT_1M             pos=( 136.84,  87.50) ang=   0.0 layer=3 locked=False in_bd=True
+  J403   val=OUT_10M            pos=( 136.84, 104.50) ang=   0.0 layer=3 locked=False in_bd=True
+  J501   val=BAT_2S+2S          pos=( 135.52, 151.82) ang=   0.0 layer=3 locked=False in_bd=False
+  J601   val=SWD                pos=( 131.31, 208.31) ang=   0.0 layer=3 locked=False in_bd=False
+  K101   val=G6KU-2F-Y DC3      pos=( 119.54, 171.88) ang=   0.0 layer=3 locked=False in_bd=False
+  K102   val=G6KU-2F-Y DC3      pos=( 129.89, 171.88) ang=   0.0 layer=3 locked=False in_bd=False
+  SW101  val=RESET_1K           pos=( 116.39, 188.74) ang=   0.0 layer=3 locked=False in_bd=False
+  SW501  val=PWR_DPDT           pos=( 134.82, 157.74) ang=   0.0 layer=3 locked=False in_bd=False
+  SW601  val=MODE_BTN           pos=( 116.39, 199.49) ang=   0.0 layer=3 locked=False in_bd=False
+
+kipy board_types Group: ['Group', 'JumperGroup']
+board methods: ['_to_concrete_items', 'check_padstack_presence_on_layers', 'create_items', 'flip_items', 'flip_items_by_id', 'get_active_layer', 'get_connected_items', 'get_copper_layer_count', 'get_enabled_layers', 'get_groups', 'get_item_bounding_box', 'get_items', 'get_items_by_id', 'get_items_by_net', 'get_items_by_netclass', 'get_layer_by_name', 'get_layer_name', 'get_pad_shapes_as_polygons', 'get_pads', 'get_visible_layers', 'remove_items', 'remove_items_by_id', 'set_active_layer', 'set_enabled_layers', 'set_visible_layers', 'update_items']
+
+=== FE_CH1 (2xx) components, pads & nets ===
+  C201   (10pF C0G        ) span=1.0x0.0   | 1:(-0.48,+0.00)=Net-(C201-Pad1), 2:(+0.48,+0.00)=OUT_CH1
+  C202   (3.9pF C0G       ) span=1.0x0.0   | 1:(-0.48,+0.00)=/FE_CH1/VO_M, 2:(+0.48,+0.00)=OUT_CH1
+  C203   (10uF 16V        ) span=2.7x0.0   | 1:(-1.35,+0.00)=/FE_CH1/N_TB, 2:(+1.35,+0.00)=-6V_FE_FILT
+  C204   (10uF 16V        ) span=2.7x0.0   | 1:(-1.35,+0.00)=/FE_CH1/N_TB, 2:(+1.35,+0.00)=-6V_FE_FILT
+  C205   (10uF 16V        ) span=2.7x0.0   | 1:(-1.35,+0.00)=/FE_CH1/N_TB, 2:(+1.35,+0.00)=-6V_FE_FILT
+  C206   (10nF C0G        ) span=1.0x0.0   | 1:(-0.48,+0.00)=Net-(U201B-+), 2:(+0.48,+0.00)=-6V_FE_FILT
+  C207   (10uF 16V        ) span=2.7x0.0   | 1:(-1.35,+0.00)=/FE_CH1/VG, 2:(+1.35,+0.00)=GND
+  C208   (10uF 16V        ) span=2.7x0.0   | 1:(-1.35,+0.00)=/FE_CH1/VG, 2:(+1.35,+0.00)=GND
+  C209   (100nF C0G       ) span=3.0x0.0   | 1:(-1.48,+0.00)=6V_FE_FILT, 2:(+1.47,+0.00)=GND
+  C210   (10nF C0G        ) span=1.0x0.0   | 1:(-0.48,+0.00)=6V_FE_FILT, 2:(+0.48,+0.00)=GND
+  C211   (100nF C0G       ) span=3.0x0.0   | 1:(-1.48,+0.00)=-6V_FE_FILT, 2:(+1.47,+0.00)=GND
+  C212   (10nF C0G        ) span=1.0x0.0   | 1:(-0.48,+0.00)=-6V_FE_FILT, 2:(+0.48,+0.00)=GND
+  JP201  (VG_SEL          ) span=2.6x0.0   | 1:(-1.30,+0.00)=6V_JFET, 2:(+0.00,+0.00)=Net-(JP201-C), 3:(+1.30,+0.00)=-6V_FE_FILT
+  Q201   (JFE2140D        ) span=4.9x3.8   | 1:(-2.47,-1.91)=Net-(Q204A-C1), 2:(-2.47,-0.63)=Net-(Q202-S), 3:(-2.47,+0.63)=6V_JFET, 4:(-2.47,+1.91)=Net-(Q201-Pad4), 5:(+2.47,+1.91)=Net-(Q204A-C1), 6:(+2.47,+0.63)=Net-(Q203-S), 7:(+2.47,-0.63)=-6V_FE_FILT, 8:(+2.47,-1.91)=Net-(C201-Pad1)
+  Q202   (MMBFJ309        ) span=2.0x1.9   | 1:(+1.00,+0.95)=/FE_CH1/VO_M, 2:(+1.00,-0.95)=Net-(Q202-S), 3:(-1.00,+0.00)=/FE_CH1/VG
+  Q203   (MMBFJ309        ) span=2.0x1.9   | 1:(+1.00,+0.95)=/FE_CH1/VO_P, 2:(+1.00,-0.95)=Net-(Q203-S), 3:(-1.00,+0.00)=/FE_CH1/VG
+  Q204   (BCM847BS        ) span=1.7x1.3   | 1:(-0.84,-0.65)=Net-(Q204A-E1), 2:(-0.84,+0.00)=Net-(Q204A-B1), 3:(-0.84,+0.65)=Net-(Q204A-C1), 4:(+0.84,+0.65)=Net-(Q204A-E1), 5:(+0.84,+0.00)=Net-(Q204A-B1), 6:(+0.84,-0.65)=Net-(Q204A-C1)
+  R201   (10R MELF        ) span=3.0x0.0   | 1:(-1.50,+0.00)=VIN_INT, 2:(+1.50,+0.00)=Net-(Q201-Pad4)
+  R202   (10R MELF        ) span=3.0x0.0   | 1:(-1.50,+0.00)=Net-(C201-Pad1), 2:(+1.50,+0.00)=GND
+  R203   (390R MELF       ) span=3.0x0.0   | 1:(-1.50,+0.00)=Net-(C201-Pad1), 2:(+1.50,+0.00)=OUT_CH1
+  R204   (1.3K 0.1% MELF  ) span=3.0x0.0   | 1:(-1.50,+0.00)=6V_JFET, 2:(+1.50,+0.00)=/FE_CH1/VO_M
+  R205   (1.3K 0.1% MELF  ) span=3.0x0.0   | 1:(-1.50,+0.00)=6V_JFET, 2:(+1.50,+0.00)=/FE_CH1/VO_P
+  R206   (7.5K            ) span=1.6x0.0   | 1:(-0.83,+0.00)=6V_FE_FILT, 2:(+0.82,+0.00)=/FE_CH1/N_TB
+  R207   (4.53K           ) span=1.6x0.0   | 1:(-0.83,+0.00)=/FE_CH1/N_TB, 2:(+0.82,+0.00)=-6V_FE_FILT
+  R208   (1K              ) span=1.6x0.0   | 1:(-0.83,+0.00)=/FE_CH1/N_TB, 2:(+0.82,+0.00)=Net-(U201B-+)
+  R209   (10R             ) span=1.6x0.0   | 1:(-0.83,+0.00)=Net-(R209-Pad1), 2:(+0.82,+0.00)=Net-(Q204A-B1)
+  R210   (1.15K           ) span=1.6x0.0   | 1:(-0.83,+0.00)=Net-(Q204A-E1), 2:(+0.82,+0.00)=-6V_FE_FILT
+  R211   (10K             ) span=1.6x0.0   | 1:(-0.83,+0.00)=Net-(JP201-C), 2:(+0.82,+0.00)=/FE_CH1/VG
+  R212   (1K              ) span=1.6x0.0   | 1:(-0.83,+0.00)=/FE_CH1/VG, 2:(+0.82,+0.00)=GND
+  U201   (OPA1612AxD      ) span=4.9x3.8   | 1:(-2.47,-1.91)=OUT_CH1, 2:(-2.47,-0.64)=/FE_CH1/VO_M, 3:(-2.47,+0.63)=/FE_CH1/VO_P, 4:(-2.47,+1.91)=-6V_FE_FILT, 5:(+2.47,+1.91)=Net-(U201B-+), 6:(+2.47,+0.63)=Net-(Q204A-E1), 7:(+2.47,-0.64)=Net-(R209-Pad1), 8:(+2.47,-1.91)=6V_FE_FILT

@@ -1,0 +1,29 @@
+The search for ""S1M" OR "1N4007" "forward recovery" voltage Vfr di/dt" returned the following summary:
+Both the **S1M** and the **1N4007** are industry-standard, general-purpose silicon rectifier diodes (typically rated at $1000\,\text{V}$, $1\,\text{A}$)[1][2]. Because they are designed for low-frequency mains rectification ($50/60\,\text{Hz}$), they belong to the **standard recovery** (or slow-recovery) category rather than fast-recovery or ultrafast categories[3][4]. 
+
+Consequently, standard manufacturer datasheets for the S1M and 1N4007 **do not specify** forward recovery voltage ($V_{fr}$ or $V_{FRM}$) or test conditions for current slew rates ($di/dt$). 
+
+### Why aren't $V_{fr}$ and $di/dt$ specified for S1M / 1N4007?
+1. **Target Application:** These diodes are intended for low-frequency rectification[4]. In $50/60\,\text{Hz}$ circuits, the rate of change of current ($di/dt$) is very low, making dynamic turn-on effects and forward recovery voltages negligible[5].
+2. **Parameter Focus:** Standard rectifier datasheets only specify static and reverse-recovery parameters:
+   * **Forward Voltage ($V_F$):** Typically max $1.1\,\text{V}$ at $I_F = 1.0\,\text{A}$ (DC static measurement)[6][2].
+   * **Reverse Recovery Time ($t_{rr}$):** Typically around $1.5\,\mu\text{s}$ to $30\,\mu\text{s}$ (measured under low-stress conditions like $I_F = 0.5\,\text{A}$, $I_R = 1.0\,\text{A}$, $I_{rr} = 0.25\,\text{A}$)[7][4].
+
+### When does Forward Recovery Voltage ($V_{fr}$) matter?
+* **Forward Recovery Voltage ($V_{fr}$ / $V_{FRM}$)** and its dependency on $di/dt$ are critical dynamic characteristics specified almost exclusively for **Fast Recovery Diodes (FRDs)**, **Ultrafast Diodes**, or **High-Voltage/High-Power Diodes** used in high-frequency switching converters (e.g., switch-mode power supplies, motor drives, and inverter snubber circuits driven by IGBTs or MOSFETs)[5]. 
+* When a diode is forced to turn on with a very high $di/dt$ (such as $\ge 100\,\text{A}/\mu\text{s}$ up to $>1000\,\text{A}/\mu\text{s}$), a momentary overvoltage spike ($V_{fr}$) occurs before the mobile carriers flood the drift region and the diode settles to its normal static forward drop ($V_F$)[5][8]. 
+
+### Summary
+If you are designing a high-frequency or fast-switching circuit where parameters like $di/dt$ and $V_{fr}$ are critical, **neither the S1M nor the 1N4007 is appropriate**. You should look for an **Ultrafast Recovery Rectifier** (such as parts from the UF4007, ES1M, or FRED families), which will explicitly list $t_{rr}$, $di/dt$, and dynamic switching characteristics in its datasheet.
+
+Sources:
+[1] [diotec.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoNnWD4FT7cZE5ZIkm8nr64-8tAuJu0W5zRoztx5W6_Ga0nsgZpoAT73r9L52PbwfTQF_LaQ8G6jCHzGZmgn58_IQhKRrR-JtOOc6rz0ifSGNHTqfISxaO2KhU)
+[2] [diotec.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuCrlZpLuz3hi7ogsI3rnCebCvZe6T2IwM01IiO9_5QNZDQiiGTOnuA-0Jz4atR0CA4g3sPeqEijZBXNqedT25jt5EGVVBov4WoN4rMq8gujaFH9Td5mG2HMj7oeSz)
+[3] [newark.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPfYZwZyerdahlb8l7lloKgzOmURQ69iQjn3lrYSNJk1pPLqNFg89MLEOn6Obv-CEAgAQgICrkClmRivtboLaMul2V8Z2JQh2I1Gz00ASkas-A3ZwebJPHNDGUix9nNi9SQqDs_RvBHaenn2FnXz_XmOEEqfxqDyNpX_jP3Mgu)
+[4] [kynix.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEej-ENd-w927hqXWDcQN-5eQ19KgD8XFY_VRPI2aJO0nNEcTFKoArHxN_2HBT_pbxH1EKtTHtBxmJxKfJYcE2pPhgYByuzPTv8shJJObtudHWtTJu2oe2Q5ZD9GxfgdsfLf4DcTuo0n89mPF60IculrvtF0NpYhV6_zrZWspjYIx0JzwxPRInpJA==)
+[5] [infineon.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPhHe0Oscx9rXIpLp2Z3xzBuGeMOmj_OVBw0SM7uoSGt7ruq5JJ4fFINvuXtR3BB_-BDosNaNz7EMJDL7dbsjiXcwwbESUUYsflP8IJoY3NQuIoMepcXXGfvzSfeBl65CFFp2Qvcq2AgQk7IJ1fFDEg4MDJFV9mxXWL5IdEMsASihmEuoiySbu5f4WlsPrXR2kt9Q3vE8JDldgmZqVvCbARSIh52IueS8J79kEVEEc9s3enosp7M2ynze0)
+[6] [onsemi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFcana8pbyX0QmS6oYurES5LF2CxtZX5lNjQebtUaCJAdyTuL6oGElCQ5mi429rW5DQ5jtS9yrMPF3gQib3XrZm5WzFUaCGXIhjsMLQYErAuIgxow_Aa9IM9XQEx9VK0EM4lYGWJpJ7teIaPYA)
+[7] [farnell.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0qDC-efWHaVpW-DJavulDh3AtefbS6IWVN1Sv6e4_3_C8fidrO114EmQjt74OlKxa7khi3JLRpBXHywT8623nVkuqNWLYTJn4472gXuSSN2KaqwjrB-_5uvOvRVoDf52Kbgu4TAVTFSno8AVQjAI1DQoaNKJsBcLZDjY7U_cZh7V7qX_6l84Hr_1f1Yuad33MpxNd)
+[8] [semicon-storage.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWnxL0hxbFhmeIafqaPWyCG1F8wSm-QJziM1luzPDvVusb-XzdEGrxFgqYT5xHxnA8FpvpCvQyEFElib5ZIpaV8uqgbu24dEeQZP6E5evcoIrTCLhSJzhvNHZlgx9sH4x6rCciUtqgzFA_RjJ1SbsT-i2xQQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

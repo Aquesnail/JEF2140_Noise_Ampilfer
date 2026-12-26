@@ -1,0 +1,84 @@
+Command exited with code 0.
+
+Command output:
+
+---GITIGNORE---
+---GIT STATUS---
+---GIT LOG---
+0d86696 Add HANDOFF_CONTEXT.md and new 3-branch post-stage simulation
+ef4fb8e 衡量PSRR
+af2abc5 终于想起来推了
+4c4e06e 虚拟地是错误的，几个不同电位的地平面还要低阻抗，你就lay吧，能lay出来就nm有鬼了
+97b4a51 仿真：以本地文件为准
+117fe2f sfad
+a82feb5 ss
+43f3514 合并
+Name                              Length
+----                              ------
+3V_VGND_JFET_FILTER_BJT.txt        12392
+BAV199.asy                           450
+BAV199.lib                           335
+BC847.asy                            409
+BC847.txt                           1559
+BCM847.lib                          1529
+BCM847DS.asy                         494
+JFE150.asy                           542
+jfe150.lib                          4335
+JFEx140.asy                          487
+jfex140.lib                         2543
+New_3Branch_100k_1M_10M.cir         6538
+New_3Branch_with_7V_RC_Filter.cir   6747
+OPA161x.asy                          490
+OPA161x.LIB                        17278
+OPA2822.asy                          561
+opa2822.txt                         3994
+OPA843.asy                           489
+OPA843.LIB                          4256
+OPA843_LT2410.lib                   4311
+OPA843_LTC_probe.lib                4546
+OPA855.asy                           544
+opa855_a.lib                       11106
+OPAx202.asy                          490
+OPAx202.LIB                        17529
+OPAx211A.asy                         492
+OPAx211A.LIB                       18486
+README.md                           3045
+TPH2501.mdl                         1711
+TPH2501_simplify.asy                 624
+# ---------------------------------------------------------------------------
+# KiCad
+# ---------------------------------------------------------------------------
+
+# KiCad Local History: per-machine snapshots, stored in a nested git repo
+.history/
+
+# Per-user local project settings (window layout, active layers, visibility)
+*.kicad_prl
+
+# Lock file created while a project is open in KiCad
+~*.lck
+
+# Footprint / symbol info caches
+fp-info-cache
+fp-info-cache.json
+
+# Automatic backups and autosave files
+*-backups/
+_autosave-*
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# ---------------------------------------------------------------------------
+# LTspice
+# ---------------------------------------------------------------------------
+# Simulation outputs and waveform/plot state; only the .asc schematic and the
+# device models (.lib/.asy/.mdl/.txt) are tracked.
+
+*.raw
+*.op.raw
+*.log
+*.plt
+*.zip
+
+

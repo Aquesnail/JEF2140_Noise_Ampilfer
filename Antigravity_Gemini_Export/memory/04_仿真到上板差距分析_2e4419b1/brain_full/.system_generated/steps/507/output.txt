@@ -1,0 +1,41 @@
+Command exited with code 0.
+
+Command output:
+R208 unit=1 at=(81.28,172.72) ang=90 {'1': (77.47, 172.72), '2': (85.09, 172.72)}
+C206 unit=1 at=(86.36,205.74) ang=0 {'1': (86.36, 201.93), '2': (86.36, 209.55)}
+U201 unit=2 at=(106.68,175.26) ang=0 {'5': (99.06, 172.72), '6': (99.06, 177.8), '7': (114.3, 175.26)}
+
+R201 raw: (symbol
+		(lib_id "Device:R")
+		(at 139.7 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce0842c1-a06e-541b-9b46-f3bfb9d27c22")
+		(property "Reference" "R204"
+			(at 136.906 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1.3K 0.1% MELF"
+			(at 136.906 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(
+NET: unconnected-(C206-Pad1) [('C206', '1')]
+NET: unconnected-(R208-Pad2) [('R208', '2')]
+NET: unconnected-(R404-Pad1) [('R404', '1')]
+NET: unconnected-(R408-Pad1) [('R408', '1')]
+NET: unconnected-(R415-Pad1) [('R415', '1')]
+NET: unconnected-(R603-Pad1) [('R603', '1')]
+NET: unconnected-(U501-FB-Pad2) [('U501', '2')]

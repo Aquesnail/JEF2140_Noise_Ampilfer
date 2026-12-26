@@ -1,0 +1,210 @@
+* JFE2140 Composite Front-End (v13: Dual-Domain ±6.0V FE + ±5.0V Post, 4-Rail Sym Ferrite-Bead ±6V_FE_FILT/±5V_POST_FILT, Rd=1.3K, VG=+0.535V GND-bypassed, +6V 15R RC, R_in_u1/u15=1K+10nF, 2x2.2uF CL23B, Rbias=220K, 2.2R+S1M+4.7R+BAV199, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+BAV99, Active In-Loop Cf_B1/B2a/B2b, No C10/C16, C2/C14=3.9pF, C55/C56=10pF, 50R OUT_10M, Realistic Cg/Csum ESR) + 3-Branch Post-Stage
+X§U2 N011 N013 N015 6V_JFET -6V_FE_FILT JFEx140
+X§U3 N012 N014 N015 6V_JFET -6V_FE_FILT JFEx140
+R6 6V_JFET VO1- 1.3K
+R7 6V_JFET VO1+ 1.3K
+X§U4 N015 N019 N017 BCM847DS
+R8 N019 N018 10R
+R9 N017 -6V_FE_FILT 1.15K
+R10 6V_FE_FILT N016 7.5K
+R11 N016 -6V_FE_FILT 4.53K
+C3 N016 -6V_FE_FILT 22uF Rser=20m Lser=2nH
+* R_in_u1(1K) + C_u1_inp(10nF C0G -> -6V_FE_FILT): 防止 ±6V_FE 关机时 C3(22uF) 向 U1 同相端倒灌电流，同时维持尾电流环 PM ≈ 87.5°
+R_in_u1 N016 U1_INP 1K
+C_u1_inp U1_INP -6V_FE_FILT 10nF Rser=20m Lser=0.6nH
+R12 N013 VIN_INT 10R
+V2 VIN 0 0
+* C5/C6: 漏极对地寄生电容占位 (各 3pF，模拟 PCB 焊盘/走线对地电容；去掉对 10MHz 尖峰影响约 1.4dB)
+C5 VO1- 0 3pF
+C6 VO1+ 0 3pF
+X§U5 VO1+ VO1- 6V_FE_FILT -6V_FE_FILT U5_DRV OPA161x
+* C2(3.9pF): 密勒补偿电容 (v11: 移除虚假正反馈占位 C10 后重调，与 C55=10pF 协同，Tian PM=48.99°)；
+* 画板须保留实际 NP0/C0G 电容焊盘，且 VO1+ 走线尽量远离 OUT1。
+C2 VO1- OUT1 3.9pF
+R1 N014 0 10R
+R2 OUT1 N014 390R
+C55 OUT1 N014 10pF
+X§U1 U1_INP N017 6V_FE_FILT -6V_FE_FILT N018 OPA161x
+X§U6 N025 N027 N029 6V_JFET -6V_FE_FILT JFEx140
+X§U7 N026 N028 N029 6V_JFET -6V_FE_FILT JFEx140
+R14 6V_JFET VO2- 1.3K
+R17 6V_JFET VO2+ 1.3K
+X§U11 N029 N033 N031 BCM847DS
+R18 N033 N032 10R
+R19 N031 -6V_FE_FILT 1.15K
+R20 6V_FE_FILT N030 7.5K
+R21 N030 -6V_FE_FILT 4.53K
+C11 N030 -6V_FE_FILT 22uF Rser=20m Lser=2nH
+* R_in_u15(1K) + C_u15_inp(10nF C0G -> -6V_FE_FILT): 通道 2 同 R_in_u1/C_u1_inp
+R_in_u15 N030 U15_INP 1K
+C_u15_inp U15_INP -6V_FE_FILT 10nF Rser=20m Lser=0.6nH
+R22 N027 VIN_INT 10R
+* C12/C13: 通道 2 漏极对地寄生电容占位 (各 3pF，同 C5/C6)
+C12 VO2- 0 3pF
+C13 VO2+ 0 3pF
+X§U14 VO2+ VO2- 6V_FE_FILT -6V_FE_FILT OUT2 OPA161x
+* C14(3.9pF): 通道 2 密勒补偿电容 (v11: 移除 C16 后重调，同 C2/C55)
+C14 VO2- OUT2 3.9pF
+R23 N028 0 10R
+R24 OUT2 N028 390R
+C56 OUT2 N028 10pF
+X§U15 U15_INP N031 6V_FE_FILT -6V_FE_FILT N032 OPA161x
+JF1 VO1- N010 N011 J309_C
+JF2 VO1+ N010 N012 J309_C
+JF3 VO2- N024 N025 J309_C
+JF4 VO2+ N024 N026 J309_C
+* Cascode 栅偏置 (VG ≈ +0.535V，旁路电容 C24/C1 改接 GND，消除负电源纹波注入；量产按手筛均值选贴 R39/R40)
+R40 6V_JFET N010 10K
+R39 N010 0 1K
+C24 N010 0 15uF Rser=20m Lser=2nH
+R4 6V_JFET N024 10K
+R3 N024 0 1K
+C1 N024 0 15uF Rser=20m Lser=2nH
+* 双域独立 LDO 供电 (4S 居中抽头电池 -> ±6.0V 前端 + ±5.0V 后级)
+V3 6V_FE 0 6V
+V4 -6V_FE 0 -6V
+V5 5V_POST 0 5V
+V6 -5V_POST 0 -5V
+.model NJF NJF
+.model PJF PJF
+.model MMBFJ309 NJF(Beta=4.682m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-2.075
++ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u
++ Vk=74.1 Cgd=6.2p M=0.3622 Pb=0.5 Fc=0.5 Cgs=6.2p Kf=3.19e-18 Af=1)
+.model S1M D(Is=90p Rs=40m N=1.4 Cjo=30p TT=5u)
+.model BAV99 D(Is=2.52n Rs=0.568 N=1.752 Cjo=1.5p M=0.333 Vj=0.75 Tt=4n Bv=100 Ibv=10u)
+.lib c:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\BAV199.lib
+.lib c:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\BCM847.lib
+.lib c:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\jfex140.lib
+.lib c:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA161x.LIB
+.lib c:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA843_LT2410.lib
+* --- Symmetric ±6V_FE Damped Ferrite-Bead Decoupling (v13: BLM18PG601SN1 / MPZ1608S601A class) ---
+Rfb_p6V 6V_FE 6V_FB1 0.25
+Lfb_p6V 6V_FB1 6V_FE_FILT 1.2uH
+Rfb_p6Vp 6V_FB1 6V_FE_FILT 600R
+Cfilt_p22u 6V_FE_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_p100n 6V_FE_FILT 0 100nF Rser=20m Lser=1nH
+Cfilt_p10n 6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH
+Rfb_n6V -6V_FE -6V_FB1 0.25
+Lfb_n6V -6V_FB1 -6V_FE_FILT 1.2uH
+Rfb_n6Vp -6V_FB1 -6V_FE_FILT 600R
+Cfilt_n22u -6V_FE_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_n100n -6V_FE_FILT 0 100nF Rser=20m Lser=1nH
+Cfilt_n10n -6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH
+* --- Symmetric ±5V_POST Damped Ferrite-Bead Decoupling (v13: BLM18PG601SN1 / MPZ1608S601A class) ---
+Rfb_p5V 5V_POST 5V_FB1 0.25
+Lfb_p5V 5V_FB1 5V_POST_FILT 1.2uH
+Rfb_p5Vp 5V_FB1 5V_POST_FILT 600R
+Cfilt_p5_22u 5V_POST_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_p5_100n 5V_POST_FILT 0 100nF Rser=20m Lser=1nH
+Cfilt_p5_10n 5V_POST_FILT 0 10nF Rser=20m Lser=0.6nH
+Rfb_n5V -5V_POST -5V_FB1 0.25
+Lfb_n5V -5V_FB1 -5V_POST_FILT 1.2uH
+Rfb_n5Vp -5V_FB1 -5V_POST_FILT 600R
+Cfilt_n5_22u -5V_POST_FILT 0 22uF Rser=0.3 Lser=2nH
+Cfilt_n5_100n -5V_POST_FILT 0 100nF Rser=20m Lser=1nH
+Cfilt_n5_10n -5V_POST_FILT 0 10nF Rser=20m Lser=0.6nH
+* --- +6V_FE_FILT JFET Drain RC Decoupling (v10: 15R + 22uF//100nF//10nF with realistic ESL) ---
+Rfilt_6V 6V_FE_FILT 6V_JFET 15R
+Cfilt_22u 6V_JFET 0 22uF Rser=20m Lser=2nH
+Cfilt_100n 6V_JFET 0 100nF Rser=20m Lser=1nH
+Cfilt_10n 6V_JFET 0 10nF Rser=20m Lser=0.6nH
+* ============================================================================
+* INPUT DC-BLOCKING (2x 2.2uF CL23B 63V) + 2.2R LIMITER + S1M + 4.7R ISO + BAV199 TWO-STAGE CLAMP
+* ============================================================================
+R_lim_in VIN VIN_LIM 2.2R
+R_pre VIN_LIM VIN_PRE 100R
+* RUN mode: short R_pre (comment out R_run_sw for PRECHARGE mode: +12V surge <= 120mA)
+R_run_sw VIN_LIM VIN_PRE 0.05
+Cin1a VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1b VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin_hf1 VIN_PRE VIN_AC 100nF Rser=10m Lser=1nH
+Cin_hf2 VIN_PRE VIN_AC 10nF Rser=10m Lser=0.8nH
+Rbias_ac VIN_AC 0 220K
+* Stage-1 high-surge anti-parallel silicon clamp (S1M / 1N4007 class, I_FSM=30A, r_0~201MOhm)
+D_s1p VIN_AC 0 S1M
+D_s1n 0 VIN_AC S1M
+* Signal relay (G6KU-2 NO, close >=100ms after power-up) + 4.7R Stage-2 isolation resistor
+R_relay VIN_AC VIN_RLY 0.1
+R_iso_in VIN_RLY VIN_INT 4.7R
+* R_direct_sw VIN VIN_INT 0.1
+C_relay VIN_INT 0 2pF
+R_bleed VIN_INT 0 10Meg
+X§D_prot 0 0 VIN_INT BAV199
+
+* ============================================================================
+* NEW 3-BRANCH POST-STAGE (v13: ±5.0V_POST_FILT damped ferrite-bead domain, R_in_b1/b2/b2b=680R, R_in_buf=470R, R_in_b3=220R+BAV99, Active Cf_B1/B2a/B2b, Realistic Csum/Cg ESR)
+* PCB 封装分配约束：严禁 U_B1(80x, 易饱和) 与 U_BUF(OUT_10M 缓冲) 共用同一颗双运放 OPA1612！
+* 推荐实板拆分：U_B1 独立 OPA1611 (或独立 OPA1612)、U_BUF 独立 OPA1611 (或独立 OPA1612)、U_B2a+U_B2b 共用 OPA1612。
+* ============================================================================
+
+* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN) ---
+Csum1 OUT1 OUT1_AC 220uF Rser=50m Lser=20nH
+Csum1c OUT1 OUT1_AC 100nF Rser=20m Lser=1nH
+Rsum1 OUT1_AC VSUM 220R
+
+Csum2 OUT2 OUT2_AC 220uF Rser=50m Lser=20nH
+Csum2c OUT2 OUT2_AC 100nF Rser=20m Lser=1nH
+Rsum2 OUT2_AC VSUM 220R
+
+Rsum_gnd VSUM 0 10K
+
+* --- Branch 1: 独立 OPA1611 (或独立 OPA1612, 禁与 U_BUF 共封装), 80 V/V (70.0 dB) + Active Cf_B1=120pF + 100 kHz LPF (Clp_B1=5.6nF) ---
+R_in_b1 VSUM VSUM_B1 680R
+X§U_B1 VSUM_B1 B1_FB 5V_POST_FILT -5V_POST_FILT B1_AMP OPA161x
+Rf_B1 B1_AMP B1_FB 7.9K
+Cf_B1 B1_AMP B1_FB 120pF
+Rg_B1 B1_FB B1_CG 100R
+Cg_B1 B1_CG 0 470uF Rser=50m Lser=25nH
+Cg_B1c B1_CG 0 100nF Rser=20m Lser=1nH
+Rlp_B1 B1_AMP OUT_100K 160R
+Clp_B1 OUT_100K 0 5.6nF
+
+* --- Branch 2: OPA1612 #2A + #2B Cascade, 10x * 8x = 80 V/V (70.0 dB) + R_in_b2b=680R + Active Cf_B2a/b + 1 MHz LPF (Clp_B2=390pF) ---
+R_in_b2 VSUM VSUM_B2 680R
+X§U_B2a VSUM_B2 B2a_FB 5V_POST_FILT -5V_POST_FILT B2a_OUT OPA161x
+Rf_B2a B2a_OUT B2a_FB 900R
+Cf_B2a B2a_OUT B2a_FB 82pF
+Rg_B2a B2a_FB B2a_CG 100R
+Cg_B2a B2a_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2ac B2a_CG 0 100nF Rser=20m Lser=1nH
+
+R_in_b2b B2a_OUT B2b_INP 680R
+X§U_B2b B2b_INP B2b_FB 5V_POST_FILT -5V_POST_FILT B2b_OUT OPA161x
+Rf_B2b B2b_OUT B2b_FB 700R
+Cf_B2b B2b_OUT B2b_FB 100pF
+Rg_B2b B2b_FB B2b_CG 100R
+Cg_B2b B2b_CG 0 470uF Rser=50m Lser=25nH
+Cg_B2bc B2b_CG 0 100nF Rser=20m Lser=1nH
+
+Rlp_B2 B2b_OUT OUT_1M 160R
+Clp_B2 OUT_1M 0 390pF
+
+* --- Branch 3: 独立 OPA1611 U_BUF (禁与 U_B1 共封装, 隔离 VSUM) + R_in_b3=220R + Anti-parallel BAV99 + OPA843 21 V/V (Wideband) ---
+R_in_buf VSUM VSUM_BUF 470R
+X§U_BUF VSUM_BUF BUF_OUT 5V_POST_FILT -5V_POST_FILT BUF_OUT OPA161x
+R_in_b3 BUF_OUT B3_INP 220R
+D_b3p B3_INP 0 BAV99
+D_b3n 0 B3_INP BAV99
+X§U_B3 B3_INP B3_FB 5V_POST_FILT -5V_POST_FILT OUT_10M_AMP OPA843
+Rf_B3 OUT_10M_AMP B3_FB 2K
+Rg_B3 B3_FB B3_CG 100R
+Cg_B3 B3_CG 0 470uF Rser=50m Lser=25nH
+Cg_B3c B3_CG 0 100nF Rser=20m Lser=1nH
+Rser_10M OUT_10M_AMP OUT_10M 50R
+* Intended loads: OUT_100K/OUT_1M -> 1Meg scope; OUT_10M -> 50R SA/scope (terminated: 52.37 dB)
+Rload_10M OUT_10M 0 50R
+
+.options solver=alt
+.loadbias c:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\pm6_pm5_bias_named.txt
+Rscope_100k OUT_100K 0 1Meg
+Cscope_100k OUT_100K 0 115pF
+Rscope_1m OUT_1M 0 1Meg
+Cscope_1m OUT_1M 0 115pF
+.model J309_C NJF(Beta=0.001875 Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-4.0
++ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u
++ Vk=74.1 Cgd=6.2p M=0.3622 Pb=0.5 Fc=0.5 Cgs=6.2p Kf=3.19e-18 Af=1)
+Vi U5_DRV OUT1 AC 1
+Ii 0 OUT1 0
+.save V(OUT1) I(Vi)
+.ac dec 80 100 500Meg
+.end

@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+.gitignore             file           0.9 KB
+clean-ignored.bat      file          10.2 KB
+HANDOFF_CONTEXT.md     file          11.1 KB
+Hardware                90 files    43.22 MB
+Simulation             278 files     5.09 MB
+Software              1137 files    48.99 MB

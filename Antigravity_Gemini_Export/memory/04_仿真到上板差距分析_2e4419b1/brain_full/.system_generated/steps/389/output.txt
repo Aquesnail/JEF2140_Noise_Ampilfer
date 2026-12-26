@@ -1,0 +1,12 @@
+The search for ""HR73L33V" LDO datasheet Vin max quiescent current" returned the following summary:
+Based on the manufacturer specifications for the **HR73L33V** (a 3.3V low-dropout linear regulator packaged in SOT-89, commonly supplied by R+O)[1]:
+
+* **Maximum Input Voltage ($V_{IN\ max}$ / Operating Voltage):** **24V** (though general variants in this family like the classic HT73xx-A type support up to 12V[2] or higher depending on the exact sub-revision, the specific vendor datasheet rating for this part lists an operating input voltage up to **24V**)[3].
+* **Quiescent Current ($I_q$ / Supply Current):** **1.5 µA** (typical/nominal supply current under no-load conditions)[3].
+
+Sources:
+[1] [seminest.in](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWTLhfawTKQgSnbnjt8lKpfsRiWCz2IgfagjBLLLPTOOkjDvdvqyQkMw4WWNTjL_hOzOu4-rA_aK_IQxaFDCayWkpqjlPwZ7nhmd3xKRPFVfo0zTA19AdKbfBVeg6KxoaPPcKxhZXedw==)
+[2] [chipdip.ru](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvr_YaTPW89pVzeYSqGSkI1Vlpz0cMtZELLXOwUH3QiFTYddLxtoksw2CM0YZA3J1IZut-kBI-AMbwcEtIAW17XATWwmsakBqhFNn3GTbtya6pR61yRDAg-6McvjWAv4VqHRzR0hB0Qw==)
+[3] [seminest.in](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-MkCF0CYV-400-Uz-kDr8OiLLGP5ZqnHmAAmgaXZbRmmX8dUJXfGpfhl1NnrolwuolznWwMR15exVelB4NbZo4bt8z6IzC8EvKuIZKKI4hOnMddQziupKWz2rjIdmKkfAWYnJbEWq1w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

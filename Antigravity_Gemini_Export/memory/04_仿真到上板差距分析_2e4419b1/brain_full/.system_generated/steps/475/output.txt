@@ -1,0 +1,201 @@
+Command exited with code 0.
+
+Command output:
+=== DIFF LNA_v13.kicad_sch (ours=126 lines vs kicad_saved=795 lines) ===
+--- ours
+
++++ kicad
+
+@@ -11,21 +11,682 @@
+
+ 		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
+ 	)
+-	(lib_symbols
+-	)
+-	(rectangle (start 25.4 248.92) (end 393.7 281.94) (stroke (width 0.254) (type dash) (color 40 90 160 1)) (fill (type none)) (uuid "07080d79-ab9c-52fe-a7fb-b52776c6effe"))
+-	(text "JFE2140 Ultra-Low-Noise Preamp (v13, sim-v13-signoff)" (exclude_from_sim no) (at 20.32 17.78 0) (effects (font (size 3.2 3.2) bold) (justify left)) (uuid "5a9f362b-a524-5cb3-b279-1cd0285e2420"))
+-	(text "Architecture: Dual-parallel JFE2140+MMBFJ309+OPA1612 FE + Passive Sum + 3-Branch Post (100k/1M/10M)\nPower: 4S (2S+2S center-tap GND) -> TPS7A4901/TPS7A3001 (+-6V_FE, +-5V_POST) + BLM18AG601SN1D (C19330) + 3x10uF Tantalum (C119051)\nMCU: STM32G071C8Ux (C3014317) powered by HR73L33V (C54560861, 24V/1.5uA), Latching G6KU-2F-Y DC3 relays via 116B (C53330308)\nGrounding: MCU GND + Analog Center-Tap GND + Metal Enclosure tied at Input BNC/SMA shell (Single-Point). External dual-2S charging ONLY!" (exclude_from_sim no) (at 20.32 27.94 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "6bfcde7a-5b65-5f4b-a0f0-b405dddf88c1"))
+-	(text "KEY HARDWARE & BOM NOTES (CHECK BEFORE PCB)" (exclude_from_sim no) (at 27.94 252.73 0) (effects (font (size 2 2) bold) (justify left)) (uuid "95876ecb-bf98-53d4-890d-f1fda743c513"))
+-	(text "1. TPS7A3001DGNR (C33835) PowerPAD (pin 9) MUST connect to GND, NOT -VIN. All negative-rail tantalum caps (C119051) have '+' (pin 1) to GND.\n2. C1581022 (220uF BP electrolytic): verify exact diameter/lead pitch in LCSC before PCB layout. 470uF slots built as 2x220uF + 1x100uF BP (=540uF).\n3. U_B1 and U_BUF are strictly SEPARATE OPA1612AxD packages (unused half = grounded unity follower, NOT driving any input guard ring).\n4. Keep BUF_OUT -> OPA843 trace < 5mm (< 3pF). Keep VO1+/VO2+ far from OUT1/OUT2. Place 0603 DNP RC snubber at VIN_LIM -> GND.\n5. OUT_10M has DC offset (~20-80mV typ, up to +-1.9V overload): add silkscreen warning 'Use 50R DC Block with SA without DC block'.\n6. G6KU-2F-Y DC3 (K2 SIG_RLY) must be NO and close >=100ms after power-up, open immediately on power-off. Hand-match MMBFJ309 (-1.8V..-2.3V)." (exclude_from_sim no) (at 27.94 265.43 0) (effects (font (size 1.35 1.35)) (justify left)) (uuid "422e18ba-157e-558a-9d2c-f2c4ba794853"))
++	(lib_symbols)
++	(rectangle
++		(start 25.4 248.92)
++		(end 393.7 281.94)
++		(stroke
++			(width 0.254)
++			(type dash)
++			(color 40 90 160 1)
++		)
++		(fill
++			(type none)
++		)
++		(uuid "07080d79-ab9c-52fe-a7fb-b52776c6effe")
++	)
++	(text "1. TPS7A3001DGNR (C33835) PowerPAD (pin 9) MUST connect to GND, NOT -VIN. All negative-rail tantalum caps (C119051) have '+' (pin 1) to GND.\n2. C1581022 (220uF BP electrolytic): verify exact diameter/lead pitch in LCSC before PCB layout. 470uF slots built as 2x220uF + 1x100uF BP (=540uF).\n3. U_B1 and U_BUF are strictly SEPARATE OPA1612AxD packages (unused half = grounded unity follower, NOT driving any input guard ring).\n4. Keep BUF_OUT -> OPA843 trace < 5mm (< 3pF). Keep VO1+/VO2+ far from OUT1/OUT2. Place 0603 DNP RC snubber at VIN_LIM -> GND.\n5. OUT_10M has DC offset (~20-80mV typ, up to +-1.9V overload): add silkscreen warning 'Use 50R DC Block with SA without DC block'.\n6. G6KU-2F-Y DC3 (K2 SIG_RLY) must be NO and close >=100ms after power-up, open immediately on power-off. Hand-match MMBFJ309 (-1.8V..-2.3V)."
++		(exclude_from_sim no)
++		(at 27.94 265.43 0)
++		(effects
++			(font
++				(size 1.35 1.35)
++			)
++			(justify left)
++		)
++		(uuid "422e18ba-157e-558a-9d2c-f2c4ba794853")
++	)
++	(text "JFE2140 Ultra-Low-Noise Preamp (v13, sim-v13-signoff)"
++		(exclude_from_sim no)
++		(at 20.32 17.78 0)
++		(effects
++			(font
++				(size 3.2 3.2)
++				(bold yes)
++			)
++			(justify left)
++		)
++		(uuid "5a9f362b-a524-5cb3-b279-1cd0285e2420")
++	)
++	(text "Architecture: Dual-parallel JFE2140+MMBFJ309+OPA1612 FE + Passive Sum + 3-Branch Post (100k/1M/10M)\nPower: 4S (2S+2S center-tap GND) -> TPS7A4901/TPS7A3001 (+-6V_FE, +-5V_POST) + BLM18AG601SN1D (C19330) + 3x10uF Tantalum (C119051)\nMCU: STM32G071C8Ux (C3014317) powered by HR73L33V (C54560861, 24V/1.5uA), Latching G6KU-2F-Y DC3 relays via 116B (C53330308)\nGrounding: MCU GND + Analog Center-Tap GND + Metal Enclosure tied at Input BNC/SMA shell (Single-Point). External dual-2S charging ONLY!"
++		(exclude_from_sim no)
++		(at 20.32 27.94 0)
++		(effects
++			(font
++				(size 1.5 1.5)
++			)
++			(justify left)
++		)
++		(uuid "6bfcde7a-5b65-5f4b-a0f0-b405dddf88c1")
++	)
++	(text "KEY HARDWARE & BOM NOTES (CHECK BEFORE PCB)"
++		(exclude_from_sim no)
++		(at 27.94 252.73 0)
++		(effects
++			(font
++				(size 2 2)
++				(bold yes)
++			)
++			(justify left)
++		)
++		(uuid "95876ecb-bf98-53d4-890d-f1fda743c513")
++	)
++	(wire
++		(pts
++			(xy 127 152.4) (xy 121.92 152.4)
++		)
++		(stroke
++			(width 0)
++			(type default)
++		)
++		(uuid "04b47dfb-1556-5b09-91f5-8c612a3d3fd4")
++	)
++	(wire
++		(pts
++			(xy 127 162.56) (xy 121.92 162.56)
++		)
++		(stroke
++			(width 0)
++			(type default)
++		)
+=== DIFF 02_FE_Channel.kicad_sch (ours=3019 lines vs kicad_saved=7364 lines) ===
+--- ours
+
++++ kicad
+
+@@ -111,8 +111,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -5.08 5.08)
+-						(xy 5.08 0)
+-						(xy -5.08 -5.08)
+-						(xy -5.08 5.08)
++						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+ 					)
+ 					(stroke
+@@ -182,8 +179,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -5.08 5.08)
+-						(xy 5.08 0)
+-						(xy -5.08 -5.08)
+-						(xy -5.08 5.08)
++						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+ 					)
+ 					(stroke
+@@ -382,6 +376,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -2.032 0.762)
+-						(xy 2.032 0.762)
++						(xy -2.032 0.762) (xy 2.032 0.762)
+ 					)
+ 					(stroke
+@@ -395,6 +388,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -2.032 -0.762)
+-						(xy 2.032 -0.762)
++						(xy -2.032 -0.762) (xy 2.032 -0.762)
+ 					)
+ 					(stroke
+@@ -550,6 +542,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -1.778 2.286)
+-						(xy -0.762 2.286)
++						(xy -1.778 2.286) (xy -0.762 2.286)
+ 					)
+ 					(stroke
+@@ -563,6 +554,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -1.27 2.794)
+-						(xy -1.27 1.778)
++						(xy -1.27 2.794) (xy -1.27 1.778)
+ 					)
+ 					(stroke
+@@ -876,6 +866,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -2.54 0)
+-						(xy -2.032 0)
++						(xy -2.54 0) (xy -2.032 0)
+ 					)
+ 					(stroke
+@@ -889,6 +878,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy -1.016 1.016)
+-						(xy -1.016 -1.016)
++						(xy -1.016 1.016) (xy -1.016 -1.016)
+ 					)
+ 					(stroke
+@@ -925,6 +913,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy 0 -1.27)
+-						(xy 0 -1.016)
++						(xy 0 -1.27) (xy 0 -1.016)
+ 					)
+ 					(stroke
+@@ -950,6 +937,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy 1.016 1.016)
+-						(xy 1.016 -1.016)
++						(xy 1.016 1.016) (xy 1.016 -1.016)
+ 					)
+ 					(stroke
+@@ -963,6 +949,5 @@
+
+ 				(polyline
+ 					(pts
+-						(xy 2.54 0)

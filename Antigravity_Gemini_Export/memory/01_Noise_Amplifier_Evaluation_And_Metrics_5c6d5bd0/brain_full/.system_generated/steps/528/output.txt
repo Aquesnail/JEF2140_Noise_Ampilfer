@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+ M HANDOFF_CONTEXT.md
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+ M Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+ M Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+ M Simulation/No_Virtual_GND/README.md
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+?? Simulation/No_Virtual_GND/docs/
+warning: in the working copy of 'Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net', LF will be replaced by CRLF the next time Git touches it
+[sim/v7-real-loads ae5cd4d] sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+ 12 files changed, 273 insertions(+), 25 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+ create mode 100644 Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig1_freq_response_noise.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig2_noise_breakdown_stacked.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig3_psrr_curves.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig4_mmbfj309_headroom_and_peaking.png
+Your branch is ahead of 'origin/main' by 8 commits.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+Updating 586c827..ae5cd4d
+Fast-forward
+ HANDOFF_CONTEXT.md                                 |  21 ++--
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 31160 -> 31466 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     |  10 +-
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.net     | 112 ++++++++++++++++++++
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  10 +-
+ .../New_3Branch_with_7V_RC_Filter.cir              |   8 +-
+ Simulation/No_Virtual_GND/README.md                |  21 ++--
+ .../No_Virtual_GND/docs/LNA_Evaluation_Report.md   | 116 +++++++++++++++++++++
+ .../docs/fig1_freq_response_noise.png              | Bin 0 -> 63761 bytes
+ .../docs/fig2_noise_breakdown_stacked.png          | Bin 0 -> 42499 bytes
+ .../No_Virtual_GND/docs/fig3_psrr_curves.png       | Bin 0 -> 47913 bytes
+ .../docs/fig4_mmbfj309_headroom_and_peaking.png    | Bin 0 -> 59334 bytes
+ 12 files changed, 273 insertions(+), 25 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+ create mode 100644 Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig1_freq_response_noise.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig2_noise_breakdown_stacked.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig3_psrr_curves.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig4_mmbfj309_headroom_and_peaking.png
+ae5cd4d (HEAD -> main, sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 (sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file

@@ -1,0 +1,9 @@
+Duration: 19s
+Command exited with code 0.
+
+Command output:
+nobias sim rc=1
+
+Simulation Failed: Iteration limit reached
+
+

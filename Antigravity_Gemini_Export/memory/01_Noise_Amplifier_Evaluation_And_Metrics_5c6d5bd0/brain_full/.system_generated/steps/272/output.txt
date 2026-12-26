@@ -1,0 +1,32 @@
+Duration: 40s
+Command exited with code 0.
+
+Command output:
+
+=== VG_0.55V_orig (R39/R3=3.55K, R40/R4=6.45K) ===
+  00_Nom         | OP FAIL
+  01_Vto-1.0V    | OP FAIL
+  05_Vto+1.0V    | OP FAIL
+  11_Ext_hiVto   | OP FAIL
+  12_Ext_loVto   | OP FAIL
+
+=== VG_1.05V (R39/R3=4.02K, R40/R4=5.90K) ===
+  00_Nom         | OP FAIL
+  01_Vto-1.0V    | OP FAIL
+  05_Vto+1.0V    | OP FAIL
+  11_Ext_hiVto   | OP FAIL
+  12_Ext_loVto   | OP FAIL
+
+=== VG_1.25V (R39/R3=4.22K, R40/R4=5.76K) ===
+  00_Nom         | OP FAIL
+  01_Vto-1.0V    | OP FAIL
+  05_Vto+1.0V    | OP FAIL
+  11_Ext_hiVto   | OP FAIL
+  12_Ext_loVto   | OP FAIL
+
+=== VG_1.50V (R39/R3=4.53K, R40/R4=5.49K) ===
+  00_Nom         | OP FAIL
+  01_Vto-1.0V    | OP FAIL
+  05_Vto+1.0V    | OP FAIL
+  11_Ext_hiVto   | OP FAIL
+  12_Ext_loVto   | OP FAIL

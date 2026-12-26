@@ -1,0 +1,27 @@
+Duration: 57s
+Command exited with code 0.
+
+Command output:
+Testing 00_Direct_v7 ...
+Testing 01_Film_4u7_1M ...
+Testing 02_Film_22u_1M ...
+Testing 03_Film_22u_100k ...
+Testing 04_LowFreq_220u_100k ...
+Testing 05_Film_4u7_1M_Rsurge2R ...
+
+=== AC (OUT_10M, 50R load) ===
+  00_Direct_v7             f_lo= 3.286Hz | 1Hz=-10.85 | 10Hz=-0.47 | 10M=-0.07 | pk[100k-20M]=+0.15 | dip10M=-0.45
+  01_Film_4u7_1M           f_lo= 3.286Hz | 1Hz=-10.85 | 10Hz=-0.47 | 10M=-0.07 | pk[100k-20M]=+0.15 | dip10M=-0.45
+  02_Film_22u_1M           f_lo= 3.286Hz | 1Hz=-10.85 | 10Hz=-0.47 | 10M=-0.07 | pk[100k-20M]=+0.16 | dip10M=-0.45
+  03_Film_22u_100k         f_lo= 3.286Hz | 1Hz=-10.87 | 10Hz=-0.47 | 10M=-0.07 | pk[100k-20M]=+0.16 | dip10M=-0.45
+  04_LowFreq_220u_100k     f_lo= 3.286Hz | 1Hz=-10.85 | 10Hz=-0.47 | 10M=-0.07 | pk[100k-20M]=+0.16 | dip10M=-0.45
+  05_Film_4u7_1M_Rsurge2R  f_lo= 3.286Hz | 1Hz=-10.85 | 10Hz=-0.47 | 10M=-0.06 | pk[100k-20M]=+0.16 | dip10M=-0.45
+
+=== SURGE (+12V hot-plug, 1us edge, 0.5R source) ===
+  01_Film_4u7_1M           V_pk=2.02V | I_D_pk=15.92A | V@1ms=0.70V | tau=4.81s | tau_fast(1k)=4.8ms | leak_os=10.0mV
+  02_Film_22u_1M           V_pk=2.16V | I_D_pk=18.15A | V@1ms=0.78V | tau=23.11s | tau_fast(1k)=23.1ms | leak_os=20.0mV
+  03_Film_22u_100k         V_pk=2.16V | I_D_pk=18.15A | V@1ms=0.78V | tau=2.31s | tau_fast(1k)=23.1ms | leak_os=2.0mV
+  04_LowFreq_220u_100k     V_pk=2.08V | I_D_pk=16.50A | V@1ms=0.99V | tau=22.11s | tau_fast(1k)=221.1ms | leak_os=100.0mV
+  05_Film_4u7_1M_Rsurge2R  V_pk=1.38V | I_D_pk=4.06A | V@1ms=0.71V | tau=4.81s | tau_fast(1k)=4.8ms | leak_os=10.0mV
+
+Saved INPUT_AC_COUPLING_RESULTS.md

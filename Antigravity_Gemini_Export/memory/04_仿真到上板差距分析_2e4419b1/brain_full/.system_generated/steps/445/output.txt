@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+ERC BY SEVERITY: {'warning': 123, 'error': 2}
+ERC BY TYPE:
+  [error  ] power_pin_not_driven                : 2
+      /04_Power_4Rail/ | Input Power pin not driven by any Output Power pins | ['Symbol U501 Pin 8 [IN, Power input, Line]']
+      /04_Power_4Rail/ | Input Power pin not driven by any Output Power pins | ['Symbol U502 Pin 8 [IN, Power input, Line]']
+  [warning] footprint_link_issues               : 92
+      / | Footprint 'R_1206_3216Metric' not found in library 'Resistor_SMD' | ['Symbol R101 [R]']
+      / | Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD' | ['Symbol R102 [R]']
+      / | Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD' | ['Symbol C101 [C]']
+  [warning] pin_to_pin                          : 30
+      /01_Input_Protect/ | Pins of type Unspecified and Power input are connected | ['Symbol D103 Pin 1 [1, Unspecified, Line]', 'Symbol #PWR01008 Pin 1 [Power input, Line]']
+      /01_Input_Protect/ | Pins of type Unspecified and Passive are connected | ['Symbol D103 Pin 3 [3, Unspecified, Line]', 'Symbol R107 Pin 1 [Passive, Line]']
+      /01_Input_Protect/ | Pins of type Unspecified and Power input are connected | ['Symbol D103 Pin 2 [2, Unspecified, Line]', 'Symbol #PWR01009 Pin 1 [Power input, Line]']
+  [warning] isolated_pin_label                  : 1
+      / | Label connected to only one pin | ["Global Label 'BAT_EN'"]
+
+NETLIST COMPS: 218 | MISSING FOOTPRINTS: []
+SHEETS IN NETLIST: [('1', '/'), ('2', '/01_Input_Protect/'), ('3', '/FE_CH1/'), ('4', '/FE_CH2/'), ('5', '/03_Post_3Branch/'), ('6', '/04_Power_4Rail/'), ('7', '/05_MCU_Control/')]

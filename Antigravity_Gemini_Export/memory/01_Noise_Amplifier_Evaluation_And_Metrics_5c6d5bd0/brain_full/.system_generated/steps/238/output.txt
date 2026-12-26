@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+VSUM fc = 0.0358 Hz
+  f=0.010 Hz -> -11.395 dB
+  f=0.036 Hz -> -2.982 dB
+  f=0.100 Hz -> -0.523 dB
+  f=1.000 Hz -> -0.006 dB
+Post-stage Rg/Cg fc = 3.386 Hz
+  B1/B2 (7.9k) @ 1 Hz: |G|=22.68 V/V (27.11 dB), total=907.1 V/V (59.15 dB)
+    midband total=3200.0 V/V (70.10 dB)
+  B3 (2k) @ 1 Hz: |G|=6.02 V/V (15.60 dB), total=241.0 V/V (47.64 dB)
+    midband total=840.0 V/V (58.49 dB)

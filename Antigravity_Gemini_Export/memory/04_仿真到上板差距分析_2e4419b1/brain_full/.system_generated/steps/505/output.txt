@@ -1,0 +1,61 @@
+Command exited with code 0.
+
+Command output:
+=== SHEET / (32) ===
+  [error] label_dangling: Label not connected | ["Label 'VIN_RAW'"]
+  [error] label_dangling: Label not connected | ["Label 'VIN_LIM'"]
+  [error] label_dangling: Label not connected | ["Label 'VIN_PRE'"]
+  [error] label_dangling: Label not connected | ["Label 'VIN_AC'"]
+  [error] label_dangling: Label not connected | ["Label 'VIN_RLY'"]
+  [error] label_dangling: Label not connected | ["Label '-5V_POST'"]
+  [error] label_dangling: Label not connected | ["Label 'U504_FB'"]
+  [error] label_dangling: Label not connected | ["Label '6V_FE'"]
+  [error] label_dangling: Label not connected | ["Label '-6V_FE'"]
+  [error] label_dangling: Label not connected | ["Label '5V_POST'"]
+  [error] label_dangling: Label not connected | ["Label 'U501_FB'"]
+  [error] label_dangling: Label not connected | ["Label 'U502_FB'"]
+  [error] label_dangling: Label not connected | ["Label 'U503_FB'"]
+  [error] label_dangling: Label not connected | ["Label 'N_TB'"]
+  [error] label_dangling: Label not connected | ["Label 'VG'"]
+  [error] label_dangling: Label not connected | ["Label 'VO_P'"]
+  [error] label_dangling: Label not connected | ["Label 'VO_M'"]
+  [error] label_dangling: Label not connected | ["Label 'BTN_MODE'"]
+  [error] label_dangling: Label not connected | ["Label 'LED_STAT'"]
+  [error] label_dangling: Label not connected | ["Label 'OUT1_AC'"]
+  [error] label_dangling: Label not connected | ["Label 'OUT2_AC'"]
+  [error] label_dangling: Label not connected | ["Label 'VSUM'"]
+  [error] label_dangling: Label not connected | ["Label 'B3_INP'"]
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 5.08 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 5.08 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 5.08 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 5.08 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Vertical Wire, length 6.35 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 11.43 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 11.43 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 25.40 mm']
+  [warning] unconnected_wire_endpoint: Unconnected wire endpoint | ['Horizontal Wire, length 11.43 mm']
+=== SHEET /FE_CH1/ (4) ===
+  [error] pin_not_connected: Pin not connected | ['Symbol R208 Pin 2 [Passive, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol C206 Pin 1 [Passive, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol U201 Pin 5 [+, Input, Line]']
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U201 Pin 5 [+, Input, Line]']
+=== SHEET /FE_CH2/ (1) ===
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U301 Pin 5 [+, Input, Line]']
+=== SHEET /03_Post_3Branch/ (3) ===
+  [error] pin_not_connected: Pin not connected | ['Symbol R408 Pin 1 [Passive, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol R415 Pin 1 [Passive, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol R404 Pin 1 [Passive, Line]']
+=== SHEET /04_Power_4Rail/ (8) ===
+  [error] pin_not_connected: Pin not connected | ['Symbol U504 Pin 2 [FB, Input, Line]']
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U504 Pin 2 [FB, Input, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol U501 Pin 2 [FB, Input, Line]']
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U501 Pin 2 [FB, Input, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol U502 Pin 2 [FB, Input, Line]']
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U502 Pin 2 [FB, Input, Line]']
+  [error] pin_not_connected: Pin not connected | ['Symbol U503 Pin 2 [FB, Input, Line]']
+  [error] pin_not_driven: Input pin not driven by any Output pins | ['Symbol U503 Pin 2 [FB, Input, Line]']
+=== SHEET /05_MCU_Control/ (1) ===
+  [error] pin_not_connected: Pin not connected | ['Symbol R603 Pin 1 [Passive, Line]']
+
+=== OLD R33 ===
+NONE

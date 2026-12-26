@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+Updated LNA_v13.kicad_pro
+Traceback (most recent call last):
+  File "<stdin>", line 24, in <module>
+  File "C:\Python314\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 705, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\shutil.py", line 701, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'Hardware\\LNA_v13\\.history\\.git\\objects\\0a\\1a21151ab765b506b871325619edd08a0d611e'

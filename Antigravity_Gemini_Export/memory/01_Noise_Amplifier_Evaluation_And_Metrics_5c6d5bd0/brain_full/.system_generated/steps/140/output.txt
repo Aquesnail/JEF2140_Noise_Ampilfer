@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+?? Simulation/No_Virtual_GND/tests/psrr_jfet_mismatch/__pycache__/
+---TREE Simulation---
+Simulation\archive
+Simulation\models
+Simulation\No_Virtual_GND
+Simulation\TINA-TI
+Simulation\archive\LTspice_deprecated_20261219.zip
+Simulation\models\BAV199.asy
+Simulation\models\BAV199.lib
+Simulation\models\BC847.asy
+Simulation\models\BC847.txt
+Simulation\models\BCM847.lib
+Simulation\models\BCM847DS.asy
+Simulation\models\JFE150.asy
+Simulation\models\jfe150.lib
+Simulation\models\JFEx140.asy
+Simulation\models\jfex140.lib
+Simulation\models\OPA161x.asy
+Simulation\models\OPA161x.LIB
+Simulation\models\OPA2822.asy
+Simulation\models\opa2822.txt
+Simulation\models\OPA843.asy
+Simulation\models\OPA843.LIB
+Simulation\models\OPA843_LT2410.lib
+Simulation\models\OPA843_LTC_probe.lib
+Simulation\models\OPA855.asy
+Simulation\models\opa855_a.lib
+Simulation\models\OPAx202.asy
+Simulation\models\OPAx202.LIB
+Simulation\models\OPAx211A.asy
+Simulation\models\OPAx211A.LIB
+Simulation\models\README.md
+Simulation\models\TPH2501.mdl
+Simulation\models\TPH2501_simplify.asy
+Simulation\No_Virtual_GND\tests
+Simulation\No_Virtual_GND\3V_VGND_JFET_FILTER_BJT.txt
+Simulation\No_Virtual_GND\New_3Branch_100k_1M_10M.cir
+Simulation\No_Virtual_GND\New_3Branch_Noise_Breakdown.cir
+Simulation\No_Virtual_GND\New_3Branch_with_7V_RC_Filter.cir
+Simulation\No_Virtual_GND\README.md
+Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch
+Simulation\TINA-TI\Noname.TSC

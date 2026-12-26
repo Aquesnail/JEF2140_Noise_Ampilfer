@@ -1,0 +1,7 @@
+Duration: 10s
+Command exited with code 0.
+
+Command output:
+orig_4m_0m        : OUT_10M tail[1.0..2.4u] p2p=0.3319mV (0.796%) | tail[1.8..2.4u] p2p=0.3047mV | B3_CG p2p=0.0337mV
+real_50m_20m      : OUT_10M tail[1.0..2.4u] p2p=0.1455mV (0.350%) | tail[1.8..2.4u] p2p=0.0506mV | B3_CG p2p=0.0149mV
+damped_100m_100m  : OUT_10M tail[1.0..2.4u] p2p=0.0281mV (0.068%) | tail[1.8..2.4u] p2p=0.0083mV | B3_CG p2p=0.0033mV

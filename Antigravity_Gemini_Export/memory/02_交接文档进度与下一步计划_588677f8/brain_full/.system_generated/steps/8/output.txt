@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                          LastWriteTime       L
+                                                                                                                      e
+                                                                                                                      n
+                                                                                                                      g
+                                                                                                                      t
+                                                                                                                      h
+--------                                                                                          -------------       -
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs                                         2026/12/19 23:16:24  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Bias.kicad_sch                               2026/12/19 23:16:24 9
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Composite_AMP.kicad_sch                      2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Direct.kicad_sch                             2026/12/19 23:16:24 2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Filter.kicad_sch                             2026/12/19 23:16:24 7
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\fp-lib-table                                 2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\GainNet.kicad_sch                            2026/12/19 23:16:24 7
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\IN1_HighFreq.kicad_sch                       2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\IN2_LowFreq.kicad_sch                        2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Input_Net.kicad_sch                          2026/12/19 23:16:24 6
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\ioc2kicad.json                               2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_pcb                                2026/12/19 23:16:24 2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_prl                                2026/12/20 1:59:54  2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_pro                                2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_sch                                2026/12/19 23:16:24 7
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\MCU.kicad_sch                                2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Power.kicad_sch                              2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\relay_2-2.kicad_sch                          2026/12/19 23:16:24 3
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table                                2026/12/19 23:16:24 3
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table.bak-before-fix-20261201-211607 2026/12/19 23:16:24 2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table.bak-before-ioc2kicad           2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs                                              2026/12/19 23:16:24  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Bias.kicad_sch                                    2026/12/19 23:16:24 9
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Composite_AMP.kicad_sch                           2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Filter.kicad_sch                                  2026/12/19 23:16:24 7
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\fp-lib-table                                      2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\GainNet.kicad_sch                                 2026/12/19 23:16:24 7
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Input_Net.kicad_sch                               2026/12/19 23:16:24 6
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_pcb                                     2026/12/19 23:16:24 2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_prl                                     2026/12/20 1:59:59  2
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_pro                                     2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_sch                                     2026/12/19 23:16:24 1
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\MCU.kicad_sch                                     2026/12/19 23:16:24 3
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Power.kicad_sch                                   2026/12/19 23:16:24 4
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\relay_2-2.kicad_sch                               2026/12/19 23:16:24 3
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\sym-lib-table                                     2026/12/19 23:16:24 1
+
+

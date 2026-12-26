@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Updated New_3Branch_100k_1M_10M.asc: 57102 bytes (all ASCII u)
+ASC vs CIR max diff: 0.000e+00 dB | NET={'gain_100k': 70.0015729272, 'gain_1m': 69.9995141188, 'gain_10m': 52.3638522287}

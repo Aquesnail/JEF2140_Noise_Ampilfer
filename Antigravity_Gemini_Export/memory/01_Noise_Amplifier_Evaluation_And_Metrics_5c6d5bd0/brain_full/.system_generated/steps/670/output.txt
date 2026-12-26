@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+?? Simulation/No_Virtual_GND/tests/signoff_v8/
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/signoff_v8/SIGNOFF_V8_RESULTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/signoff_v8/run_signoff_v8.py', LF will be replaced by CRLF the next time Git touches it
+[sim/v9-signoff 841d10f] sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)
+ 2 files changed, 901 insertions(+)
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v8/SIGNOFF_V8_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v8/run_signoff_v8.py
+841d10f (HEAD -> sim/v9-signoff) sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)
+71d9106 (tag: sim-v8-baseline, sim/v8-input-ac-coupling, main) sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca (sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs

@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Updated New_3Branch_100k_1M_10M.asc OK!
+export rc=0
+AC sim rc=0
+
+Total elapsed time: 0.993 seconds.
+gain_100k: mag(V(OUT_100K))=(70.0046961679dB,0掳) at 1000
+gain_1m: mag(V(OUT_1M))=(70.0049573768dB,0掳) at 1000
+gain_10m: mag(V(OUT_10M))=(58.3890280536dB,0掳) at 1000
+
+

@@ -1,0 +1,60 @@
+Command exited with code 0.
+
+Command output:
+Source Step = 27.1307%
+Source Step = 31.392%
+Source Step = 35.6534%
+Source Step = 39.9148%
+Source Step = 44.1761%
+vernier = 0.210938
+Source Step = 49.7159%
+Source Step = 56.108%
+Source Step = 62.5%
+Source Step = 68.892%
+Source Step = 75.2841%
+vernier = 0.316406
+Source Step = 83.2741%
+Source Step = 92.8622%
+Pseudo Transient failed in finding the operating point at 5.99663 s.
+Failed to find DC operating point for AC analysis.
+
+Simulation Failed: Trouble releasing nodesets
+
+Total elapsed time: 5.381 seconds.
+
+Files loaded:
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\New_3Branch_100k_1M_10M.net
+C:\Users\GoodUser\AppData\Local\LTspice\lib\cmp\standard.jft
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\3V_VGND_JFET_FILTER_BJT.txt
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\BCM847.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\jfex140.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\OPA161x.LIB
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\asc_verify\OPA843_LT2410.lib
+
+=== Test without .loadbias / with .op via tran or check v4 difference ===
+NET: Csum1c N010 OUT1 100nF Lser=1nH
+NET: Csum1 N010 OUT1 220µF Lser=20nH
+NET: Rsum1 VSUM N010 220R
+NET: Csum2c N017 OUT2 100nF Lser=1nH
+NET: Csum2 N017 OUT2 220µF Lser=20nH
+NET: Rsum2 VSUM N017 220R
+NET: Rsum_gnd VSUM 0 10K
+NET: X§U_B1 VSUM N001 7V -3V N002 OPA161x ;§pnba IN+)IN-)VCC)VEE)OUT
+NET: Rf_B1 N002 N001 7.9K
+NET: Rg_B1 N001 N008 100R
+NET: Cg_B1 N008 0 470µF Rser=0.004 Lser=25nH
+NET: Cg_B1c N008 0 100nF Lser=1nH
+NET: Rlp_B1 OUT_100K N002 160R
+NET: Clp_B1 OUT_100K 0 10nF
+NET: X§U_B2 VSUM N015 7V -3V N016 OPA843 ;§pnba +)-)V+)V-)Out
+NET: Rf_B2 N016 N015 7.9K
+NET: Rg_B2 N015 N018 100R
+NET: Cg_B2 N018 0 470µF Rser=0.004 Lser=25nH
+NET: Cg_B2c N018 0 100nF Lser=1nH
+NET: Rlp_B2 OUT_1M N016 160R
+NET: Clp_B2 OUT_1M 0 1nF
+NET: X§U_B3 VSUM N019 7V -3V OUT_10M OPA843 ;§pnba +)-)V+)V-)Out
+NET: Rf_B3 OUT_10M N019 2K
+NET: Rg_B3 N019 N026 100R
+NET: Cg_B3 N026 0 470µF Rser=0.004 Lser=25nH
+NET: Cg_B3c N026 0 100nF Lser=1nH

@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+* Local workaround for LTspice 24.1.0 POLY evaluation regression.
+* Only six algebraically linear dependent sources rewritten; all other content retained.
+* OPA843
+*****************************************************************************
+* (C) Copyright 2011 Texas Instruments Incorporated. All rights reserved.                                            
+*****************************************************************************
+** This model is designed as an aid for customers of Texas Instruments.
+** TI and its licensors and suppliers make no warranties, either expressed
+** or implied, with respect to this model, including the warranties of 
+** merchantability or fitness for a particular purpose.  The model is
+** provided solely on an "as is" basis.  The entire risk as to its quality
+** and performance is with the customer.
+*****************************************************************************
+*
+* This model is subject to change without notice. Texas Instruments
+* Incorporated is not responsible for updating this model.
+*
+*****************************************************************************
+*
+** Released by: Analog eLab Design Center, Texas Instruments Inc.
+* Part: OPA843
+* Date: 08JUL2011
+* Model Type: ALL IN ONE
+* Simulator: PSPICE
+* Simulator Version: 16.0.0.p001
+* EVM Order Number: N/A
+* EVM Users Guide: N/A
+* Datasheet: SBOS268C � DECEMBER 2002 � DECEMBER 2008
+*
+* Model Version: 1.0
+*
+*****************************************************************************
+* 
+* Updates:
+*
+* Version 1.0 : 
+* Release to Web
+*
+*****************************************************************************
+* NOTES:
+*   1- Uses a multiple pole-zero topology
+*   2- For better convergence during transient analysis set:
+*        .OPTIONS  ITL4=40
+*   3- This macromodel predicts room temperature performance
+*      (T = 27 deg C) for: DC, small-signal AC, noise, and
+*      transient simulations
+*   4- This macromodel does not predict: distortion
+*      (harmonic, intermod, diff. gain & phase, ...),
+*      temperature effects, board parasitics, differences
+*      between package styles, and process changes
+*
+* CONNECTIONS:
+*              Non-Inverting Input         
+*              | Inverting Input
+*              | |  Positive Power Supply    
+*              | |  |  Negative Power Supply
+*              | |  |  |  Output
+*              | |  |  |  |  
+*              | |  |  |  |  
+*****************************************************************************
+.SUBCKT OPA843 + - V+ V- Out 
+V_V1         V+ 10 DC 1.4  
+D_D1         16 15 DX 1
+I_I1         15 V- DC 3.1mA  
+V_V2         16 V- DC 1.5  
+D_D4         22 Out DX 1
+I_I2         V+ V- DC 15.7mA  
+R_R16         21 V+  45  
+R_R17         V- 25  45  
+B_E2 20 0 V={-0.5+0.5*V(V+,V-)}
+B_E1 19 0 V={0.05+0.5*V(V-,V+)}
+R_R12         15 13  37.5  
+R_R13         15 14  37.5  
+R_R10         11 10  400  
+R_R11         12 10  400  
+Q_Q1         11 + 13 NPN8 16
+Q_Q2         12 - 14 NPN8 15.812
+R_R14         17 0  1000K  
+C_C2         17 0  70p  
+B_E3 21 22 V={-0.785-V($N_0001)+0.5*V(V+,V-)}

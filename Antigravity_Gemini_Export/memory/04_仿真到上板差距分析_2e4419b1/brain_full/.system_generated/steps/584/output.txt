@@ -1,0 +1,29 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\AppData\\Local\\Temp\\LNA_v13_sch_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 1,
+    "error_count": 0,
+    "warning_count": 1,
+    "violations": [
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 86.36 mm",
+            "pos": {
+              "x": 187.96,
+              "y": 88.9
+            },
+            "uuid": "77c0c022-81a0-5956-a171-346bd5f20d71"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      }
+    ],
+    "truncated": false
+  }
+}

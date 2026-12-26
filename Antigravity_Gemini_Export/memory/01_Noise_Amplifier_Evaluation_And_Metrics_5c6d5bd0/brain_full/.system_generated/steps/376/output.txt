@@ -1,0 +1,14 @@
+Task: 5c6d5bd0-46ff-4c28-9655-4178169e67e9/task-372
+Status: RUNNING
+Log: file:///C:/Users/GoodUser/.gemini/antigravity/brain/5c6d5bd0-46ff-4c28-9655-4178169e67e9/.system_generated/tasks/task-372.log
+Log output:
+=== SchemeA_OPA1612Buf ===
+  NOISE OUT_100K: 1Hz=1.989  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_1M  : 1Hz=1.989  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_10M : 1Hz=4.487  10Hz=1.409  100kHz=1.211 nV/rtHz
+  AC    OUT_10M : 1k=58.39dB  10M=59.37dB (+0.98)  peak=+1.04dB  f_hi=13.59MHz
+=== SchemeC_SplitVSUM ===
+  NOISE OUT_100K: 1Hz=1.985  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_1M  : 1Hz=1.986  10Hz=1.308  100kHz=1.211 nV/rtHz
+
+Last progress: 10s ago

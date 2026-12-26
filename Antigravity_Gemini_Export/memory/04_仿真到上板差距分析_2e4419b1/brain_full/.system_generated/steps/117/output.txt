@@ -1,0 +1,9 @@
+Duration: 43s
+Command exited with code 0.
+
+Command output:
+Clp_B2=330pF: f_hi = 1.024 MHz
+Clp_B2=390pF: f_hi = 0.986 MHz
+Clp_B2=470pF: f_hi = 0.937 MHz
+OOB 2mV_500kHz (delay 20u, exact 20-cycle trapz mean [80..120u]): B1_AMP=[-1.788,+1.785]V | OUT_100K mean=-1.434mV p2p=1174.5mV
+OOB baseline [10..19u]: mean=-1.453mV

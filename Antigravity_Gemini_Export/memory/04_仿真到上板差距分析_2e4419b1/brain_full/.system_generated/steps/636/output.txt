@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Total groups on board: 2
+  Group 'FE_CH1': proto_items=30, items=30
+  Group 'FE_CH2': proto_items=30, items=30
+Q201 parent: value: "c92feede-7838-48f1-9c25-8a6f221a7a5e"
+ Q301 parent: value: "c92feede-7838-48f1-9c25-8a6f221a7a5e"
+

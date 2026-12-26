@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                              
+--------                                                                                                              
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\PSRR_JFET_Mismatch_WorstCase.cir
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\PSRR_MISMATCH_RESULTS.md        
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\run_psrr_mismatch_sweep.py      
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\mmbfj309_mismatch\MMBFJ309_MISMATCH_RESULTS.md     
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\mmbfj309_mismatch\run_mmbfj309_mismatch.py         
+
+

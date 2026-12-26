@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                    Length
+--------                                                                                                    ------
+C:\Projects\JEF2140_Noise_Ampilfer\HANDOFF_CONTEXT.md                                                        11360
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\Software_pintable.csv                       1230
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\Software_report.md                          2334
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\LTspice\blueprint_bias_handoff\blueprint_bias_handoff\使用说明.md   3151
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\LTspice\blueprint_bias_handoff\使用说明.md                          3151
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\新方案_三路分级后级_100k_1M_10M\README.md                 3045
+
+

@@ -1,0 +1,50 @@
+The search for ""TPS7A4901" DGN MSOP-8 pin configuration Vref datasheet TI" returned the following summary:
+According to the Texas Instruments datasheet, the **TPS7A4901** in the **8-pin HVSSOP PowerPAD (DGN)** package has the following pin configuration, internal reference ($V_{ref}$), and pin descriptions[1][2]:
+
+### 1. Internal Reference ($V_{ref}$) Specifications
+* **Internal Reference Voltage ($V_{REF}$):** Typically **$1.188\text{ V}$** (min: $1.176\text{ V}$, max: $1.212\text{ V}$ at $T_J = 25^\circ\text{C}$)[3].
+* **Feedback Voltage ($V_{FB}$):** Typically **$1.185\text{ V}$**[3].
+* **Output Voltage Setting:** Because it is an adjustable regulator (`01` suffix), the output voltage is set using an external resistor divider from $V_{OUT}$ to the **FB** pin and ground, calculated via[4]:
+  $$\mathbf{V_{OUT} = V_{FB} \times \left(1 + \frac{R_1}{R_2}\right)} \quad (\text{where } V_{FB} \approx 1.185\text{ V} \text{ to } 1.194\text{ V depending on nominal design targets)}$$[3][5]
+
+---
+
+### 2. Pin Configuration (DGN / MSOP-8 Top View)
+In the 8-pin DGN package, the exposed PowerPAD is on the bottom for enhanced thermal dissipation[1][6]. 
+
+```text
+       (Top View)
+         -------
+  OUT  1 |*      | 8  IN
+   FB  2 |       | 7  DNC
+   NC  3 |       | 6  NR/SS
+  GND  4 |       | 5  EN
+         -------
+     PowerPAD (Bottom)
+```
+
+---
+
+### 3. Pin Descriptions
+
+| Pin Number | Pin Name | I/O | Description |
+| :--- | :--- | :--- | :--- |
+| **1** | **OUT** | O | **Regulator Output.** Requires a ceramic output capacitor of **$\ge 2.2\,\mu\text{F}$** connected to ground to maintain stability[6]. |
+| **2** | **FB** | I | **Feedback Pin.** Input to the error amplifier. Connects to the external resistor divider tap to set the output voltage[2][6]. |
+| **3** | **NC** | — | **Not Internally Connected.** Can either be left open or tied to ground[6]. |
+| **4** | **GND** | — | **Ground.** Ground reference for the regulator circuitry[6]. |
+| **5** | **EN** | I | **Enable Pin.** CMOS logic-level-compatible. Driving $\ge V_{EN(high)}$ turns the regulator on; driving $\le V_{EN(low)}$ shuts it down. Can be tied directly to $IN$ if unused[2]. |
+| **6** | **NR/SS** | — | **Noise Reduction / Soft-Start.** Connect a capacitor ($C_{NR/SS}$) here to minimize output noise (RMS) and program the soft-start startup ramp time[6]. |
+| **7** | **DNC** | — | **Do Not Connect.** Do not route this pin to any electrical net, including GND or IN[2]. |
+| **8** | **IN** | I | **Input Supply.** Voltage input ranging from $3\text{ V}$ to $36\text{ V}$[1][6]. |
+| **Pad** | **PowerPAD** | — | **Thermal Pad.** Must be soldered down to a copper ground plane on the PCB to optimize thermal performance ($\theta_{JA}$)[6]. |
+
+Sources:
+[1] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRZlz23JGqp6QCXs7nMrpiIEytqHqfjL6odzIWNIRVk87TSA1ztLmd0XOrQnyX2Nc2aaXWEgyyn0cxocFkC6Sc45238SxBynEV3fMm2KgJXEsQV-XLmZE=)
+[2] [icstop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx8ShejrwLRMOF2MHaLF8Z6OnVi9xFztFbQJzqju7lgs7Kr6Of4GYzf1t8RenF3tBAYaFNnPLbUyttLEyvpTANFPDbjMWTCRUPYNJEpU8HHDjINOpJwuTjnd7WKlUhuuL6z6P-BWIF9xJimOQ0GqnHKiSosUmvfqLiaWuGl06kE1ovuA==)
+[3] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLH6A3I9vAGGgF74Wq3KUuT8giAdygSsN8nxBXYhuQt51sKBAZhpbom3nSxNcDBD2O6LHR2haaJH7m78sYZU-rUdLEpiTjqHxPMlJ4KG2VHga6NgmdgTZ-)
+[4] [icstop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx8ShejrwLRMOF2MHaLF8Z6OnVi9xFztFbQJzqju7lgs7Kr6Of4GYzf1t8RenF3tBAYaFNnPLbUyttLEyvpTANFPDbjMWTCRUPYNJEpU8HHDjINOpJwuTjnd7WKlUhuuL6z6P-BWIF9xJimOQ0GqnHKiSosUmvfqLiaWuGl06kE1ovuA==)
+[5] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhfDxNMeyQnHa1PHEzbR6l-L3N1A7N4fC8l6HKulMsesRH-CAblSh7ggMYA1IRoWGfseDRoz_15q9RskWCWa8gVfX3L6X1bIl_R9o-5AXRTHr3b1IcK-T)
+[6] [icstop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx8ShejrwLRMOF2MHaLF8Z6OnVi9xFztFbQJzqju7lgs7Kr6Of4GYzf1t8RenF3tBAYaFNnPLbUyttLEyvpTANFPDbjMWTCRUPYNJEpU8HHDjINOpJwuTjnd7WKlUhuuL6z6P-BWIF9xJimOQ0GqnHKiSosUmvfqLiaWuGl06kE1ovuA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

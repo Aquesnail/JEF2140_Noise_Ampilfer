@@ -1,0 +1,749 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\\scratch\\lna_v13_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 49,
+    "error_count": 40,
+    "warning_count": 9,
+    "violations": [
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VIN_RAW'",
+            "pos": {
+              "x": 44.45,
+              "y": 87.63
+            },
+            "uuid": "af3601ab-60d2-536f-9dae-ceb5d44baa66"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VIN_LIM'",
+            "pos": {
+              "x": 71.12,
+              "y": 86.36
+            },
+            "uuid": "30ad434c-375d-53d4-852b-a66f4207cfad"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VIN_PRE'",
+            "pos": {
+              "x": 134.62,
+              "y": 86.36
+            },
+            "uuid": "16dcb014-173d-5655-8438-3a638796e993"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VIN_AC'",
+            "pos": {
+              "x": 195.58,
+              "y": 86.36
+            },
+            "uuid": "416749d5-7e8f-51c9-8732-ccf7b6ec2343"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VIN_RLY'",
+            "pos": {
+              "x": 316.23,
+              "y": 86.36
+            },
+            "uuid": "be79338d-2985-5a05-b0f9-061424a291f7"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label '-5V_POST'",
+            "pos": {
+              "x": 78.74,
+              "y": 209.55
+            },
+            "uuid": "8dd6082e-5855-559f-9b4e-c46ed6554319"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'U504_FB'",
+            "pos": {
+              "x": 81.28,
+              "y": 214.63
+            },
+            "uuid": "70aa32c6-0859-5e54-bc46-b166d42480f4"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label '6V_FE'",
+            "pos": {
+              "x": 281.94,
+              "y": 41.91
+            },
+            "uuid": "c637f11c-14a4-5e9c-b8c5-1d316a581b47"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label '-6V_FE'",
+            "pos": {
+              "x": 281.94,
+              "y": 125.73
+            },
+            "uuid": "9272e742-4601-5e4f-8566-6d383c6c2b96"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label '5V_POST'",
+            "pos": {
+              "x": 281.94,
+              "y": 209.55
+            },
+            "uuid": "c4faab9e-8513-5f11-bac1-19099213f4b6"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'U501_FB'",
+            "pos": {
+              "x": 284.48,
+              "y": 46.99
+            },
+            "uuid": "950096df-fc83-5367-8f02-06edc75bedd5"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'U502_FB'",
+            "pos": {
+              "x": 316.23,
+              "y": 140.97
+            },
+            "uuid": "2a3c1df9-79e2-5709-b716-0d074aaa052d"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'U503_FB'",
+            "pos": {
+              "x": 316.23,
+              "y": 224.79
+            },
+            "uuid": "9d61839c-2cae-51ca-98a6-dbc6e8ed5ed4"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'N_TB'",
+            "pos": {
+              "x": 72.39,
+              "y": 171.45
+            },
+            "uuid": "4563631d-0f55-531d-a678-394383fc7e17"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VG'",
+            "pos": {
+              "x": 91.44,
+              "y": 105.41
+            },
+            "uuid": "30cc2642-35c9-5a61-9780-9fce04f4c819"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VO_P'",
+            "pos": {
+              "x": 198.12,
+              "y": 87.63
+            },
+            "uuid": "e880e286-2d54-5f47-9733-a3339d13e79d"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VO_M'",
+            "pos": {
+              "x": 198.12,
+              "y": 96.52
+            },
+            "uuid": "731b40c9-aa45-5dd8-96cd-d85424d60d83"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'BTN_MODE'",
+            "pos": {
+              "x": 312.42,
+              "y": 50.8
+            },
+            "uuid": "908c28b6-e63b-530f-8373-df78184418d4"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'LED_STAT'",
+            "pos": {
+              "x": 358.14,
+              "y": 26.67
+            },
+            "uuid": "eab36b72-e31b-576e-a701-63dcc33ed318"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'OUT1_AC'",
+            "pos": {
+              "x": 64.77,
+              "y": 41.91
+            },
+            "uuid": "28898c52-18ea-5f1d-bc07-fc2cae38fd9b"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'OUT2_AC'",
+            "pos": {
+              "x": 64.77,
+              "y": 74.93
+            },
+            "uuid": "27401ae5-678f-585f-8b7a-ca02207aff66"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'VSUM'",
+            "pos": {
+              "x": 116.84,
+              "y": 59.69
+            },
+            "uuid": "69b36f65-a024-5fcd-9fa6-ec512fdbe13d"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "Label 'B3_INP'",
+            "pos": {
+              "x": 121.92,
+              "y": 242.57
+            },
+            "uuid": "7e56e0d9-450c-5857-a946-df2707f00390"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 5.08 mm",
+            "pos": {
+              "x": 76.2,
+              "y": 215.9
+            },
+            "uuid": "6e850bfa-aa7c-5f43-883d-69f32e22816b"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 5.08 mm",
+            "pos": {
+              "x": 279.4,
+              "y": 48.26
+            },
+            "uuid": "ef8eaf41-412a-5ac9-b955-5950eb89d923"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 5.08 mm",
+            "pos": {
+              "x": 279.4,
+              "y": 132.08
+            },
+            "uuid": "ba5d5e7b-9cf0-579b-b222-769ceda4e234"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 5.08 mm",
+            "pos": {
+              "x": 279.4,
+              "y": 215.9
+            },
+            "uuid": "f00d252e-367b-5c79-b89a-3cf4d8c1e1e7"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Vertical Wire, length 6.35 mm",
+            "pos": {
+              "x": 358.14,
+              "y": 34.29
+            },
+            "uuid": "6bf58e15-0f58-553a-b3af-807eba933a4a"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 11.43 mm",
+            "pos": {
+              "x": 25.4,
+              "y": 152.4
+            },
+            "uuid": "682acd4c-b678-5d3a-8f4b-4b0f7a3da1ab"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 11.43 mm",
+            "pos": {
+              "x": 25.4,
+              "y": 241.3
+            },
+            "uuid": "e331dac6-7763-5de9-9b70-b8ad7afa9676"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 25.40 mm",
+            "pos": {
+              "x": 101.6,
+              "y": 60.96
+            },
+            "uuid": "1ba33cc4-6083-5f2b-a275-dca46552c881"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 11.43 mm",
+            "pos": {
+              "x": 154.94,
+              "y": 53.34
+            },
+            "uuid": "1899eb79-5a83-523e-aff3-d1d922c2480b"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol R208 Pin 2 [Passive, Line]",
+            "pos": {
+              "x": 85.09,
+              "y": 172.72
+            },
+            "uuid": "bcd01045-a871-5823-9e20-6145c4f30a0b"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol C206 Pin 1 [Passive, Line]",
+            "pos": {
+              "x": 86.36,
+              "y": 201.93
+            },
+            "uuid": "8aea3b2a-d2f2-5547-86c9-46ef9aecf5d6"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U201 Pin 5 [+, Input, Line]",
+            "pos": {
+              "x": 99.06,
+              "y": 172.72
+            },
+            "uuid": "225fc8d2-8ace-5441-bdc5-bcb442854dd7"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U201 Pin 5 [+, Input, Line]",
+            "pos": {
+              "x": 99.06,
+              "y": 172.72
+            },
+            "uuid": "225fc8d2-8ace-5441-bdc5-bcb442854dd7"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U301 Pin 5 [+, Input, Line]",
+            "pos": {
+              "x": 99.06,
+              "y": 172.72
+            },
+            "uuid": "225fc8d2-8ace-5441-bdc5-bcb442854dd7"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol R408 Pin 1 [Passive, Line]",
+            "pos": {
+              "x": 36.83,
+              "y": 152.4
+            },
+            "uuid": "d7f61326-8a29-597b-b3fd-ca7397688bdb"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol R415 Pin 1 [Passive, Line]",
+            "pos": {
+              "x": 36.83,
+              "y": 241.3
+            },
+            "uuid": "05b9891b-27d9-5dc2-9a59-1a1f2b1d05d2"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol R404 Pin 1 [Passive, Line]",
+            "pos": {
+              "x": 166.37,
+              "y": 53.34
+            },
+            "uuid": "244f9d59-efcb-5a7c-8041-8c63185a4461"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U504 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 76.2,
+              "y": 215.9
+            },
+            "uuid": "7770123f-6a28-5971-9f85-3d8925076385"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U504 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 76.2,
+              "y": 215.9
+            },
+            "uuid": "7770123f-6a28-5971-9f85-3d8925076385"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U501 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 48.26
+            },
+            "uuid": "d3445377-1a7a-55f9-bc51-89c6488d27eb"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U501 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 48.26
+            },
+            "uuid": "d3445377-1a7a-55f9-bc51-89c6488d27eb"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U502 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 132.08
+            },
+            "uuid": "7ffcf3cd-4b6e-5140-b9f3-bc0c790e4d38"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U502 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 132.08
+            },
+            "uuid": "7ffcf3cd-4b6e-5140-b9f3-bc0c790e4d38"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U503 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 215.9
+            },
+            "uuid": "95457cb6-3031-51ee-8d46-c31eac965a1a"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U503 Pin 2 [FB, Input, Line]",
+            "pos": {
+              "x": 279.4,
+              "y": 215.9
+            },
+            "uuid": "95457cb6-3031-51ee-8d46-c31eac965a1a"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol R603 Pin 1 [Passive, Line]",
+            "pos": {
+              "x": 358.14,
+              "y": 34.29
+            },
+            "uuid": "b347d5c3-d676-53b7-bb18-7d07d2b7f09b"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      }
+    ],
+    "truncated": false
+  }
+}

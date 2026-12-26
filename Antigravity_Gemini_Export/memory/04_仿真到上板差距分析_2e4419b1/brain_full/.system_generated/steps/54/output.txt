@@ -1,0 +1,45 @@
+The search for ""Nichicon UES" 470uF ESR OR "tan" dissipation factor" returned the following summary:
+For the **Nichicon UES** series (also known as the **Nichicon Muse ES** bi-polarized/audio series)[1][2], the dissipation factor ($\tan\delta$) is explicitly provided in the manufacturer's datasheet[3], while the Equivalent Series Resistance (ESR) is generally calculated from it since Nichicon doesn't explicitly list a 100 kHz ESR table for this specific audio-grade line[1]. 
+
+The specifications depend on the **rated voltage** of your **470 µF** capacitor (e.g., 16V, 25V, 35V, or 50V)[3]:
+
+### 1. Dissipation Factor ($\tan\delta$ Max at $120\,\text{Hz}, 20^\circ\text{C}$)[3]
+According to the Nichicon ES series datasheet, the maximum tangent of the loss angle ($\tan\delta$) varies by voltage rating:
+* **6.3V:** $\tan\delta \le 0.24$[3]
+* **10V:** $\tan\delta \le 0.20$[3]
+* **16V:** $\tan\delta \le 0.16$[3]
+* **25V:** $\tan\delta \le 0.16$[3] *(e.g., Part # UES1E471MHM)*[2]
+* **35V:** $\tan\delta \le 0.14$[3]
+* **50V:** $\tan\delta \le 0.12$[3]
+
+*(Note: These values apply to capacitances up to $1000\,\mu\text{F}$)*[4].
+
+---
+
+### 2. Calculating Equivalent Series Resistance (ESR)
+Because standard electrolytic capacitor ESR is frequency-dependent[5], you can precisely calculate the low-frequency ESR (at $120\,\text{Hz}$) using the standard formula[5]:
+
+$$\text{ESR} = \frac{\tan\delta}{2\pi f C}$$
+
+Where:
+* $f = 120\,\text{Hz}$
+* $C = 470\,\mu\text{F} \,(0.00047\,\text{F})$
+* $\tan\delta =$ max value based on your voltage rating[3]
+
+#### Calculated 120 Hz ESR Examples for a 470 µF UES Capacitor:
+* **At 16V or 25V** ($\tan\delta = 0.16$)[3]:
+  $$\text{ESR} = \frac{0.16}{2 \pi \times 120 \times 0.00047} \approx \mathbf{0.45\,\Omega}$$
+
+* **At 50V** ($\tan\delta = 0.12$)[3]:
+  $$\text{ESR} = \frac{0.12}{2 \pi \times 120 \times 0.00047} \approx \mathbf{0.34\,\Omega}$$
+
+*(Note: Keep in mind that the UES Muse series is a bi-polarized capacitor intended for audio coupling/signal paths[1], meaning its high-frequency switching ESR is typically higher than low-ESR power supply capacitors, but it drops lower as frequency increases toward the audio band upper limits[5].)*
+
+Sources:
+[1] [nichicon.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgVhC-DVB1GscYEYAEzXmOjULc70-quP-qvgZ-8L5P1F6j_dR_yH3QojLbqRBMbno50XvcCsSGzNqjNM0zHrKUBR8LTGEN3oifzko--OFaQs6PPj3rlrGTQrmspTEIc8bDTwdjfIgvDK13hCM67E_FqUpekhfN0ZoPAkAJ9jOiw-stzeLTdIizdxuTExcpf5hfDcxISP0qekLnWXM69W4E8STqgD06vmC80z2izF0lAl9DzIDZvYgmEPf-lN3pAaR1ug==)
+[2] [mouser.in](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgstr6Ab7kvkD996lLmXFAB_fWZAs6R0ptCTVD0pIBCkM-JZyjw3u7ksDnzCcB700lrDuMPD815Rh7rIR_9ih7Ly9dpFN4e-ksKBa7yCTNPbv8yXNbI1cC8pMyzpOwtgh-BzU7s4GSXg2L0uy88lTOn6kOkS_5-7lXtSma56PyeBQBu8w06FZsfGIqkUo=)
+[3] [nichicon.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjYFPceuvUogFcdbEa2VElwkwzfVjw-UaE-eWnuqdDw0uzQ9RBAioiHw8Z8RigUd4M-wXmcwvGeTQuZjPEgJfW9YLQ9a-ZSOxp_LVXLcgiONlYaqJZZa9L63Z2a7lVn0SOPR0vcOTn2i1OXB72lw==)
+[4] [nichicon.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFtJvmoQuDwNGFuXbuiwF-2fghckI9yBbNLf93kxuxbGz2Kez2lu5Zyd5hgsm3qgo9U_QzLBjWGFQUvbQv8AFjAgGiJb4Lml6wtnV1daD2JQMd2z_yyk8JrpcPW2nxbFLP-eKvqpHTFKBtO3xzFK9rYaGsgvhiRP7wfqN1aaV-jzHc0ZZXYneCf37uA3zNKizThHA5DQhf5qObqTwhzeEPUVs42H7Xy23s30Tmv8eibcpYOLalFErJWw==)
+[5] [nichicon.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqhAdxIhA8EyIvx2v3Yc23dnRoRL22za0LsIeI-aNtdWtHO8lEwVcgB5syF7f8_WXn95cW3ZPokKDAcDDEo3B-O46Nhbp_Mz-ZUJkJR5f8ZVHoCJERyyrpj6RXGCZNKS41drMsHT5CBwiP7vdqkY_ocEfsD__BYfg3m9Qm2flbzsOW0BoUStEKwLs=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

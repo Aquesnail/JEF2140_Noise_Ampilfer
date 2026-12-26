@@ -1,0 +1,44 @@
+Command exited with code 1.
+
+Command output:
+ExitCode: 1
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(3): Expected subckt name here.
+X鎼俇2 N011 N013 N015 7V -3V JFEx140
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(4): Expected subckt name here.
+X鎼俇3 N012 N014 N015 7V -3V JFEx140
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(7): Expected subckt name here.
+X鎼俇4 N015 N019 N017 BCM847DS
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(17): Expected subckt name here.
+X鎼俇5 VO1+ VO1- 7V -3V OUT1 OPA161x
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(21): Expected device instantiation or directive here.
+C鎼?pF OUT1 N014 10pF
+^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(22): Expected subckt name here.
+X鎼俇1 N016 N017 7V -3V N018 OPA161x
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(24): Expected subckt name here.
+X鎼俇6 N025 N027 N029 7V -3V JFEx140
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(25): Expected subckt name here.
+X鎼俇7 N026 N028 N029 7V -3V JFEx140
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(28): Expected subckt name here.
+X鎼俇11 N029 N033 N031 BCM847DS
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(37): Expected subckt name here.
+X鎼俇14 VO2+ VO2- 7V -3V OUT2 OPA161x
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(42): Expected subckt name here.
+X鎼俇15 N030 N031 7V -3V N032 OPA161x
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(108): Expected subckt name here.
+X鎼俇_B1 VSUM B1_FB 7V -3V B1_AMP OPA161x
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(118): Expected subckt name here.
+X鎼俇_B2 VSUM B2_FB 7V -3V B2_AMP OPA843
+ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\鏂版柟妗坃涓夎矾鍒嗙骇鍚庣骇_100k_1M_10M\New_3Branch_Noise_Breakdown.cir(127): Expected subckt name here.

@@ -1,0 +1,14 @@
+The search for ""C51704730" LCSC OR 立创商城 C0G 电容 封装" returned the following summary:
+在立创商城（LCSC）中，物料编码 **C51704730** 对应的贴片陶瓷电容详细信息如下[1]：
+
+* **厂家型号 (MPN):** CGA1206C0G104J500NT（制造商：HRE 禾润等相关品牌）[1]
+* **封装尺寸:** **1206**[1]
+* **介质材料 (温度特性):** **C0G** (NP0)[1]
+* **容值:** 100nF (0.1µF)[1]
+* **额定电压:** 50V[1]
+* **精度:** ±5%[1]
+
+Sources:
+[1] [lcsc.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm388zI0uJAmK6-FtFUme3NcvDJAT_-DBlhfJ4i0VgQLpL0qDIgVtO7kgzXopdXK-UkL5abG3sUOiooAgSd3J0Y996ePzUazYIkvIxOqr7Z9owe5mC8bqntNby1iodOD1jU8Z8fBefnSY31Q==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

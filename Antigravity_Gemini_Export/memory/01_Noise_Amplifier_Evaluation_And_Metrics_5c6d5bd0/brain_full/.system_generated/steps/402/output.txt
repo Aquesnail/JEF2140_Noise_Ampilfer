@@ -1,0 +1,16 @@
+Duration: 1m11s
+Command exited with code 0.
+
+Command output:
+try1 rc=1
+
+Pseudo Transient failed in finding the operating point at 27.6705 s.
+Simulation Failed: Trouble releasing nodesets
+try2 rc=1
+Pseudo Transient failed in finding the operating point at 27.6705 s.
+Simulation Failed: Trouble releasing nodesets
+try3_nobias rc=1
+Pseudo Transient failed in finding the operating point at 8.85811 碌s.
+Simulation Failed: Iteration limit reached
+
+

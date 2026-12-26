@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 51
+    print(f'  {cname:<14} | VG={vg:.2f}V | Vds_U2={vds_u2:.3f}V | Vds_JF1={vds_jf1:.3f}V | Vout1={op[" vout1\]*1e3:+.1f}mV
+                                                                                                     ^
+SyntaxError: unterminated string literal (detected at line 51)

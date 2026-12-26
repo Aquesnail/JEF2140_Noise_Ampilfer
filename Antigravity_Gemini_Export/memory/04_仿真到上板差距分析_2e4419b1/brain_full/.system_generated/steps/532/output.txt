@@ -1,0 +1,151 @@
+Command exited with code 0.
+
+Command output:
+=== OLD Composite_AMP R instances ===
+
+=== OLD LNA.kicad_sch root uuid & Composite_AMP sheets ===
+root uuid: a79b485a-b711-4380-8f98-91ad280d0bef
+(sheet
+		(at 137.16 69.85)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bfa4bbcd-4782-487e-8e32-292647cfacd3")
+		(property "Sheetname" "Composite_AMP1"
+			(at 137.16 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Composite_AMP.kicad_sch"
+			(at 137.16 75.5146 0)
+			(show_name n
+---
+(sheet
+		(at 137.16 44.45)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e389934d-3f04-495a-94d6-14cd83b511f3")
+		(property "Sheetname" "Composite_AMP"
+			(at 137.16 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Composite_AMP.kicad_sch"
+			(at 137.16 50.1146 0)
+			(show_name no
+---
+
+=== NEW 02_FE_Channel R instances ===
+(instances
+			(project "LNA_v13"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "R203")
+					(unit 1)
+				)
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "R203")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+=== NEW LNA_v13.kicad_sch root uuid & FE_CH sheets ===
+root uuid: c6ed8377-99a3-5428-b89d-c4db0e824b1d
+(sheet
+		(at 127 132.08)
+		(size 71.12 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "35e584bb-2bcd-598d-90e4-86f32a1f01b4")
+		(property "Sheetname" "FE_CH2"
+			(at 127 130.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_FE_Channel.kicad_sch"
+			(at 127 184.38 0)
+			(show_name no)
+			(do_not_autoplace 
+---
+(sheet
+		(at 127 60.96)
+		(size 71.12 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
+		(property "Sheetname" "FE_CH1"
+			(at 127 59.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_FE_Channel.kicad_sch"
+			(at 127 113.26 0)
+			(show_name no)
+			(do_not_autoplace no
+---

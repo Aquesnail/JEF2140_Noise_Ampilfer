@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+rc=0
+SUCCESS! Tail of .net:
+
+X搂U_B1 VSUM N001 7V -3V N002 OPA161x ;搂pnba IN+)IN-)VCC)VEE)OUT
+X搂U_B2 VSUM N015 7V -3V N016 OPA843 ;搂pnba +)-)V+)V-)Out
+X搂U_B3 VSUM N019 7V -3V OUT_10M OPA843 ;搂pnba +)-)V+)V-)Out
+.lib C:\Users\GoodUser\AppData\Local\LTspice\lib\cmp\standard.jft
+.lib BCM847.lib
+.lib jfex140.lib
+.lib OPA161x.LIB
+.lib OPA843_LT2410.lib
+
+

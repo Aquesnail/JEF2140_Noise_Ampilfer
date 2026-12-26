@@ -1,0 +1,5 @@
+{
+  "connected": false,
+  "error": "'str' object is not callable",
+  "hint": "Ensure KiCad 10 is open with a schematic/PCB window active, and 'Preferences -> Scripting -> Enable IPC API' is checked."
+}

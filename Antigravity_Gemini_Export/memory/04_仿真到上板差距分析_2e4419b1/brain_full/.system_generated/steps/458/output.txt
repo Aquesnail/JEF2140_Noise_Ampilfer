@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+BOM rows: 218 | DNP rows: 2
+  NET +3V3                    : 17 nodes
+  NET -5V_POST                :  5 nodes
+  NET -5V_POST_FILT           : 12 nodes
+  NET -6V_FE                  :  5 nodes
+  NET -6V_FE_FILT             : 28 nodes
+  NET /03_Post_3Branch/VSUM   :  6 nodes
+  NET 5V_POST                 :  5 nodes
+  NET 5V_POST_FILT            : 12 nodes
+  NET 6V_FE                   :  5 nodes
+  NET 6V_FE_FILT              : 15 nodes
+  NET 6V_JFET                 : 14 nodes
+  NET OUT_CH1                 :  6 nodes
+  NET OUT_CH2                 :  6 nodes
+  NET VIN_INT                 :  5 nodes
+UNINTENDED SINGLE-PIN NETS: []
+  U501 FB: /04_Power_4Rail/U501_FB -> 4 nodes | NR/SS: /04_Power_4Rail/U501_NR -> [('C505', '1'), ('U501', '6')]
+  U502 FB: /04_Power_4Rail/U502_FB -> 4 nodes | NR/SS: /04_Power_4Rail/U502_NR -> [('C509', '1'), ('U502', '6')]
+  U503 FB: /04_Power_4Rail/U503_FB -> 4 nodes | NR/SS: /04_Power_4Rail/U503_NR -> [('C513', '1'), ('U503', '6')]
+  U504 FB: /04_Power_4Rail/U504_FB -> 4 nodes | NR/SS: /04_Power_4Rail/U504_NR -> [('C517', '1'), ('U504', '6')]
+?? Hardware/LNA_v13/

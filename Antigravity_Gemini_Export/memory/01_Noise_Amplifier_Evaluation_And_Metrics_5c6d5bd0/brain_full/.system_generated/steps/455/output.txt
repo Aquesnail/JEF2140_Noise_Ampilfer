@@ -1,0 +1,772 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\5c6d5bd0-46ff-4c28-9655-4178169e67e9\\scratch\\erc_lna.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 12,
+    "violation_count": 135,
+    "error_count": 60,
+    "warning_count": 75,
+    "violations": [
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWR01 引脚 1 [Power input, Line]",
+            "pos": {
+              "x": 31.75,
+              "y": 33.02
+            },
+            "uuid": "afcfe186-b26b-4bd7-b815-46b80b6d3fe0"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 5 [PF2, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 128.27
+            },
+            "uuid": "4f3063d7-f5d4-4f0b-bf19-2a314df8b7c3"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 17 [PC6, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 133.35
+            },
+            "uuid": "fb19ffe1-ec39-4eaa-86f0-15c9f7ac8590"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 1 [PC14, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 135.89
+            },
+            "uuid": "64c91134-213f-4434-a45b-57f267e501fa"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 2 [PC15, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 138.43
+            },
+            "uuid": "b38a3ab4-0d16-4b83-941a-ad7c60cc90dc"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 14 [PB0, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 143.51
+            },
+            "uuid": "1cb5f015-7281-40e9-8302-e881c0b9d558"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 15 [PB1, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 146.05
+            },
+            "uuid": "8f5740fb-2cd5-4573-92c5-126257b1b658"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 23 [PB3, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 148.59
+            },
+            "uuid": "b48b1ef0-7c25-41f6-abab-f526c33a5f8b"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 24 [PB4, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 151.13
+            },
+            "uuid": "6aa73f12-162f-440a-9d6a-07959d81f15f"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 25 [PB5, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 153.67
+            },
+            "uuid": "15185341-4012-4580-86d8-4469a489b1a4"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 26 [PB6, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 156.21
+            },
+            "uuid": "7d56557d-24c3-47a6-9c1b-1b67f13b7808"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 27 [PB7, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 158.75
+            },
+            "uuid": "50194050-25e9-4893-b533-dc6aebd89d7b"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 28 [PB8, Bidirectional, Line]",
+            "pos": {
+              "x": 60.96,
+              "y": 161.29
+            },
+            "uuid": "500222b5-56d4-47c9-bf2d-8682bed338c9"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWR050 引脚 1 [Power input, Line]",
+            "pos": {
+              "x": 71.12,
+              "y": 120.65
+            },
+            "uuid": "995ff642-c20f-48ff-8069-89cc405e7ef8"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 6 [PA0, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 128.27
+            },
+            "uuid": "081e0d30-20f8-44b0-9654-a0b43e7d75ff"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 7 [PA1, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 130.81
+            },
+            "uuid": "471f268b-7e52-4cdc-8f0e-56784ac2daaf"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 8 [PA2, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 133.35
+            },
+            "uuid": "cce14306-d94d-4ec4-912a-dd6f37b7382c"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 9 [PA3, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 135.89
+            },
+            "uuid": "b67ae467-a488-4059-b261-f6d6736004f2"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 10 [PA4, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 138.43
+            },
+            "uuid": "bc991607-fd54-4834-8983-5c2c234095c2"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 11 [PA5, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 140.97
+            },
+            "uuid": "cc5a4a80-0c6e-4332-8255-42ca765a62dd"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 12 [PA6, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 143.51
+            },
+            "uuid": "1961e602-49f7-4d3a-90ae-8ec263a62e12"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 13 [PA7, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 146.05
+            },
+            "uuid": "e2f8d817-2bca-49af-a9d6-30f4c2938c50"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 16 [PA8, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 148.59
+            },
+            "uuid": "555ad326-4a60-4d00-984c-ae454d7f42a3"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 18 [PA11, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 151.13
+            },
+            "uuid": "06871f61-eceb-4899-b5ee-a7c1cfa4690e"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 19 [PA12, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 153.67
+            },
+            "uuid": "fe1c30a4-b511-477b-9ef8-3080840b672c"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 20 [PA13, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 156.21
+            },
+            "uuid": "943ac8f6-7902-409a-8376-cc4726dbb09f"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 21 [PA14, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 158.75
+            },
+            "uuid": "2e11f1e4-e360-47d7-8e78-dfa2b89c83d5"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U1 引脚 22 [PA15, Bidirectional, Line]",
+            "pos": {
+              "x": 81.28,
+              "y": 161.29
+            },
+            "uuid": "5199b460-cf34-46b1-93a6-b8076aa8d6fa"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "层次图纸引脚 'OUT_H_CTRL'",
+            "pos": {
+              "x": 179.07,
+              "y": 58.42
+            },
+            "uuid": "df016d58-b2fa-41fc-a644-91bd58239d25"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "层次图纸引脚 'OUT_L_CTRL'",
+            "pos": {
+              "x": 181.61,
+              "y": 58.42
+            },
+            "uuid": "467eac4a-a75c-4ec1-ba70-d6c6b8328b13"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "层次图纸引脚 'CTRL_1'",
+            "pos": {
+              "x": 204.47,
+              "y": 24.765
+            },
+            "uuid": "aada0b98-eae2-4c69-bd7e-14d3ad39894b"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "层次图纸引脚 'CTRL_2'",
+            "pos": {
+              "x": 204.47,
+              "y": 27.94
+            },
+            "uuid": "8bdd5f10-2687-4e49-851f-5a29342794e0"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "在符号库中 'G6K-2' 找不到符号 'Relay'",
+        "items": [
+          {
+            "description": "符号 K6 [G6K-2]",
+            "pos": {
+              "x": 129.54,
+              "y": 82.55
+            },
+            "uuid": "f22d234f-c282-407c-b609-2129d176434f"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_symbol_issues"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT_L_CTRL'",
+            "pos": {
+              "x": 149.86,
+              "y": 120.65
+            },
+            "uuid": "b9038d05-cb4a-47dc-ace3-f0fac293cfab"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT_H_CTRL'",
+            "pos": {
+              "x": 149.86,
+              "y": 123.19
+            },
+            "uuid": "7bb8e561-f555-44b5-9956-d812190740c1"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'SCL'",
+            "pos": {
+              "x": 168.91,
+              "y": 68.58
+            },
+            "uuid": "6bb8c812-9a63-47e4-8d5f-c067f01a7a09"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'BAT_STAT'",
+            "pos": {
+              "x": 168.91,
+              "y": 113.03
+            },
+            "uuid": "2a22bdbf-c9dc-4213-b266-39481e8ffcdc"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'SDA'",
+            "pos": {
+              "x": 171.45,
+              "y": 68.58
+            },
+            "uuid": "39615b6c-b7cd-4c79-8285-1b08770a7bdb"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'CHARGER_EN'",
+            "pos": {
+              "x": 177.8,
+              "y": 130.81
+            },
+            "uuid": "eaa7a2d3-8fd3-4986-ad79-669b76ebd6eb"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "符号 'HY2213-BB3A' 与来源库 'lcsc_imported' 中的符号存在差异",
+        "items": [
+          {
+            "description": "符号 U15 [HY2213-BB3A]",
+            "pos": {
+              "x": 234.95,
+              "y": 30.48
+            },
+            "uuid": "14dc43cc-f317-451e-a1fa-37e9e78be041"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_symbol_mismatch"
+      },
+      {
+        "description": "符号 'HY2213-BB3A' 与来源库 'lcsc_imported' 中的符号存在差异",
+        "items": [
+          {
+            "description": "符号 U16 [HY2213-BB3A]",
+            "pos": {
+              "x": 234.95,
+              "y": 48.26
+            },
+            "uuid": "6266a5d5-97f1-4c5c-89b9-634a0bdd79eb"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_symbol_mismatch"
+      },
+      {
+        "description": "符号 'HY2213-BB3A' 与来源库 'lcsc_imported' 中的符号存在差异",
+        "items": [
+          {
+            "description": "符号 U17 [HY2213-BB3A]",
+            "pos": {
+              "x": 234.95,
+              "y": 67.31
+            },
+            "uuid": "5ec0e056-30cc-4540-885f-2db45c458d6b"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_symbol_mismatch"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'CTRL_1'",
+            "pos": {
+              "x": 110.49,
+              "y": 52.07
+            },
+            "uuid": "4f2fbe6d-9d3a-43f7-84dc-e3cb1950df5d"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'CTRL_2'",
+            "pos": {
+              "x": 144.78,
+              "y": 52.07
+            },
+            "uuid": "90102f29-3aad-4526-8620-75e7342fcb89"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "类型为 Output 和 Output 的引脚已连接",
+        "items": [
+          {
+            "description": "Symbol U2 引脚 1 [Output, Line]",
+            "pos": {
+              "x": 154.94,
+              "y": 72.39
+            },
+            "uuid": "d234a91b-f5c9-4bd6-8229-b736e5227abe"
+          },
+          {
+            "description": "Symbol U3 引脚 1 [Output, Line]",
+            "pos": {
+              "x": 154.94,
+              "y": 72.39
+            },
+            "uuid": "d234a91b-f5c9-4bd6-8229-b736e5227abe"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_to_pin"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 1 [IN, Power input, Line]",
+            "pos": {
+              "x": 41.91,
+              "y": 130.81
+            },
+            "uuid": "f9d89ef5-c6ff-4560-b12b-a169ea5106cd"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+            "pos": {
+              "x": 62.23,
+              "y": 135.89
+            },
+            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+            "pos": {
+              "x": 62.23,
+              "y": 135.89
+            },
+            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 4 [PG, Open collector, Line]",
+            "pos": {
+              "x": 62.23,
+              "y": 138.43
+            },
+            "uuid": "14b3c4e8-c42b-458f-922b-607d38181259"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U19 引脚 4 [PG, Open collector, Line]",
+            "pos": {
+              "x": 62.23,
+              "y": 163.83
+            },
+            "uuid": "0204949c-e6cc-4498-9dd8-bc3dcb016ed0"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      }
+    ],
+    "truncated": true
+  }
+}

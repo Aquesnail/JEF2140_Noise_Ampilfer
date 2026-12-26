@@ -1,0 +1,58 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+netlist rc=0
+--- TAIL OF EXPORTED NETLIST ---
+Rsum2 VSUM N017 220R
+Rsum_gnd VSUM 0 10K
+X搂U_B1 VSUM N001 7V -3V N002 OPA161x ;搂pnba IN+)IN-)VCC)VEE)OUT
+Rf_B1 N002 N001 7.9K
+Rg_B1 N001 N008 100R
+Cg_B1 N008 0 470碌F Rser=0.004 Lser=25nH
+Cg_B1c N008 0 100nF Lser=1nH
+Rlp_B1 OUT_100K N002 160R
+Clp_B1 OUT_100K 0 10nF
+X搂U_B2 VSUM N015 7V -3V N016 OPA843 ;搂pnba +)-)V+)V-)Out
+Rf_B2 N016 N015 7.9K
+Rg_B2 N015 N018 100R
+Cg_B2 N018 0 470碌F Rser=0.004 Lser=25nH
+Cg_B2c N018 0 100nF Lser=1nH
+Rlp_B2 OUT_1M N016 160R
+Clp_B2 OUT_1M 0 1nF
+X搂U_B3 VSUM N019 7V -3V OUT_10M OPA843 ;搂pnba +)-)V+)V-)Out
+Rf_B3 OUT_10M N019 2K
+Rg_B3 N019 N026 100R
+Cg_B3 N026 0 470碌F Rser=0.004 Lser=25nH
+Cg_B3c N026 0 100nF Lser=1nH
+.model NJF NJF
+.model PJF PJF
+.lib C:\Users\GoodUser\AppData\Local\LTspice\lib\cmp\standard.jft
+.model MMBFJ309 NJF(Beta=4.682m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-2.075
++ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u
++ Vk=74.1 Cgd=6.2p M=0.3622 Pb=0.5 Fc=0.5 Cgs=6.2p Kf=3.19e-18 Af=1)
+* === Passive Dual-Channel Summing Bus (VSUM = 0.5*(OUT1+OUT2)) ===
+* --- Branch 1: OUT_100K (OPA161x, 80 V/V, 100 kHz LPF) ---
+* --- Branch 2: OUT_1M (OPA843, 80 V/V, 1 MHz LPF) ---
+* --- Branch 3: OUT_10M (OPA843, 21 V/V, Wideband 13.2 MHz) ---
+* === Simulation Directives ===
+.options solver=alt
+.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+.ac dec 100 1 20Meg
+* .noise V(OUT_10M) V2 dec 50 1 20Meg
+.meas AC gain_100k FIND mag(V(OUT_100K)) AT=1k
+.meas AC gain_1m FIND mag(V(OUT_1M)) AT=1k
+.meas AC gain_10m FIND mag(V(OUT_10M)) AT=1k
+.lib BCM847.lib
+.lib jfex140.lib
+.lib OPA161x.LIB
+.lib OPA843_LT2410.lib
+.backanno
+.end
+sim rc=0
+
+gain_100k: mag(V(OUT_100K))=(-9.32144373908dB,0掳) at 1000
+gain_1m: mag(V(OUT_1M))=(-161.199965352dB,0掳) at 1000
+gain_10m: mag(V(OUT_10M))=(-6.26362782614dB,0掳) at 1000
+
+

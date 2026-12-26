@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13\P1_ENVELOPE_V13_RESULTS.md starting at line 10 (+5/-5 lines).

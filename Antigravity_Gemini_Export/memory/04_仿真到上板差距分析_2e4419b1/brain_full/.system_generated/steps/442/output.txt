@@ -1,0 +1,764 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\\scratch\\lna_v13_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 125,
+    "error_count": 2,
+    "warning_count": 123,
+    "violations": [
+      {
+        "description": "Footprint 'R_1206_3216Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R101 [R]",
+            "pos": {
+              "x": 63.5,
+              "y": 76.2
+            },
+            "uuid": "a55aa3e3-7d9f-52d8-9798-d2ee478aa5bc"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R102 [R]",
+            "pos": {
+              "x": 68.58,
+              "y": 119.38
+            },
+            "uuid": "6e644a51-974b-58a8-9d6f-db214b5a85c6"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C101 [C]",
+            "pos": {
+              "x": 68.58,
+              "y": 139.7
+            },
+            "uuid": "4338e657-86fe-559b-9edf-bddf2d3f1017"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R103 [R]",
+            "pos": {
+              "x": 99.06,
+              "y": 63.5
+            },
+            "uuid": "8544a398-5277-5cf7-a281-68b26fd5f32f"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C104 [C]",
+            "pos": {
+              "x": 162.56,
+              "y": 76.2
+            },
+            "uuid": "6c561cb7-92d0-5af0-8dbe-e02074b94233"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C105 [C]",
+            "pos": {
+              "x": 162.56,
+              "y": 91.44
+            },
+            "uuid": "3e7e58e2-b620-5978-813d-bfefee176843"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R104 [R]",
+            "pos": {
+              "x": 162.56,
+              "y": 121.92
+            },
+            "uuid": "19f4649f-4541-5fb1-93ff-d596ad6aa199"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R107 [R]",
+            "pos": {
+              "x": 332.74,
+              "y": 106.68
+            },
+            "uuid": "fc94927f-d085-5563-b080-afd96f40e49c"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C517 [C]",
+            "pos": {
+              "x": 40.64,
+              "y": 233.68
+            },
+            "uuid": "e0e3baef-ffed-5ed0-8e96-c3511739707a"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R511 [R]",
+            "pos": {
+              "x": 43.18,
+              "y": 144.78
+            },
+            "uuid": "67729acd-851b-5c93-84db-543b94da216d"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R507 [R]",
+            "pos": {
+              "x": 109.22,
+              "y": 210.82
+            },
+            "uuid": "f6c44acd-a353-5369-a8bb-6367f5545498"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R508 [R]",
+            "pos": {
+              "x": 109.22,
+              "y": 236.22
+            },
+            "uuid": "0f8dfcd9-3519-5c5d-a9d6-d711a9afb034"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C520 [C]",
+            "pos": {
+              "x": 124.46,
+              "y": 210.82
+            },
+            "uuid": "be29a761-7502-5420-9144-dd331e9f076c"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C55_100n [C]",
+            "pos": {
+              "x": 142.24,
+              "y": 149.86
+            },
+            "uuid": "f8a53c90-e850-5533-8ad7-95306d78b664"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C503 [C]",
+            "pos": {
+              "x": 157.48,
+              "y": 68.58
+            },
+            "uuid": "a90084dd-5414-569c-bf2d-a48dac5bdfa5"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C55_10n [C]",
+            "pos": {
+              "x": 162.56,
+              "y": 149.86
+            },
+            "uuid": "9c4efc3f-3d4b-5cfe-b826-ab251f027a3b"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C54_100n [C]",
+            "pos": {
+              "x": 173.99,
+              "y": 236.22
+            },
+            "uuid": "7f90b18e-0a81-586b-8c3a-b79fd9285e35"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R509 [R]",
+            "pos": {
+              "x": 182.88,
+              "y": 45.72
+            },
+            "uuid": "49b3f35e-d1c5-596c-b42e-2579a28a858d"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R510 [R]",
+            "pos": {
+              "x": 182.88,
+              "y": 71.12
+            },
+            "uuid": "5de54d1a-9d0a-56c8-b7f1-7f9bc2140fca"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C54_10n [C]",
+            "pos": {
+              "x": 185.42,
+              "y": 236.22
+            },
+            "uuid": "00b058ae-3d80-513e-a452-c31243c0bbb2"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C504 [C]",
+            "pos": {
+              "x": 198.12,
+              "y": 71.12
+            },
+            "uuid": "271c75ed-84ae-50d3-8f35-81146df09899"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C505 [C]",
+            "pos": {
+              "x": 243.84,
+              "y": 66.04
+            },
+            "uuid": "c2f9a917-e7a3-5296-b70f-3b0d14f9796a"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C509 [C]",
+            "pos": {
+              "x": 243.84,
+              "y": 149.86
+            },
+            "uuid": "30fc8756-61e7-5fc7-982d-33bfb2e20f07"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C513 [C]",
+            "pos": {
+              "x": 243.84,
+              "y": 233.68
+            },
+            "uuid": "6f1edfe6-e19d-514a-9122-73ac90356294"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R501 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 43.18
+            },
+            "uuid": "27cdeba2-6a2c-5957-98f3-9090dc60ea33"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R502 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 68.58
+            },
+            "uuid": "349e2a6e-2022-522f-aeeb-fad197d991e8"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R503 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 127.0
+            },
+            "uuid": "7edb1081-9dc9-5fa8-86df-51a25bbbe7bd"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R504 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 152.4
+            },
+            "uuid": "a1b5b812-e48b-5dfd-b2d6-a174b33e0520"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R505 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 210.82
+            },
+            "uuid": "2dd36624-11be-5742-ae9b-489d22dec63e"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R506 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 236.22
+            },
+            "uuid": "a132b0a5-d399-577e-9646-cc992d88c5c2"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C508 [C]",
+            "pos": {
+              "x": 327.66,
+              "y": 43.18
+            },
+            "uuid": "3d71482a-920e-5329-bc86-9098b193c298"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C512 [C]",
+            "pos": {
+              "x": 327.66,
+              "y": 127.0
+            },
+            "uuid": "ce5553fc-c622-5002-a8f9-76254fd2f25b"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C516 [C]",
+            "pos": {
+              "x": 327.66,
+              "y": 210.82
+            },
+            "uuid": "a339f201-3ab1-59e1-b0af-02a81242799d"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C51_100n [C]",
+            "pos": {
+              "x": 377.19,
+              "y": 68.58
+            },
+            "uuid": "941315e1-f3cc-557f-86f2-37e5f380a5e1"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C52_100n [C]",
+            "pos": {
+              "x": 377.19,
+              "y": 152.4
+            },
+            "uuid": "b39caf05-16c5-53ba-8672-e90c60aafdab"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C53_100n [C]",
+            "pos": {
+              "x": 377.19,
+              "y": 236.22
+            },
+            "uuid": "4442503f-ca6a-5537-ba2b-a0f0802368d3"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C51_10n [C]",
+            "pos": {
+              "x": 388.62,
+              "y": 68.58
+            },
+            "uuid": "f87fec4b-fc93-56f9-990b-e3fd8705b3c3"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C52_10n [C]",
+            "pos": {
+              "x": 388.62,
+              "y": 152.4
+            },
+            "uuid": "e94cbe54-7b09-5608-ab5e-8b85bfb564af"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C53_10n [C]",
+            "pos": {
+              "x": 388.62,
+              "y": 236.22
+            },
+            "uuid": "b828160c-ad78-53a8-8658-081942ad34c2"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R311 [R]",
+            "pos": {
+              "x": 86.36,
+              "y": 231.14
+            },
+            "uuid": "3e47c53a-35bd-5a72-9301-c7957b7c1490"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C301 [C]",
+            "pos": {
+              "x": 104.14,
+              "y": 170.18
+            },
+            "uuid": "60269074-cf0a-5388-95d6-e619a985f8a6"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R312 [R]",
+            "pos": {
+              "x": 114.3,
+              "y": 236.22
+            },
+            "uuid": "adb71f46-b90f-55d5-9a45-09d9eb570734"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C302 [C]",
+            "pos": {
+              "x": 190.5,
+              "y": 45.72
+            },
+            "uuid": "83df5499-a148-5022-a1cd-07609763805d"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R306 [R]",
+            "pos": {
+              "x": 274.32,
+              "y": 43.18
+            },
+            "uuid": "0192d172-a7f9-554c-a92f-b6a5900533f6"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R307 [R]",
+            "pos": {
+              "x": 274.32,
+              "y": 68.58
+            },
+            "uuid": "f0bd9c14-2057-509a-aa3e-7d1ccf4e9d48"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C309 [C]",
+            "pos": {
+              "x": 279.4,
+              "y": 236.22
+            },
+            "uuid": "97907409-52f9-5eea-a4e2-34f98dd722a9"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C310 [C]",
+            "pos": {
+              "x": 302.26,
+              "y": 236.22
+            },
+            "uuid": "66b06720-33da-53d9-adc1-0c8520707853"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'",
+        "items": [
+          {
+            "description": "Symbol R308 [R]",
+            "pos": {
+              "x": 312.42,
+              "y": 43.18
+            },
+            "uuid": "1bc06f7c-6d0f-5351-ac6b-fc045da339d5"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C306 [C]",
+            "pos": {
+              "x": 322.58,
+              "y": 66.04
+            },
+            "uuid": "0e820b23-583e-5024-bf82-638728d03b9a"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      },
+      {
+        "description": "Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'",
+        "items": [
+          {
+            "description": "Symbol C311 [C]",
+            "pos": {
+              "x": 327.66,
+              "y": 236.22
+            },
+            "uuid": "fd10b6a5-5108-5ea0-be97-36c4d6d7a8a9"
+          }
+        ],
+        "severity": "warning",
+        "type": "footprint_link_issues"
+      }
+    ],
+    "truncated": true
+  }
+}

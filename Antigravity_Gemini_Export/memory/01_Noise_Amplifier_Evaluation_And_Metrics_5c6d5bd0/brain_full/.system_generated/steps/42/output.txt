@@ -1,0 +1,1072 @@
+Duration: 21s
+Command exited with code 0.
+
+Command output:
+
+==================== OUT_10M (vars=976, contrib=972) ====================
+Sample contrib vars: ['v(u_b2:Q_Q1.rc)', 'v(u_b2:Q_Q1.rb)', 'v(u_b2:Q_Q1.re)', 'v(u_b2:Q_Q1.sic)', 'v(u_b2:Q_Q1.sib)', 'v(u_b2:Q_Q1.fib)', 'v(u_b2:Q_Q1)', 'v(u_b2:Q_Q2.rc)', 'v(u_b2:Q_Q2.rb)', 'v(u_b2:Q_Q2.re)', 'v(u_b2:Q_Q2.sic)', 'v(u_b2:Q_Q2.sib)', 'v(u_b2:Q_Q2.fib)', 'v(u_b2:Q_Q2)', 'v(u_b3:Q_Q1.rc)', 'v(u_b3:Q_Q1.rb)', 'v(u_b3:Q_Q1.re)', 'v(u_b3:Q_Q1.sic)', 'v(u_b3:Q_Q1.sib)', 'v(u_b3:Q_Q1.fib)']
+Summary (% of total noise power, and RTI nV/rtHz in parentheses):
+
+--- f = 1 Hz | e_n,in = 7.5736 nV/rtHz | gain = 238.2 V/V | sum/tot = 1.9948 ---
+   34.12%  (4.4241 nV/rtHz)  Other:u_b3:q_q1
+   34.12%  (4.4240 nV/rtHz)  Other:u_b3:q_q1.fib
+   31.15%  (4.2271 nV/rtHz)  Other:u_b2:q_q1
+   31.15%  (4.2270 nV/rtHz)  Other:u_b2:q_q1.fib
+   27.96%  (4.0048 nV/rtHz)  Other:u_b3:q_q2
+   27.96%  (4.0047 nV/rtHz)  Other:u_b3:q_q2.fib
+    0.81%  (0.6823 nV/rtHz)  Other:u2:j_j1
+    0.81%  (0.6823 nV/rtHz)  Other:u6:j_j1
+    0.81%  (0.6823 nV/rtHz)  Other:u7:j_j1
+    0.81%  (0.6823 nV/rtHz)  Other:u3:j_j1
+    0.45%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+    0.45%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+    0.45%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+    0.45%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u3:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u7:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u2:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u6:j_j1.fid
+    0.17%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    0.14%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    0.14%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    0.06%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+
+--- f = 10 Hz | e_n,in = 1.5595 nV/rtHz | gain = 787.0 V/V | sum/tot = 1.8787 ---
+   12.75%  (0.5569 nV/rtHz)  Other:u2:j_j1
+   12.75%  (0.5569 nV/rtHz)  Other:u6:j_j1
+   12.75%  (0.5569 nV/rtHz)  Other:u7:j_j1
+   12.75%  (0.5569 nV/rtHz)  Other:u3:j_j1
+   12.54%  (0.5523 nV/rtHz)  Other:u_b3:q_q1
+   12.53%  (0.5520 nV/rtHz)  Other:u_b3:q_q1.fib
+   10.67%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   10.67%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   10.67%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   10.67%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+   10.40%  (0.5030 nV/rtHz)  Other:u_b3:q_q2
+   10.39%  (0.5027 nV/rtHz)  Other:u_b3:q_q2.fib
+    6.90%  (0.4096 nV/rtHz)  Other:u_b2:q_q1
+    6.90%  (0.4096 nV/rtHz)  Other:u_b2:q_q1.fib
+    3.97%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    3.41%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    3.24%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    1.37%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    1.37%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    1.37%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    1.37%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u3:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u7:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u2:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u6:j_j1.fid
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2.fid
+    0.08%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+  Top 8 individual devices:
+     12.75%  v(u2:J_J1)
+     12.75%  v(u6:J_J1)
+     12.75%  v(u7:J_J1)
+     12.75%  v(u3:J_J1)
+     12.54%  v(u_b3:Q_Q1)
+     12.53%  v(u_b3:Q_Q1.fib)
+     10.67%  v(u2:J_J1.sid)
+     10.67%  v(u6:J_J1.sid)
+
+--- f = 100 Hz | e_n,in = 1.2484 nV/rtHz | gain = 830.2 V/V | sum/tot = 1.8108 ---
+   18.90%  (0.5427 nV/rtHz)  Other:u2:j_j1
+   18.90%  (0.5427 nV/rtHz)  Other:u6:j_j1
+   18.90%  (0.5427 nV/rtHz)  Other:u7:j_j1
+   18.90%  (0.5427 nV/rtHz)  Other:u3:j_j1
+   16.65%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   16.65%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   16.65%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   16.65%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.19%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.32%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.06%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.14%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.14%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.14%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.14%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    1.87%  (0.1705 nV/rtHz)  Other:u_b3:q_q1
+    1.85%  (0.1698 nV/rtHz)  Other:u_b3:q_q1.fib
+    1.55%  (0.1553 nV/rtHz)  Other:u_b3:q_q2
+    1.53%  (0.1546 nV/rtHz)  Other:u_b3:q_q2.fib
+    0.98%  (0.1233 nV/rtHz)  Other:u_b2:q_q1
+    0.97%  (0.1231 nV/rtHz)  Other:u_b2:q_q1.fib
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.13%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u3:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u7:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u2:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u6:j_j1.fid
+    0.07%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.06%  (0.0318 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+03 Hz | e_n,in = 1.2149 nV/rtHz | gain = 830.7 V/V | sum/tot = 1.8002 ---
+   19.85%  (0.5413 nV/rtHz)  Other:u2:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u6:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u7:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u3:j_j1
+   17.58%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.53%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.62%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.34%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.21%  (0.0559 nV/rtHz)  Other:u_b3:q_q1
+    0.20%  (0.0537 nV/rtHz)  Other:u_b3:q_q1.fib
+    0.18%  (0.0512 nV/rtHz)  Other:u_b3:q_q2
+    0.16%  (0.0489 nV/rtHz)  Other:u_b3:q_q2.fib
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.11%  (0.0396 nV/rtHz)  Other:u_b2:q_q1
+    0.10%  (0.0389 nV/rtHz)  Other:u_b2:q_q1.fib
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0318 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+04 Hz | e_n,in = 1.2115 nV/rtHz | gain = 830.7 V/V | sum/tot = 1.7991 ---
+   19.95%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.68%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.57%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0318 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+05 Hz | e_n,in = 1.2111 nV/rtHz | gain = 830.7 V/V | sum/tot = 1.7989 ---
+   19.96%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.69%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.57%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0318 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+06 Hz | e_n,in = 1.2113 nV/rtHz | gain = 828.7 V/V | sum/tot = 1.7987 ---
+   19.96%  (0.5412 nV/rtHz)  Other:u2:j_j1
+   19.96%  (0.5412 nV/rtHz)  Other:u6:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.69%  (0.5095 nV/rtHz)  Other:u2:j_j1.sid
+   17.69%  (0.5095 nV/rtHz)  Other:u6:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.58%  (0.3106 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0341 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0318 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+  Top 8 individual devices:
+     19.96%  v(u2:J_J1)
+     19.96%  v(u6:J_J1)
+     19.95%  v(u7:J_J1)
+     19.95%  v(u3:J_J1)
+     17.69%  v(u2:J_J1.sid)
+     17.69%  v(u6:J_J1.sid)
+     17.68%  v(u7:J_J1.sid)
+     17.68%  v(u3:J_J1.sid)
+
+--- f = 3.16e+06 Hz | e_n,in = 1.2133 nV/rtHz | gain = 781.0 V/V | sum/tot = 1.7966 ---
+   19.94%  (0.5417 nV/rtHz)  Other:u2:j_j1
+   19.94%  (0.5417 nV/rtHz)  Other:u6:j_j1
+   19.86%  (0.5407 nV/rtHz)  Other:u3:j_j1
+   19.86%  (0.5407 nV/rtHz)  Other:u7:j_j1
+   17.67%  (0.5101 nV/rtHz)  Other:u2:j_j1.sid
+   17.67%  (0.5101 nV/rtHz)  Other:u6:j_j1.sid
+   17.60%  (0.5090 nV/rtHz)  Other:u3:j_j1.sid
+   17.60%  (0.5090 nV/rtHz)  Other:u7:j_j1.sid
+    6.58%  (0.3113 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.63%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.36%  (0.2808 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r5
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0448 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r5
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r5
+    0.08%  (0.0350 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0326 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+07 Hz | e_n,in = 1.2270 nV/rtHz | gain = 864.6 V/V | sum/tot = 1.7821 ---
+   19.64%  (0.5437 nV/rtHz)  Other:u2:j_j1
+   19.64%  (0.5437 nV/rtHz)  Other:u6:j_j1
+   19.32%  (0.5393 nV/rtHz)  Other:u3:j_j1
+   19.32%  (0.5393 nV/rtHz)  Other:u7:j_j1
+   17.42%  (0.5121 nV/rtHz)  Other:u2:j_j1.sid
+   17.42%  (0.5121 nV/rtHz)  Other:u6:j_j1.sid
+   17.11%  (0.5075 nV/rtHz)  Other:u3:j_j1.sid
+   17.11%  (0.5075 nV/rtHz)  Other:u7:j_j1.sid
+    6.56%  (0.3143 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.50%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.27%  (0.2816 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.22%  (0.1827 nV/rtHz)  Other:u2:j_j1.rs
+    2.22%  (0.1827 nV/rtHz)  Other:u6:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r5
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r5
+    0.40%  (0.0775 nV/rtHz)  Cascode JFET (JF1-JF4 MMBFJ309)
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r5
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r5
+    0.18%  (0.0528 nV/rtHz)  Tail Servo (U1/U15/U4/U11/R8-R11/R18-R21)
+    0.14%  (0.0464 nV/rtHz)  Other:u_b3:r_r15
+    0.11%  (0.0408 nV/rtHz)  FB R (R2/R24 390R)
+    0.07%  (0.0321 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.06%  (0.0297 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+  Top 8 individual devices:
+     19.64%  v(u2:J_J1)
+     19.64%  v(u6:J_J1)
+     19.32%  v(u3:J_J1)
+     19.32%  v(u7:J_J1)
+     17.42%  v(u2:J_J1.sid)
+     17.42%  v(u6:J_J1.sid)
+     17.11%  v(u3:J_J1.sid)
+     17.11%  v(u7:J_J1.sid)
+
+==================== OUT_1M (vars=976, contrib=972) ====================
+Summary (% of total noise power, and RTI nV/rtHz in parentheses):
+
+--- f = 1 Hz | e_n,in = 7.6477 nV/rtHz | gain = 896.8 V/V | sum/tot = 1.9949 ---
+   33.48%  (4.4253 nV/rtHz)  Other:u_b2:q_q1
+   33.48%  (4.4252 nV/rtHz)  Other:u_b2:q_q1.fib
+   30.55%  (4.2271 nV/rtHz)  Other:u_b3:q_q1
+   30.55%  (4.2270 nV/rtHz)  Other:u_b3:q_q1.fib
+   29.33%  (4.1420 nV/rtHz)  Other:u_b2:q_q2
+   29.33%  (4.1420 nV/rtHz)  Other:u_b2:q_q2.fib
+    0.80%  (0.6823 nV/rtHz)  Other:u2:j_j1
+    0.80%  (0.6823 nV/rtHz)  Other:u6:j_j1
+    0.80%  (0.6823 nV/rtHz)  Other:u7:j_j1
+    0.80%  (0.6823 nV/rtHz)  Other:u3:j_j1
+    0.44%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+    0.44%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+    0.44%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+    0.44%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.35%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u3:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u7:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u2:j_j1.fid
+    0.30%  (0.4157 nV/rtHz)  Other:u6:j_j1.fid
+    0.16%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    0.14%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    0.13%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    0.06%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    0.06%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+
+--- f = 10 Hz | e_n,in = 1.5637 nV/rtHz | gain = 2997.1 V/V | sum/tot = 1.8794 ---
+   12.68%  (0.5569 nV/rtHz)  Other:u2:j_j1
+   12.68%  (0.5569 nV/rtHz)  Other:u6:j_j1
+   12.68%  (0.5569 nV/rtHz)  Other:u7:j_j1
+   12.68%  (0.5569 nV/rtHz)  Other:u3:j_j1
+   12.48%  (0.5524 nV/rtHz)  Other:u_b2:q_q1
+   12.47%  (0.5521 nV/rtHz)  Other:u_b2:q_q1.fib
+   10.88%  (0.5158 nV/rtHz)  Other:u_b2:q_q2
+   10.87%  (0.5156 nV/rtHz)  Other:u_b2:q_q2.fib
+   10.61%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   10.61%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   10.61%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   10.61%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.86%  (0.4096 nV/rtHz)  Other:u_b3:q_q1
+    6.86%  (0.4096 nV/rtHz)  Other:u_b3:q_q1.fib
+    3.94%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    3.39%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    3.22%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    1.36%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    1.36%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    1.36%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    1.36%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.83%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u3:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u7:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u2:j_j1.fid
+    0.71%  (0.1314 nV/rtHz)  Other:u6:j_j1.fid
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.15%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1.fid
+    0.09%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2.fid
+    0.08%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+
+--- f = 100 Hz | e_n,in = 1.2490 nV/rtHz | gain = 3162.3 V/V | sum/tot = 1.8109 ---
+   18.88%  (0.5427 nV/rtHz)  Other:u2:j_j1
+   18.88%  (0.5427 nV/rtHz)  Other:u6:j_j1
+   18.88%  (0.5427 nV/rtHz)  Other:u7:j_j1
+   18.88%  (0.5427 nV/rtHz)  Other:u3:j_j1
+   16.64%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   16.64%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   16.64%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   16.64%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.18%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.31%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.05%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.13%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.13%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.13%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.13%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    1.86%  (0.1705 nV/rtHz)  Other:u_b2:q_q1
+    1.85%  (0.1698 nV/rtHz)  Other:u_b2:q_q1.fib
+    1.63%  (0.1593 nV/rtHz)  Other:u_b2:q_q2
+    1.61%  (0.1585 nV/rtHz)  Other:u_b2:q_q2.fib
+    0.97%  (0.1233 nV/rtHz)  Other:u_b3:q_q1
+    0.97%  (0.1231 nV/rtHz)  Other:u_b3:q_q1.fib
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.23%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.13%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u3:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u7:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u2:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u6:j_j1.fid
+    0.07%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+03 Hz | e_n,in = 1.2149 nV/rtHz | gain = 3164.1 V/V | sum/tot = 1.8002 ---
+   19.85%  (0.5413 nV/rtHz)  Other:u2:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u6:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u7:j_j1
+   19.85%  (0.5413 nV/rtHz)  Other:u3:j_j1
+   17.58%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.58%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.53%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.61%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.34%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.21%  (0.0559 nV/rtHz)  Other:u_b2:q_q1
+    0.20%  (0.0537 nV/rtHz)  Other:u_b2:q_q1.fib
+    0.19%  (0.0524 nV/rtHz)  Other:u_b2:q_q2
+    0.17%  (0.0501 nV/rtHz)  Other:u_b2:q_q2.fib
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.11%  (0.0396 nV/rtHz)  Other:u_b3:q_q1
+    0.10%  (0.0389 nV/rtHz)  Other:u_b3:q_q1.fib
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+04 Hz | e_n,in = 1.2115 nV/rtHz | gain = 3163.9 V/V | sum/tot = 1.7990 ---
+   19.95%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.68%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.57%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+05 Hz | e_n,in = 1.2112 nV/rtHz | gain = 3148.7 V/V | sum/tot = 1.7989 ---
+   19.96%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.69%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.57%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+06 Hz | e_n,in = 1.2113 nV/rtHz | gain = 2235.4 V/V | sum/tot = 1.7987 ---
+   19.96%  (0.5412 nV/rtHz)  Other:u2:j_j1
+   19.96%  (0.5412 nV/rtHz)  Other:u6:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.95%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.69%  (0.5095 nV/rtHz)  Other:u2:j_j1.sid
+   17.69%  (0.5095 nV/rtHz)  Other:u6:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.68%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.58%  (0.3106 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0341 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0324 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 3.16e+06 Hz | e_n,in = 1.2133 nV/rtHz | gain = 887.4 V/V | sum/tot = 1.7966 ---
+   19.94%  (0.5417 nV/rtHz)  Other:u2:j_j1
+   19.94%  (0.5417 nV/rtHz)  Other:u6:j_j1
+   19.86%  (0.5407 nV/rtHz)  Other:u3:j_j1
+   19.86%  (0.5407 nV/rtHz)  Other:u7:j_j1
+   17.67%  (0.5101 nV/rtHz)  Other:u2:j_j1.sid
+   17.67%  (0.5101 nV/rtHz)  Other:u6:j_j1.sid
+   17.60%  (0.5090 nV/rtHz)  Other:u3:j_j1.sid
+   17.60%  (0.5090 nV/rtHz)  Other:u7:j_j1.sid
+    6.58%  (0.3113 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.63%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.36%  (0.2808 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r5
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0448 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r5
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r5
+    0.08%  (0.0350 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0332 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+07 Hz | e_n,in = 1.2270 nV/rtHz | gain = 217.0 V/V | sum/tot = 1.7821 ---
+   19.64%  (0.5437 nV/rtHz)  Other:u2:j_j1
+   19.64%  (0.5437 nV/rtHz)  Other:u6:j_j1
+   19.32%  (0.5393 nV/rtHz)  Other:u3:j_j1
+   19.32%  (0.5393 nV/rtHz)  Other:u7:j_j1
+   17.42%  (0.5121 nV/rtHz)  Other:u2:j_j1.sid
+   17.42%  (0.5121 nV/rtHz)  Other:u6:j_j1.sid
+   17.11%  (0.5075 nV/rtHz)  Other:u3:j_j1.sid
+   17.11%  (0.5075 nV/rtHz)  Other:u7:j_j1.sid
+    6.56%  (0.3143 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.50%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.27%  (0.2816 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.22%  (0.1827 nV/rtHz)  Other:u2:j_j1.rs
+    2.22%  (0.1827 nV/rtHz)  Other:u6:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r5
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r5
+    0.40%  (0.0775 nV/rtHz)  Cascode JFET (JF1-JF4 MMBFJ309)
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r5
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r5
+    0.18%  (0.0528 nV/rtHz)  Tail Servo (U1/U15/U4/U11/R8-R11/R18-R21)
+    0.14%  (0.0462 nV/rtHz)  Other:u_b2:r_r15
+    0.11%  (0.0408 nV/rtHz)  FB R (R2/R24 390R)
+    0.07%  (0.0321 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.06%  (0.0301 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+==================== OUT_100K (vars=976, contrib=972) ====================
+Summary (% of total noise power, and RTI nV/rtHz in parentheses):
+
+--- f = 1 Hz | e_n,in = 6.2980 nV/rtHz | gain = 896.7 V/V | sum/tot = 1.9925 ---
+   45.05%  (4.2271 nV/rtHz)  Other:u_b2:q_q1
+   45.05%  (4.2271 nV/rtHz)  Other:u_b3:q_q1
+   45.05%  (4.2270 nV/rtHz)  Other:u_b2:q_q1.fib
+   45.05%  (4.2270 nV/rtHz)  Other:u_b3:q_q1.fib
+    1.17%  (0.6823 nV/rtHz)  Other:u2:j_j1
+    1.17%  (0.6823 nV/rtHz)  Other:u6:j_j1
+    1.17%  (0.6823 nV/rtHz)  Other:u7:j_j1
+    1.17%  (0.6823 nV/rtHz)  Other:u3:j_j1
+    0.65%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+    0.65%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+    0.65%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+    0.65%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.51%  (0.4494 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.44%  (0.4157 nV/rtHz)  Other:u3:j_j1.fid
+    0.44%  (0.4157 nV/rtHz)  Other:u7:j_j1.fid
+    0.44%  (0.4157 nV/rtHz)  Other:u2:j_j1.fid
+    0.44%  (0.4157 nV/rtHz)  Other:u6:j_j1.fid
+    0.24%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    0.21%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    0.20%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    0.08%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    0.08%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.08%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    0.08%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.06%  (0.1506 nV/rtHz)  Other:u5:x_u1:d1
+    0.06%  (0.1506 nV/rtHz)  Other:u5:x_u1:d2
+    0.06%  (0.1506 nV/rtHz)  Other:u14:x_u1:d1
+    0.06%  (0.1506 nV/rtHz)  Other:u14:x_u1:d2
+    0.06%  (0.1506 nV/rtHz)  Other:u5:x_u1:d1.fid
+    0.06%  (0.1506 nV/rtHz)  Other:u5:x_u1:d2.fid
+    0.06%  (0.1506 nV/rtHz)  Other:u14:x_u1:d1.fid
+    0.06%  (0.1506 nV/rtHz)  Other:u14:x_u1:d2.fid
+
+--- f = 10 Hz | e_n,in = 1.4302 nV/rtHz | gain = 2997.1 V/V | sum/tot = 1.8558 ---
+   15.16%  (0.5569 nV/rtHz)  Other:u2:j_j1
+   15.16%  (0.5569 nV/rtHz)  Other:u6:j_j1
+   15.16%  (0.5569 nV/rtHz)  Other:u7:j_j1
+   15.16%  (0.5569 nV/rtHz)  Other:u3:j_j1
+   12.69%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   12.69%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   12.69%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   12.69%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    8.20%  (0.4096 nV/rtHz)  Other:u_b2:q_q1
+    8.20%  (0.4096 nV/rtHz)  Other:u_b3:q_q1
+    8.20%  (0.4096 nV/rtHz)  Other:u_b2:q_q1.fib
+    8.20%  (0.4096 nV/rtHz)  Other:u_b3:q_q1.fib
+    4.71%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    4.05%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    3.85%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    1.63%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    1.63%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    1.63%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    1.63%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.99%  (0.1421 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.84%  (0.1314 nV/rtHz)  Other:u3:j_j1.fid
+    0.84%  (0.1314 nV/rtHz)  Other:u7:j_j1.fid
+    0.84%  (0.1314 nV/rtHz)  Other:u2:j_j1.fid
+    0.84%  (0.1314 nV/rtHz)  Other:u6:j_j1.fid
+    0.18%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.18%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.18%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.18%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.18%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.18%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.18%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.18%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.11%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1
+    0.11%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2
+    0.11%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1
+    0.11%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2
+    0.11%  (0.0476 nV/rtHz)  Other:u5:x_u1:d1.fid
+    0.11%  (0.0476 nV/rtHz)  Other:u5:x_u1:d2.fid
+    0.11%  (0.0476 nV/rtHz)  Other:u14:x_u1:d1.fid
+    0.11%  (0.0476 nV/rtHz)  Other:u14:x_u1:d2.fid
+    0.10%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.09%  (0.0424 nV/rtHz)  Other:u_b1:x_u1:d1
+    0.09%  (0.0424 nV/rtHz)  Other:u_b1:x_u1:d2
+    0.09%  (0.0424 nV/rtHz)  Other:u_b1:x_u1:d1.fid
+    0.09%  (0.0424 nV/rtHz)  Other:u_b1:x_u1:d2.fid
+    0.06%  (0.0340 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.05%  (0.0324 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 100 Hz | e_n,in = 1.2333 nV/rtHz | gain = 3162.3 V/V | sum/tot = 1.8061 ---
+   19.36%  (0.5427 nV/rtHz)  Other:u2:j_j1
+   19.36%  (0.5427 nV/rtHz)  Other:u6:j_j1
+   19.36%  (0.5427 nV/rtHz)  Other:u7:j_j1
+   19.36%  (0.5427 nV/rtHz)  Other:u3:j_j1
+   17.06%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.06%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.06%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.06%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.34%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.45%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.18%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.19%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.19%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.19%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.19%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    1.00%  (0.1233 nV/rtHz)  Other:u_b2:q_q1
+    1.00%  (0.1233 nV/rtHz)  Other:u_b3:q_q1
+    1.00%  (0.1231 nV/rtHz)  Other:u_b2:q_q1.fib
+    1.00%  (0.1231 nV/rtHz)  Other:u_b3:q_q1.fib
+    0.24%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.24%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.24%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.24%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.24%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.24%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.24%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.24%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.13%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u36:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u14:x_u37:d2.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d1.fid
+    0.13%  (0.0449 nV/rtHz)  Other:u5:x_u37:d2.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u3:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u7:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u2:j_j1.fid
+    0.11%  (0.0416 nV/rtHz)  Other:u6:j_j1.fid
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+03 Hz | e_n,in = 1.2132 nV/rtHz | gain = 3164.0 V/V | sum/tot = 1.7996 ---
+   19.91%  (0.5413 nV/rtHz)  Other:u2:j_j1
+   19.91%  (0.5413 nV/rtHz)  Other:u6:j_j1
+   19.91%  (0.5413 nV/rtHz)  Other:u7:j_j1
+   19.91%  (0.5413 nV/rtHz)  Other:u3:j_j1
+   17.63%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.63%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.63%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.63%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.55%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.63%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.35%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.11%  (0.0396 nV/rtHz)  Other:u_b2:q_q1
+    0.11%  (0.0396 nV/rtHz)  Other:u_b3:q_q1
+    0.10%  (0.0389 nV/rtHz)  Other:u_b2:q_q1.fib
+    0.10%  (0.0389 nV/rtHz)  Other:u_b3:q_q1.fib
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+04 Hz | e_n,in = 1.2112 nV/rtHz | gain = 3148.2 V/V | sum/tot = 1.7989 ---
+   19.96%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.69%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.57%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+05 Hz | e_n,in = 1.2110 nV/rtHz | gain = 2225.0 V/V | sum/tot = 1.7988 ---
+   19.97%  (0.5411 nV/rtHz)  Other:u2:j_j1
+   19.97%  (0.5411 nV/rtHz)  Other:u6:j_j1
+   19.97%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.97%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.70%  (0.5094 nV/rtHz)  Other:u2:j_j1.sid
+   17.70%  (0.5094 nV/rtHz)  Other:u6:j_j1.sid
+   17.70%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.70%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.58%  (0.3105 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0604 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0339 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0323 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+06 Hz | e_n,in = 1.2112 nV/rtHz | gain = 247.1 V/V | sum/tot = 1.7986 ---
+   19.97%  (0.5412 nV/rtHz)  Other:u2:j_j1
+   19.97%  (0.5412 nV/rtHz)  Other:u6:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u7:j_j1
+   19.96%  (0.5411 nV/rtHz)  Other:u3:j_j1
+   17.70%  (0.5095 nV/rtHz)  Other:u2:j_j1.sid
+   17.70%  (0.5095 nV/rtHz)  Other:u6:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u7:j_j1.sid
+   17.69%  (0.5094 nV/rtHz)  Other:u3:j_j1.sid
+    6.58%  (0.3106 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.65%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.37%  (0.2807 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.27%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.27%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u5:x_u36:r5
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r4
+    0.25%  (0.0606 nV/rtHz)  Other:u14:x_u36:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u14:x_u37:r5
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r4
+    0.25%  (0.0603 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0449 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0341 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.07%  (0.0325 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 3.16e+06 Hz | e_n,in = 1.2130 nV/rtHz | gain = 34.7 V/V | sum/tot = 1.7966 ---
+   19.94%  (0.5417 nV/rtHz)  Other:u2:j_j1
+   19.94%  (0.5417 nV/rtHz)  Other:u6:j_j1
+   19.87%  (0.5407 nV/rtHz)  Other:u3:j_j1
+   19.87%  (0.5407 nV/rtHz)  Other:u7:j_j1
+   17.68%  (0.5101 nV/rtHz)  Other:u2:j_j1.sid
+   17.68%  (0.5101 nV/rtHz)  Other:u6:j_j1.sid
+   17.61%  (0.5090 nV/rtHz)  Other:u3:j_j1.sid
+   17.61%  (0.5090 nV/rtHz)  Other:u7:j_j1.sid
+    6.59%  (0.3113 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.63%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.36%  (0.2808 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.26%  (0.1825 nV/rtHz)  Other:u2:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u6:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.26%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u5:x_u36:r5
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r4
+    0.26%  (0.0621 nV/rtHz)  Other:u14:x_u36:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u14:x_u37:r5
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r4
+    0.24%  (0.0591 nV/rtHz)  Other:u5:x_u37:r5
+    0.14%  (0.0448 nV/rtHz)  FB R (R2/R24 390R)
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u5:x_u1:r5
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r4
+    0.08%  (0.0351 nV/rtHz)  Other:u14:x_u1:r5
+    0.08%  (0.0350 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.08%  (0.0335 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)
+
+--- f = 1e+07 Hz | e_n,in = 1.2260 nV/rtHz | gain = 2.4 V/V | sum/tot = 1.7831 ---
+   19.67%  (0.5437 nV/rtHz)  Other:u2:j_j1
+   19.67%  (0.5437 nV/rtHz)  Other:u6:j_j1
+   19.35%  (0.5393 nV/rtHz)  Other:u3:j_j1
+   19.35%  (0.5393 nV/rtHz)  Other:u7:j_j1
+   17.45%  (0.5121 nV/rtHz)  Other:u2:j_j1.sid
+   17.45%  (0.5121 nV/rtHz)  Other:u6:j_j1.sid
+   17.14%  (0.5075 nV/rtHz)  Other:u3:j_j1.sid
+   17.14%  (0.5075 nV/rtHz)  Other:u7:j_j1.sid
+    6.57%  (0.3143 nV/rtHz)  JFET Drain Rd (R6/R7/R14/R17 1.8k)
+    5.51%  (0.2879 nV/rtHz)  Input R (R12/R22 10R)
+    5.28%  (0.2816 nV/rtHz)  FB Shunt R (R1/R23 10R)
+    2.22%  (0.1827 nV/rtHz)  Other:u2:j_j1.rs
+    2.22%  (0.1827 nV/rtHz)  Other:u6:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u3:j_j1.rs
+    2.21%  (0.1825 nV/rtHz)  Other:u7:j_j1.rs
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u5:x_u1:r5
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r4
+    0.45%  (0.0821 nV/rtHz)  Other:u14:x_u1:r5
+    0.40%  (0.0775 nV/rtHz)  Cascode JFET (JF1-JF4 MMBFJ309)
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u5:x_u36:r5
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r4
+    0.30%  (0.0671 nV/rtHz)  Other:u14:x_u36:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u5:x_u37:r5
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r4
+    0.20%  (0.0546 nV/rtHz)  Other:u14:x_u37:r5
+    0.19%  (0.0528 nV/rtHz)  Tail Servo (U1/U15/U4/U11/R8-R11/R18-R21)
+    0.11%  (0.0408 nV/rtHz)  FB R (R2/R24 390R)
+    0.07%  (0.0321 nV/rtHz)  Summing Bus (Rsum1/Rsum2 220R, Rsum_gnd 10k)
+    0.06%  (0.0310 nV/rtHz)  Post-stage R (Rf/Rg/Rlp B1/B2/B3)

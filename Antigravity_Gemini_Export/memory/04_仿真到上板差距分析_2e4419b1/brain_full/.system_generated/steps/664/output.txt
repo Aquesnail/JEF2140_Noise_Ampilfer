@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+Total components: 222
+Shorted 2-pin components: []
+  C102  : [('1', '/01_Input_Protect/VIN_PRE'), ('2', '/01_Input_Protect/VIN_AC')]
+  R104  : [('1', '/01_Input_Protect/VIN_AC'), ('2', 'Net-(R104-Pad2)')]
+  SW101 : [('1', 'GND'), ('2', 'Net-(R104-Pad2)')]
+  R105  : [('1', '/01_Input_Protect/VIN_AC'), ('2', 'GND')]
+  D101  : [('1', 'GND'), ('2', '/01_Input_Protect/VIN_AC')]
+  D102  : [('1', '/01_Input_Protect/VIN_AC'), ('2', 'GND')]
+  R106  : [('1', '/01_Input_Protect/VIN_AC'), ('2', '/01_Input_Protect/VIN_AC_ISO')]
+  R602  : [('1', '+3V3'), ('2', '/05_MCU_Control/BTN_MODE')]
+  SW601 : [('1', 'GND'), ('2', '/05_MCU_Control/BTN_MODE')]
+  D601  : [('1', 'GND'), ('2', 'Net-(D601-A)')]
+  R603  : [('1', '/05_MCU_Control/LED_STAT'), ('2', 'Net-(D601-A)')]
+  U601.17: /05_MCU_Control/BTN_MODE
+Non-U601 unconnected pins:
+  K101  : [('12', 'unconnected-(K101-Pad12)'), ('22', 'unconnected-(K101-Pad22)')]
+  SW501 : [('3', 'unconnected-(SW501A-C-Pad3)'), ('6', 'unconnected-(SW501B-C-Pad6)')]
+  U404  : [('1', 'unconnected-(U404-NC-Pad1)'), ('5', 'unconnected-(U404-NC-Pad5)'), ('8', 'unconnected-(U404-NC-Pad8)')]
+  U501  : [('3', 'unconnected-(U501-NC-Pad3)'), ('7', 'unconnected-(U501-DNC-Pad7)')]
+  U502  : [('3', 'unconnected-(U502-NC-Pad3)'), ('7', 'unconnected-(U502-DNC-Pad7)')]
+  U503  : [('3', 'unconnected-(U503-NC-Pad3)'), ('7', 'unconnected-(U503-DNC-Pad7)')]
+  U504  : [('3', 'unconnected-(U504-NC-Pad3)'), ('7', 'unconnected-(U504-DNC-Pad7)')]
+NETLIST PIN AUDIT PASSED

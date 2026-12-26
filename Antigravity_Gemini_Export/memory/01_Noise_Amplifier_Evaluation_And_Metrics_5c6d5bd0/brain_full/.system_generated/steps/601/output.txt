@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+71d9106 sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file
+
+Name                              LastWriteTime       Length 
+----                              -------------       ------ 
+docs                              2026/12/20 2:26:04         
+tests                             2026/12/20 3:39:29         
+3V_VGND_3Branch_bias_named.txt    2026/12/20 1:53:58  23464  
+3V_VGND_JFET_FILTER_BJT.txt       2026/12/19 23:51:06 12392  
+New_3Branch_100k_1M_10M.asc       2026/12/20 3:39:29  37054  
+New_3Branch_100k_1M_10M.cir       2026/12/20 3:39:29  7953   
+New_3Branch_100k_1M_10M.db        2026/12/20 1:57:53  24576  
+New_3Branch_100k_1M_10M.log       2026/12/20 1:57:53  1821   
+New_3Branch_100k_1M_10M.op.raw    2026/12/20 1:57:53  82276  
+New_3Branch_100k_1M_10M.raw       2026/12/20 1:57:53  9577536
+New_3Branch_Noise_Breakdown.cir   2026/12/20 3:39:29  5847   
+New_3Branch_with_7V_RC_Filter.cir 2026/12/20 3:39:29  8121   
+README.md                         2026/12/20 3:39:29  7856   
+BAV199.asy                                                   
+BAV199.lib                                                   
+BC847.asy                                                    
+BC847.txt                                                    
+BCM847.lib                                                   
+BCM847DS.asy                                                 
+JFE150.asy                                                   
+jfe150.lib                                                   
+JFEx140.asy                                                  
+jfex140.lib                                                  
+OPA161x.asy                                                  
+OPA161x.LIB                                                  
+OPA2822.asy                                                  
+opa2822.txt                                                  
+OPA843.asy                                                   
+OPA843.LIB                                                   
+OPA843_LT2410.lib                                            
+OPA843_LTC_probe.lib                                         
+OPA855.asy                                                   
+opa855_a.lib                                                 
+OPAx202.asy                                                  
+OPAx202.LIB                                                  
+OPAx211A.asy                                                 
+OPAx211A.LIB                                                 
+README.md                                                    
+TPH2501.mdl                                                  
+TPH2501_simplify.asy                                         
+
+

@@ -1,0 +1,16 @@
+The search for ""TPS7A3001" PowerPAD thermal pad connect to GND or IN datasheet TI" returned the following summary:
+According to the Texas Instruments datasheet for the **TPS7A3001** (negative low-dropout regulator), the PowerPAD thermal pad must be connected to **GND**, not IN[1].
+
+Specifically, the datasheet layout guidelines state:
+> *"The GND pin must be tied directly to the PowerPAD under the device. Connect the PowerPAD to any internal PCB ground planes using multiple vias directly under the device."*[1]
+
+### Summary of guidelines:
+* **Connect to:** **GND** (System Ground plane)[1].
+* **Do NOT connect to:** IN or any negative voltage rails. 
+* **Thermal & Electrical Purpose:** The thermal pad serves both to dissipate heat (lowering $\theta_{JA}$) and to provide a low-inductance electrical return path for the device's ground reference and internal circuitry[2][1]. Multiple thermal vias should be placed directly underneath the pad into the ground plane[1].
+
+Sources:
+[1] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXiOu5KsQ_yB9AUcH_Hk0h_G-VRghKySj-Mkk5vo0-oE5yYXOZxTEjQW-94d74Hh7LUJc7bWtXbUtZdlDWKPAvgsKbanC7OHS9iWnLlCf4Gn-2PlMeDXxo)
+[2] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0v3s0qPkH9O0-bxR-tzIUdlx_JEIUtN9fjBzyFWJXXBLaYrSy2Y8hHHrDCbqLQNk_p7YXwYEMCj_LoLTskkahubwI_anPr8W3V8tH9RoL1KTJLEBTwA_1)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

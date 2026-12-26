@@ -1,0 +1,28 @@
+The search for ""JFE2140" datasheet SLPS730 "Absolute Maximum Ratings" gate current ESD" returned the following summary:
+Based on the Texas Instruments **JFE2140** datasheet (**SLPS730**), the relevant specifications under **Absolute Maximum Ratings** and **ESD Ratings** are as follows:
+
+### 1. Absolute Maximum Ratings (Gate Current & Voltages)
+Operating outside these values may cause permanent damage to the device[1].
+
+* **Gate-to-Source / Gate-to-Drain Current ($I_{GS}, I_{GD}$):**
+  * **Min:** $-20\text{ mA}$[1]
+  * **Max:** $20\text{ mA}$[1]
+* **Clamp Diode Current ($I_{VCL}, I_{VCH}$):** (The JFE2140 features integrated clamp protection diodes)[2][1]
+  * **DC:** $20\text{ mA}$[1]
+  * **50-ms pulse (1% duty cycle):** $200\text{ mA}$[1]
+* **Gate-to-Source / Gate-to-Drain Voltage ($V_{GS}, V_{GD}$):** 
+  * **Min:** $-40\text{ V}$[1]
+  * **Max:** $0.1\text{ V}$[1]
+
+---
+
+### 2. ESD Ratings (Electrostatic Discharge)
+* **Human Body Model (HBM)**, per ANSI/ESDA/JEDEC JS-001: **$\pm 2000\text{ V}$**[3]
+* **Charged Device Model (CDM)**, per ANSI/ESDA/JEDEC JS-002: **$\pm 500\text{ V}$**[3]
+
+Sources:
+[1] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-Uz-xNUD6ARDgfOtsUXiWboqbFlbTr8U4Tch1ZvGzKhVUaTq4QZEDGsGvIrat8JE-tQd4HnRQTKrzZskkUTPZUdnKpq8a9efFA6wxYxVcLxmAjwnTxWSNnjh83pHAycnR3JQ=)
+[2] [alldatasheet.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUYatCJaL7HivF0rvtR2XApghMdHRXrHk64Fwiq9yBYxFTLv-TJ_C4m75AVaRF5wcj8MR4hNTY8x7kVX7j2bR9wS0Ut5nkK7E0XZYeHJQML4R2q4wCD4V2kZHdJ1H94gOeiKPoLOvKPPUILao8JC8uqH_0Uy8dUPIyoOtc)
+[3] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-Uz-xNUD6ARDgfOtsUXiWboqbFlbTr8U4Tch1ZvGzKhVUaTq4QZEDGsGvIrat8JE-tQd4HnRQTKrzZskkUTPZUdnKpq8a9efFA6wxYxVcLxmAjwnTxWSNnjh83pHAycnR3JQ=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

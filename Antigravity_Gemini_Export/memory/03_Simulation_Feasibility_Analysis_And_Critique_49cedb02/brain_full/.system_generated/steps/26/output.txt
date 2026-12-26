@@ -1,0 +1,111 @@
+Command exited with code 0.
+
+Command output:
+5: symmetric 4-rail ±6V_FE & ±5V_POST damped ferrite-bead decoupling)
+6: plus full v12 baseline regression, 7-loop Tian stability, M1 mismatch PSRR,
+7: OOB switching ripple rejection, THD, overload protection, and unseeded startup/power-off.
+11: import os
+32: Path(os.environ.get("LOCALAPPDATA", "")) / "Programs/ADI/LTspice/LTspice.exe",
+45: ".model NJFEx140_DS NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=2.6e-18 FC=0.5)",
+57: ".model NJFEx140_MIS NJF (BETA=14.525m BETATCE=-0.22 VTO=-973m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)",
+69: ".model NJFEx140_HIP NJF (BETA=8.0m BETATCE=-0.22 VTO=-1.5 VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)",
+78: JFEX140_SHG_SUBCKT = [
+79: ".SUBCKT JFEx140_SHG D G S VCH VCL",
+80: ".model DJFEx140_SHG D Is=1e-12 Cjo=0.1pF Rs=190k BV=10",
+81: ".model NJFEx140_SHG NJF (BETA=55.6m BETATCE=-0.22 VTO=-600m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)",
+82: "J_J1         D G S NJFEx140_SHG",
+83: "D_D1         G D   DJFEx140_SHG",
+87: ".ENDS JFEx140_SHG",
+91: ".model MMBFJ309_MIS NJF(Beta=4.682m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-1.875",
+92: "+ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u",
+97: ".model MMBFJ309_HI NJF(Beta=2.04m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-3.5",
+98: "+ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u",
+100: ".model MMBFJ309_HIMIS NJF(Beta=2.04m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-3.3",
+101: "+ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u",
+105: TIAN_LOOPS = {
+149: temp_c=27.0,
+150: tian_loop=None,  # (loop_name, "V"|"I")
+169: elif nl.startswith("V5 5V_POST 0 ") and v5_line is not None:
+171: elif nl.startswith("V6 -5V_POST 0 ") and v6_line is not None:
+176: if tian_loop:
+177: lname, _ = tian_loop
+178: prefix, rcv, drv = TIAN_LOOPS[lname]
+189: if corner == "M1":
+198: elif corner == "M2":
+211: elif corner == "M3":
+218: elif corner == "SHG":
+220: nl = nl.replace("JFEx140", "JFEx140_SHG")
+229: if tian_loop:
+230: lname, mode = tian_loop
+231: _, rcv, drv = TIAN_LOOPS[lname]
+233: out.extend([f"Vi {drv} {rcv} AC 1", f"Ii 0 {rcv} 0"])
+235: out.extend([f"Vi {drv} {rcv} 0", f"Ii 0 {rcv} AC 1"])
+238: if corner == "M1":
+242: elif corner == "M2":
+244: elif corner == "M3":
+246: elif corner == "SHG":
+248: out.extend(JFEX140_SHG_SUBCKT)
+249: if temp_c != 27.0:
+250: out.append(f".temp {temp_c}")
+328: m1k = interp_xy(freqs, mags, 1e3)
+329: av1k = 20.0 * math.log10(max(m1k, 1e-30))
+330: m10m = interp_xy(freqs, mags, 10e6)
+331: err10m = 20.0 * math.log10(max(m10m, 1e-30)) - av1k
+336: thr = m1k / math.sqrt(2.0)
+362: def run_tian(tag, loop_name="U5", corner=None, temp_c=27.0, fstop="500Meg"):
+363: _, rcv, drv = TIAN_LOOPS[loop_name]
+364: dv, _ = run_ltspice(f"{tag}_tV", build_netlist(corner=corner, temp_c=temp_c, v2_line="V2 VIN 0 0", tian_loop=(loop_name, "V"),
+366: di, _ = run_ltspice(f"{tag}_tI", build_netlist(corner=corner, temp_c=temp_c, v2_line="V2 VIN 0 0", tian_loop=(loop_name, "I"),
+397: def run_step():
+398: d, _ = run_ltspice("step", build_netlist(rs=50.0, v2_line="V2 VIN 0 PULSE(0 100u 100n 1n 1n 1u 2u)", save_nodes=["V(OUT_10M)"], analysis_lines=".tran 0 1.2u 0 1n"), mode="real")
+411: return {"os_pct": round((vpk / abs(dv) - 1.0) * 100.0, 2), "tr_ns": round((t90 - t10) * 1e9, 2), "tail_mv": round(max(abs(v - vf) for v in vf_vals) * 1e3, 5)}
+447: except OSError: pass
+466: # 2. All 7 Closed-Loop Tian Checks + Step
+467: tian7 = {}
+469: tian7[lname] = run_tian(f"t7_{lname}", loop_name=lname)
+470: print(f"Tian {lname:5s}: {tian7[lname]}", flush=True)
+471: step = run_step()
+472: print(f"Step 100uV: {step}", flush=True)
+474: # 3. Process Corners NOM / M1 / M2 / M3 + SHG (informational)
+476: for cn, tc in (("NOM", 27.0), ("M1", 27.0), ("M2", 27.0), ("M3", 27.0), ("SHG", 0.0)):
+478: op_d, _ = run_ltspice(f"op_{cn}", build_netlist(corner=ca, temp_c=tc, v2_line="V2 VIN 0 0", analysis_lines=".op"), mode="real")
+482: cd, _ = run_ltspice(f"ac_{cn}", build_netlist(corner=ca, temp_c=tc, rs=50.0, save_nodes=["V(OUT_10M)"], analysis_lines=".ac dec 80 1 300Meg"))
+484: ct = tian7["U5"] if cn == "NOM" else run_tian(f"tc_{cn}", loop_name="U5", corner=ca, temp_c=tc, fstop="300Meg")
+485: corners[cn] = {"op": op, "ac": cac, "tian": ct, "temp_c": tc}
+493: dn, _ = run_ltspice(f"n_{kf_lbl}_{nd}", build_netlist(jfe_ds_kf=ds_kf, rs=0.0, analysis_lines=f".noise V({nd}) V2 dec 30 1 20Meg"), mode="real")
+500: # 5. 4-Rail PSRR (NOM & M1 mismatch) + Ferrite-bead rail transfer peaking
+504: for mode_lbl, ca in (("NOM", None), ("M1", "M1")):
+507: ("+5V_POST", {"v5_line": "V5 5V_POST 0 5V AC 1"}), ("-5V_POST", {"v6_line": "V6 -5V_POST 0 -5V AC 1"})):
+516: for lbl, kw, node in (("pos_6V", {"v3_line": "V3 6V_FE 0 6V AC 1"}, "6v_fe_filt"),
+518: ("pos_5V", {"v5_line": "V5 5V_POST 0 5V AC 1"}, "5v_post_filt"),
+519: ("neg_5V", {"v6_line": "V6 -5V_POST 0 -5V AC 1"}, "-5v_post_filt")):
+528: print(f"PSRR M1  +6V_FE OUT_10M: {psrr['M1']['+6V_FE']['OUT_10M']}", flush=True)
+529: print(f"PSRR M1  -6V_FE OUT_10M: {psrr['M1']['-6V_FE']['OUT_10M']}", flush=True)
+533: for lbl, fsw, amp, tstop, tstep, t_b0, t_b1, t_w0, t_w1, nodes in (
+539: save_nodes=nodes, analysis_lines=f".tran 0 {tstop} 0 {tstep}"), mode="real")
+557: # 7. Large-Signal, THD & Overload Protection
+559: save_nodes=["V(OUT_10M)"], extra_lines=[".four 10k V(OUT_10M)"],
+562: m_thd = re.search(r"Total Harmonic Distortion:\s*([0-9.eE+-]+)%", log_fs)
+563: fs_res = {"swing": [round(min(o10_fs), 4), round(max(o10_fs), 4)], "thd_pct": m_thd.group(1) if m_thd else "?"}
+572: "V(6V_FE_FILT)", "V(-6V_FE_FILT)", "V(5V_POST_FILT)", "V(-5V_POST_FILT)"],
+576: p5_rail = dol["v(5v_post_filt)"]; n5_rail = dol["v(-5v_post_filt)"]
+614: for sn, v3, v4, v5, v6, ub, ts, tstep, v2l in (
+617: ("B4_post_drop",      "6", "-6", "PWL(0 5 1m 5 6m 0)", "PWL(0 -5 1m -5 6m 0)", True, "30m", "100u", "V2 VIN 0 PULSE(0 0.5 0.5m 10u 10u 50m 100m)"),
+625: v5_line=f"V5 5V_POST 0 {v5}", v6_line=f"V6 -5V_POST 0 {v6}",
+628: analysis_lines=f".tran 0 {ts} 0 {tstep}"
+641: # Also grab DC drops across all 4 ferrite beads
+645: dc_p5 = dop["v(5v_post_filt)"][0]
+646: dc_n5 = dop["v(-5v_post_filt)"][0]
+665: f"- **`100 µV` 阶跃（`Rs=50 Ω`）**：`OS = {step['os_pct']:.2f}%`，`t_r = {step['tr_ns']:.2f} ns`，`tail = {step['tail_mv']:.5f} mV`",
+666: f"- **四轨磁珠退耦压降**：`+6V_FE_FILT = {dc_p6:.5f} V`（降 `{(6.0-dc_p6)*1e3:.2f} mV`）、`-6V_FE_FILT = {dc_n6:.5f} V`（降 `{(dc_n6+6.0)*1e3:.2f} mV`）、`+5V_POST_FILT = {dc_p5:.5f} V`（降 `{(5.0-dc_p5)*1e3:.2f} mV`）、`-5V_POST_FILT = {dc_n5:.5f} V`（降 `{(dc_n5+5.0)*1e3:.2f} mV`）、`6V_JFET = {dc_jf:.5f} V`",
+668: "## 二、全部 7 路闭环 Tian 稳定性（`100 Hz – 500 MHz`）",
+673: for lname, t in tian7.items():
+679: "## 三、工艺角回归（`NOM / M1 / M2 / M3` + `SHG` 浅夹断高 `gm` 参考）",
+684: for cn in ("NOM", "M1", "M2", "M3", "SHG"):
+686: md.append(f"| `{cn}` | `{int(c['temp_c'])}°C` | {c['op']['Vds_U2']:.4f} | {c['op']['Vds_JF1']:.4f} | +{c['op']['U5_CM']:.4f} | +{c['op']['U1_CM']:.4f} | {c['ac']['f_hi_mhz']:.3f} | {c['ac']['err10m_db']:+.3f} | {c['ac']['pk_mid_db']:+.3f} | **{c['tian']['pm_deg']:.2f}** |")
+702: "## 五、四轨独立 PSRR（`NOM` & `M1` 失配，dB）与磁珠传递函数",
+704: f"- **四轨磁珠传递函数（`10 Hz – 100 MHz`）**：`+6V_FE` 峰化 **`{fb_xfer['pos_6V']['max_db']:+.4f} dB`**（`100k/1M/10M = {fb_xfer['pos_6V']['at_100k']}/{fb_xfer['pos_6V']['at_1m']}/{fb_xfer['pos_6V']['at_10m']} dB`）；`-6V_FE` 峰化 **`{fb_xfer['neg_6V']['max_db']:+.4f} dB`**（`{fb_xfer['neg_6V']['at_100k']}/{fb_xfer['neg_6V']['at_1m']}/{fb_xfer['neg_6V']['at_10m']} dB`）；`+5V_POST` 峰化 **`{fb_xfer['pos_5V']['max_db']:+.4f} dB`**（`{fb_xfer['pos_5V']['at_100k']}/{fb_xfer['pos_5V']['at_1m']}/{fb_xfer['pos_5V']['at_10m']} dB`）；`-5V_POST` 峰化 **`{fb_xfer['neg_5V']['max_db']:+.4f} dB`**（`{fb_xfer['neg_5V']['at_100k']}/{fb_xfer['neg_5V']['at_1m']}/{fb_xfer['neg_5V']['at_10m']} dB`）。",
+709: for ml in ("NOM", "M1"):
+710: for rn in ("+6V_FE", "-6V_FE", "+5V_POST", "-5V_POST"):
+723: "## 七、大信号、THD 与过载保护核验（`Rs = 50 Ω`, `10 kHz`）",
+725: f"- **`3.5 mVpk` 满量程**：`OUT_10M ∈ [{fs_res['swing'][0]:+.4f}, {fs_res['swing'][1]:+.4f}] V`，`.four 10k` **THD = `{fs_res['thd_pct']}%`**",

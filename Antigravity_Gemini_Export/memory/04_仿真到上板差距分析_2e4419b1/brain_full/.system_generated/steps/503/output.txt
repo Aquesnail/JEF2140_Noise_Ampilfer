@@ -1,0 +1,58 @@
+Command exited with code 0.
+
+Command output:
+ERC BY SEV: {'error': 40, 'warning': 9}
+  [error  ] label_dangling                     : 23
+     / | Label not connected
+     / | Label not connected
+     / | Label not connected
+  [error  ] pin_not_connected                  : 11
+     /FE_CH1/ | Pin not connected
+     /FE_CH1/ | Pin not connected
+     /FE_CH1/ | Pin not connected
+  [error  ] pin_not_driven                     : 6
+     /FE_CH1/ | Input pin not driven by any Output pins
+     /FE_CH2/ | Input pin not driven by any Output pins
+     /04_Power_4Rail/ | Input pin not driven by any Output pins
+  [warning] unconnected_wire_endpoint          : 9
+     / | Unconnected wire endpoint
+     / | Unconnected wire endpoint
+     / | Unconnected wire endpoint
+
+=== OLD horizontal R33 ===
+NONE
+
+=== NEW horizontal R ===
+(symbol
+		(lib_id "Device:R")
+		(at 111.76 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "082a513e-62b2-5835-8f9c-2ad63a7849d4")
+		(property "Reference" "R201"
+			(at 111.76 131.572 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10R MELF"
+			(at 111.76 137.668 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_MiniMELF_MMA-0204"
+			(at 

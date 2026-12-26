@@ -1,0 +1,93 @@
+Command exited with code 0.
+
+Command output:
+
+================ POWER (5xx) ================
+Count: 67
+  C501   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+2S_SW, 2:(+1.4,+0.0)=GND
+  C502   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+3V3, 2:(+1.4,+0.0)=GND
+  C503   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=+3V3, 2:(+1.5,+0.0)=GND
+  C504   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=BAT_ADC, 2:(+1.5,+0.0)=GND
+  C505   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=Net-(U501-NR{slash}SS), 2:(+0.5,+0.0)=GND
+  C506   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+2S_SW, 2:(+1.4,+0.0)=GND
+  C507   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=/04_Power_4Rail/6V_FE, 2:(+1.4,+0.0)=GND
+  C508   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=/04_Power_4Rail/6V_FE, 2:(+0.5,+0.0)=/04_Power_4Rail/U501_FB
+  C509   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=Net-(U502-NR{slash}SS), 2:(+0.5,+0.0)=GND
+  C510   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-2S_SW
+  C511   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=/04_Power_4Rail/-6V_FE
+  C512   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=/04_Power_4Rail/-6V_FE, 2:(+0.5,+0.0)=/04_Power_4Rail/U502_FB
+  C513   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=Net-(U503-NR{slash}SS), 2:(+0.5,+0.0)=GND
+  C514   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+2S_SW, 2:(+1.4,+0.0)=GND
+  C515   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=/04_Power_4Rail/5V_POST, 2:(+1.4,+0.0)=GND
+  C516   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=/04_Power_4Rail/5V_POST, 2:(+0.5,+0.0)=/04_Power_4Rail/U503_FB
+  C517   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=Net-(U504-NR{slash}SS), 2:(+0.5,+0.0)=GND
+  C518   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-2S_SW
+  C519   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=/04_Power_4Rail/-5V_POST
+  C520   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=/04_Power_4Rail/-5V_POST, 2:(+0.5,+0.0)=/04_Power_4Rail/U504_FB
+  C521   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_FE_FILT, 2:(+1.4,+0.0)=GND
+  C522   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_FE_FILT, 2:(+1.4,+0.0)=GND
+  C523   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_FE_FILT, 2:(+1.4,+0.0)=GND
+  C524   (100n            ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=6V_FE_FILT, 2:(+1.5,+0.0)=GND
+  C525   (10n             ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=6V_FE_FILT, 2:(+0.5,+0.0)=GND
+  C531   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-6V_FE_FILT
+  C532   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-6V_FE_FILT
+  C533   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-6V_FE_FILT
+  C534   (100n            ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=-6V_FE_FILT, 2:(+1.5,+0.0)=GND
+  C535   (10n             ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=-6V_FE_FILT, 2:(+0.5,+0.0)=GND
+  C541   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=5V_POST_FILT, 2:(+1.4,+0.0)=GND
+  C542   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=5V_POST_FILT, 2:(+1.4,+0.0)=GND
+  C543   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=5V_POST_FILT, 2:(+1.4,+0.0)=GND
+  C544   (100n            ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=5V_POST_FILT, 2:(+1.5,+0.0)=GND
+  C545   (10n             ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=5V_POST_FILT, 2:(+0.5,+0.0)=GND
+  C551   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-5V_POST_FILT
+  C552   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-5V_POST_FILT
+  C553   (10uF            ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=GND, 2:(+1.4,+0.0)=-5V_POST_FILT
+  C554   (100n            ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=-5V_POST_FILT, 2:(+1.5,+0.0)=GND
+  C555   (10n             ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=-5V_POST_FILT, 2:(+0.5,+0.0)=GND
+  C561   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_JFET, 2:(+1.4,+0.0)=GND
+  C562   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_JFET, 2:(+1.4,+0.0)=GND
+  C563   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=6V_JFET, 2:(+1.4,+0.0)=GND
+  C564   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=6V_JFET, 2:(+1.5,+0.0)=GND
+  C565   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=6V_JFET, 2:(+0.5,+0.0)=GND
+  FB501  (BLM18AG601      ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/6V_FE, 2:(+0.8,+0.0)=6V_FE_FILT
+  FB502  (BLM18AG601      ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/-6V_FE, 2:(+0.8,+0.0)=-6V_FE_FILT
+  FB503  (BLM18AG601      ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/5V_POST, 2:(+0.8,+0.0)=5V_POST_FILT
+  FB504  (BLM18AG601      ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/-5V_POST, 2:(+0.8,+0.0)=-5V_POST_FILT
+  J501   (BAT_2S+2S       ) ang=  0.0 size=10.95x 6.80 | 1:(+0.0,+0.0)=+2S_BAT, 2:(+2.5,+0.0)=GND, 3:(+5.0,+0.0)=-2S_BAT
+  R501   (40.2K 1%        ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/6V_FE, 2:(+0.8,+0.0)=/04_Power_4Rail/U501_FB
+  R502   (10K 1%          ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/U501_FB, 2:(+0.8,+0.0)=GND
+  R503   (40.2K 1%        ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/-6V_FE, 2:(+0.8,+0.0)=/04_Power_4Rail/U502_FB
+  R504   (10K 1%          ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/U502_FB, 2:(+0.8,+0.0)=GND
+  R505   (32.4K 1%        ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/5V_POST, 2:(+0.8,+0.0)=/04_Power_4Rail/U503_FB
+  R506   (10K 1%          ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/U503_FB, 2:(+0.8,+0.0)=GND
+  R507   (32.4K 1%        ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/-5V_POST, 2:(+0.8,+0.0)=/04_Power_4Rail/U504_FB
+  R508   (10K 1%          ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/04_Power_4Rail/U504_FB, 2:(+0.8,+0.0)=GND
+  R509   (1M 1%           ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=+2S_SW, 2:(+0.8,+0.0)=BAT_ADC
+  R510   (470K 1%         ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=BAT_ADC, 2:(+0.8,+0.0)=GND
+  R511   (15R             ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=6V_FE_FILT, 2:(+0.8,+0.0)=6V_JFET
+  SW501  (PWR_DPDT        ) ang=  0.0 size= 9.55x 5.26 | 1:(+0.0,+0.0)=+2S_SW, 2:(+2.5,+0.0)=+2S_BAT, 3:(+5.0,+0.0)=unconnected-(SW501A-C-Pad3), 4:(+5.0,+3.3)=-2S_SW, 5:(+2.5,+3.3)=-2S_BAT, 6:(+0.0,+3.3)=unconnected-(SW501B-C-Pad6)
+  U501   (TPS7A4901DGNR   ) ang=  0.0 size= 6.31x 3.65 | 1:(-2.2,-1.0)=/04_Power_4Rail/6V_FE, 2:(-2.2,-0.3)=/04_Power_4Rail/U501_FB, 3:(-2.2,+0.3)=unconnected-(U501-NC-Pad3), 5:(+2.2,+1.0)=+2S_SW, 6:(+2.2,+0.3)=Net-(U501-NR{slash}SS), 7:(+2.2,-0.3)=unconnected-(U501-DNC-Pad7), 8:(+2.2,-1.0)=+2S_SW
+  U502   (TPS7A3001DGNR   ) ang=  0.0 size= 6.31x 3.65 | 1:(-2.2,-1.0)=/04_Power_4Rail/-6V_FE, 2:(-2.2,-0.3)=/04_Power_4Rail/U502_FB, 3:(-2.2,+0.3)=unconnected-(U502-NC-Pad3), 5:(+2.2,+1.0)=-2S_SW, 6:(+2.2,+0.3)=Net-(U502-NR{slash}SS), 7:(+2.2,-0.3)=unconnected-(U502-DNC-Pad7), 8:(+2.2,-1.0)=-2S_SW
+  U503   (TPS7A4901DGNR   ) ang=  0.0 size= 6.31x 3.65 | 1:(-2.2,-1.0)=/04_Power_4Rail/5V_POST, 2:(-2.2,-0.3)=/04_Power_4Rail/U503_FB, 3:(-2.2,+0.3)=unconnected-(U503-NC-Pad3), 5:(+2.2,+1.0)=+2S_SW, 6:(+2.2,+0.3)=Net-(U503-NR{slash}SS), 7:(+2.2,-0.3)=unconnected-(U503-DNC-Pad7), 8:(+2.2,-1.0)=+2S_SW
+  U504   (TPS7A3001DGNR   ) ang=  0.0 size= 6.31x 3.65 | 1:(-2.2,-1.0)=/04_Power_4Rail/-5V_POST, 2:(-2.2,-0.3)=/04_Power_4Rail/U504_FB, 3:(-2.2,+0.3)=unconnected-(U504-NC-Pad3), 5:(+2.2,+1.0)=-2S_SW, 6:(+2.2,+0.3)=Net-(U504-NR{slash}SS), 7:(+2.2,-0.3)=unconnected-(U504-DNC-Pad7), 8:(+2.2,-1.0)=-2S_SW
+  U505   (HR73L33V        ) ang=  0.0 size= 5.48x 4.81 | 1:(+1.4,+1.5)=GND, 2:(-1.4,+0.0)=+2S_SW, 3:(+1.4,-1.5)=+3V3
+
+================ MCU/DIGITAL (6xx) ================
+Count: 16
+  C601   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=+3V3, 2:(+1.5,+0.0)=GND
+  C602   (10nF C0G        ) ang=  0.0 size= 1.87x 0.97 | 1:(-0.5,+0.0)=+3V3, 2:(+0.5,+0.0)=GND
+  C603   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=/05_MCU_Control/NRST, 2:(+1.5,+0.0)=GND
+  C604   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+3V3, 2:(+1.4,+0.0)=GND
+  C605   (10uF 16V        ) ang=  0.0 size= 4.71x 2.15 | 1:(-1.4,+0.0)=+3V3, 2:(+1.4,+0.0)=GND
+  C606   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=+3V3, 2:(+1.5,+0.0)=GND
+  C607   (100nF C0G       ) ang=  0.0 size= 4.65x 2.35 | 1:(-1.5,+0.0)=+3V3, 2:(+1.5,+0.0)=GND
+  D601   (GREEN           ) ang=  0.0 size= 3.05x 1.59 | 1:(-0.8,+0.0)=GND, 2:(+0.8,+0.0)=Net-(D601-A)
+  J601   (SWD             ) ang=  0.0 size= 3.59x11.21 | 1:(+0.0,+0.0)=+3V3, 2:(+0.0,+2.5)=/05_MCU_Control/SWDIO, 3:(+0.0,+5.1)=/05_MCU_Control/SWCLK, 4:(+0.0,+7.6)=GND
+  R601   (10K             ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=+3V3, 2:(+0.8,+0.0)=/05_MCU_Control/NRST
+  R602   (100K            ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=+3V3, 2:(+0.8,+0.0)=GND
+  R603   (1K              ) ang=  0.0 size= 3.01x 1.51 | 1:(-0.8,+0.0)=/05_MCU_Control/LED_STAT, 2:(+0.8,+0.0)=Net-(D601-A)
+  SW601  (MODE_BTN        ) ang=  0.0 size= 9.55x 7.55 | 1:(+0.0,+0.0)=unconnected-(SW601-Pad1), 1:(+6.5,+0.0)=unconnected-(SW601-Pad1), 2:(+0.0,+4.5)=unconnected-(SW601-Pad2), 2:(+6.5,+4.5)=unconnected-(SW601-Pad2)
+  U601   (STM32G071C8Ux   ) ang=  0.0 size= 8.00x 8.45 | 1:(-2.8,+3.6)=/05_MCU_Control/LED_STAT, 2:(-2.2,+3.6)=unconnected-(U601-PC14-OSC32_IN-Pad2), 3:(-1.8,+3.6)=unconnected-(U601-PC15-OSC32_OUT-Pad3), 4:(-1.2,+3.6)=+3V3, 5:(-0.8,+3.6)=+3V3, 6:(-0.2,+3.6)=+3V3, 8:(+0.8,+3.6)=unconnected-(U601-PF0-OSC_IN-Pad8), 9:(+1.2,+3.6)=unconnected-(U601-PF1-OSC_OUT-Pad9), 10:(+1.8,+3.6)=/05_MCU_Control/NRST, 11:(+2.2,+3.6)=K1_SET, 12:(+2.8,+3.6)=K1_RST, 13:(+3.5,+2.8)=K2_SET
+         ... +34 more: 14:(+3.5,+2.2)=K2_RST, 15:(+3.5,+1.8)=BAT_ADC, 16:(+3.5,+1.2)=unconnected-(U601-PA5-Pad16), 18:(+3.5,+0.2)=unconnected-(U601-PA7-Pad18), 19:(+3.5,-0.2)=unconnected-(U601-PB0-Pad19), 20:(+3.5,-0.8)=unconnected-(U601-PB1-Pad20), 21:(+3.5,-1.2)=unconnected-(U601-PB2-Pad21), 22:(+3.5,-1.8)=unconnected-(U601-PB10-Pad22), 23:(+3.5,-2.2)=unconnected-(U601-PB11-Pad23), 24:(+3.5,-2.8)=unconnected-(U601-PB12-Pad24), 25:(+2.8,-3.5)=unconnected-(U601-PB13-Pad25), 26:(+2.2,-3.5)=unconnected-(U601-PB14-Pad26)
+  U602   (116B            ) ang=  0.0 size= 3.46x 3.29 | 1:(-1.0,+1.2)=K1_COIL_N, 2:(+0.0,+1.2)=GND, 3:(+0.9,+1.2)=K1_RST, 4:(+0.9,-1.2)=K1_SET, 5:(+0.0,-1.2)=+3V3, 6:(-1.0,-1.2)=K1_COIL_P
+  U603   (116B            ) ang=  0.0 size= 3.46x 3.29 | 1:(-1.0,+1.2)=K2_COIL_N, 2:(+0.0,+1.2)=GND, 3:(+0.9,+1.2)=K2_RST, 4:(+0.9,-1.2)=K2_SET, 5:(+0.0,-1.2)=+3V3, 6:(-1.0,-1.2)=K2_COIL_P

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\New_3Branch_100k_1M_10M.asc (606 lines)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\asc_preview_poststage.png (1432x1528)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\asc_preview_full.png (1829x924)

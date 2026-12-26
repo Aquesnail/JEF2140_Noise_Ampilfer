@@ -1,0 +1,5 @@
+{
+  "summary": "v13 JFE2140 noise amplifier simulation feasibility review (critical): P0 latching relay G6KU-2, BOM-fixed datasheet corners collapse (0.232V Vds, 1.66MHz), sim/hardware disconnect; P1 ideal ground (1nH shared -> f_hi 7.27MHz), PSRR normalization error and macro-model infinite PSRR, meaningless THD, modified KF in shared library, unpowered model validity, thin PM; P2 recovery time, false precision.",
+  "updatedAt": "2026-12-21T03:57:54.779335Z",
+  "userFacing": true
+}

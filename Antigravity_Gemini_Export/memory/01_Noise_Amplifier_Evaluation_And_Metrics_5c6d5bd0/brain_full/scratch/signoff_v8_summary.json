@@ -1,0 +1,771 @@
+{
+  "group1": {
+    "g1_OL_10mV_pos": {
+      "elapsed_s": 3.99,
+      "npts": 3622,
+      "t_stop_s": 0.5,
+      "nodes": {
+        "VIN_INT": {
+          "v_base_v": 0.0,
+          "v_min_v": 0.0,
+          "v_max_v": 0.01,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": 0.0,
+          "t_10mv_ms": 0.0,
+          "resid_end_mv": -0.002,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT1": {
+          "v_base_v": 0.0012,
+          "v_min_v": 0.0011,
+          "v_max_v": 0.4012,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": 0.008,
+          "t_10mv_ms": 0.01,
+          "resid_end_mv": -0.093,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "VSUM": {
+          "v_base_v": -0.0018,
+          "v_min_v": -0.0022,
+          "v_max_v": 0.3939,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": 0.007,
+          "t_10mv_ms": 0.01,
+          "resid_end_mv": -0.242,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT_100K": {
+          "v_base_v": -0.0014,
+          "v_min_v": -0.3111,
+          "v_max_v": 6.7854,
+          "t_desat_ms": 0.009,
+          "t_100mv_ms": 53.381,
+          "t_10mv_ms": 161.785,
+          "resid_end_mv": -0.003,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT_1M": {
+          "v_base_v": -0.0015,
+          "v_min_v": -2.0332,
+          "v_max_v": 6.7084,
+          "t_desat_ms": 0.008,
+          "t_100mv_ms": 70.357,
+          "t_10mv_ms": 285.204,
+          "resid_end_mv": 0.045,
+          "tail_sign_changes": 1,
+          "tail_max_rebound_mv": 56.184
+        },
+        "OUT_10M": {
+          "v_base_v": 0.0209,
+          "v_min_v": -0.0927,
+          "v_max_v": 2.472,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": 2.588,
+          "t_10mv_ms": 111.318,
+          "resid_end_mv": -0.093,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        }
+      }
+    },
+    "g1_OL_1V_pos": {
+      "elapsed_s": 7.99,
+      "npts": 12620,
+      "t_stop_s": 1.0,
+      "nodes": {
+        "VIN_INT": {
+          "v_base_v": 0.0,
+          "v_min_v": -0.3012,
+          "v_max_v": 0.9794,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -266.341,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT1": {
+          "v_base_v": 0.0012,
+          "v_min_v": -2.7075,
+          "v_max_v": 6.2867,
+          "t_desat_ms": "STUCK_SAT",
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -2708.734,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "VSUM": {
+          "v_base_v": -0.0018,
+          "v_min_v": -1.4308,
+          "v_max_v": 2.6869,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -1188.238,
+          "tail_sign_changes": 1,
+          "tail_max_rebound_mv": 227.52
+        },
+        "OUT_100K": {
+          "v_base_v": -0.0014,
+          "v_min_v": -2.7967,
+          "v_max_v": 6.7889,
+          "t_desat_ms": 403.214,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -998.119,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT_1M": {
+          "v_base_v": -0.0015,
+          "v_min_v": -0.9997,
+          "v_max_v": 6.7411,
+          "t_desat_ms": 165.785,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -998.127,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT_10M": {
+          "v_base_v": 0.0209,
+          "v_min_v": -1.2781,
+          "v_max_v": 2.4739,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": -499.649,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        }
+      }
+    },
+    "g1_OL_1V_neg": {
+      "elapsed_s": 11.97,
+      "npts": 22211,
+      "t_stop_s": 1.0,
+      "nodes": {
+        "VIN_INT": {
+          "v_base_v": 0.0,
+          "v_min_v": -0.9794,
+          "v_max_v": 0.3018,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 266.854,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT1": {
+          "v_base_v": 0.0012,
+          "v_min_v": -2.6334,
+          "v_max_v": 6.5315,
+          "t_desat_ms": "STUCK_SAT",
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 6530.32,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "VSUM": {
+          "v_base_v": -0.0018,
+          "v_min_v": -1.3282,
+          "v_max_v": 2.9626,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 2491.926,
+          "tail_sign_changes": 1,
+          "tail_max_rebound_mv": 463.479
+        },
+        "OUT_100K": {
+          "v_base_v": -0.0014,
+          "v_min_v": -2.7962,
+          "v_max_v": 6.7908,
+          "t_desat_ms": 522.028,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 392.08,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        },
+        "OUT_1M": {
+          "v_base_v": -0.0015,
+          "v_min_v": -2.6827,
+          "v_max_v": 6.7581,
+          "t_desat_ms": 263.709,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 2084.123,
+          "tail_sign_changes": 1,
+          "tail_max_rebound_mv": 167.208
+        },
+        "OUT_10M": {
+          "v_base_v": 0.0209,
+          "v_min_v": -1.2734,
+          "v_max_v": 2.4908,
+          "t_desat_ms": 0.0,
+          "t_100mv_ms": ">996ms",
+          "t_10mv_ms": ">996ms",
+          "resid_end_mv": 984.721,
+          "tail_sign_changes": 0,
+          "tail_max_rebound_mv": 0.0
+        }
+      }
+    }
+  },
+  "group2": {
+    "C0_v8_Nominal": {
+      "op": {
+        "v_7v_jfet": 7.0,
+        "v_vg": 0.8773,
+        "vds_u2": 1.7195,
+        "vds_jf1": 1.7514,
+        "v_out1": 0.0012,
+        "v_out2": 0.0012,
+        "v_out_10m": 0.0209,
+        "elapsed_s": 2.23
+      },
+      "ac": {
+        "elapsed_s": 2.21,
+        "OUT_100K": {
+          "av_1k_db": 70.004,
+          "f_lo_hz": 3.384,
+          "f_hi_mhz": 0.0978,
+          "err_10m_db": -62.989,
+          "pk_100k_20m_db": -3.211
+        },
+        "OUT_1M": {
+          "av_1k_db": 70.005,
+          "f_lo_hz": 5.213,
+          "f_hi_mhz": 0.8983,
+          "err_10m_db": -27.086,
+          "pk_100k_20m_db": -0.056
+        },
+        "OUT_10M": {
+          "av_1k_db": 52.369,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 12.9234,
+          "err_10m_db": -0.067,
+          "pk_100k_20m_db": 0.158
+        }
+      },
+      "noise": {
+        "OUT_100K": {
+          "10Hz": 1.339,
+          "100kHz": 1.219,
+          "10MHz": 1.238
+        },
+        "OUT_10M": {
+          "10Hz": 1.438,
+          "100kHz": 1.22,
+          "10MHz": 1.239
+        }
+      },
+      "psrr_pos": {
+        "OUT_100K": {
+          "100Hz": 127.19,
+          "1000Hz": 107.42,
+          "10000Hz": 87.46,
+          "100000Hz": 70.53,
+          "1000000Hz": 69.71,
+          "10000000Hz": 93.17
+        },
+        "OUT_10M": {
+          "100Hz": 118.26,
+          "1000Hz": 107.09,
+          "10000Hz": 87.38,
+          "100000Hz": 67.39,
+          "1000000Hz": 47.45,
+          "10000000Hz": 30.24
+        }
+      },
+      "psrr_neg": {
+        "OUT_100K": {
+          "100Hz": 126.27,
+          "1000Hz": 118.13,
+          "10000Hz": 98.85,
+          "100000Hz": 81.92,
+          "1000000Hz": 81.04,
+          "10000000Hz": 101.52
+        },
+        "OUT_10M": {
+          "100Hz": 125.66,
+          "1000Hz": 118.13,
+          "10000Hz": 98.92,
+          "100000Hz": 78.93,
+          "1000000Hz": 58.93,
+          "10000000Hz": 38.56
+        }
+      }
+    },
+    "C1_PCB_0p5pF_Asym": {
+      "op": {
+        "v_7v_jfet": 7.0,
+        "v_vg": 0.8773,
+        "vds_u2": 1.7195,
+        "vds_jf1": 1.7514,
+        "v_out1": 0.0012,
+        "v_out2": 0.0012,
+        "v_out_10m": 0.0209,
+        "elapsed_s": 2.15
+      },
+      "ac": {
+        "elapsed_s": 2.29,
+        "OUT_100K": {
+          "av_1k_db": 70.004,
+          "f_lo_hz": 3.384,
+          "f_hi_mhz": 0.0978,
+          "err_10m_db": -62.775,
+          "pk_100k_20m_db": -3.212
+        },
+        "OUT_1M": {
+          "av_1k_db": 70.005,
+          "f_lo_hz": 5.213,
+          "f_hi_mhz": 0.8977,
+          "err_10m_db": -26.872,
+          "pk_100k_20m_db": -0.056
+        },
+        "OUT_10M": {
+          "av_1k_db": 52.369,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 13.0585,
+          "err_10m_db": 0.146,
+          "pk_100k_20m_db": 0.303
+        }
+      },
+      "noise": {
+        "OUT_100K": {
+          "10Hz": 1.339,
+          "100kHz": 1.219,
+          "10MHz": 1.239
+        },
+        "OUT_10M": {
+          "10Hz": 1.438,
+          "100kHz": 1.22,
+          "10MHz": 1.24
+        }
+      },
+      "psrr_pos": {
+        "OUT_100K": {
+          "100Hz": 126.59,
+          "1000Hz": 106.78,
+          "10000Hz": 86.83,
+          "100000Hz": 69.89,
+          "1000000Hz": 69.08,
+          "10000000Hz": 92.61
+        },
+        "OUT_10M": {
+          "100Hz": 118.17,
+          "1000Hz": 106.5,
+          "10000Hz": 86.75,
+          "100000Hz": 66.76,
+          "1000000Hz": 46.83,
+          "10000000Hz": 29.69
+        }
+      },
+      "psrr_neg": {
+        "OUT_100K": {
+          "100Hz": 126.26,
+          "1000Hz": 118.13,
+          "10000Hz": 98.85,
+          "100000Hz": 81.92,
+          "1000000Hz": 81.06,
+          "10000000Hz": 101.76
+        },
+        "OUT_10M": {
+          "100Hz": 125.65,
+          "1000Hz": 118.13,
+          "10000Hz": 98.92,
+          "100000Hz": 78.93,
+          "1000000Hz": 58.95,
+          "10000000Hz": 38.8
+        }
+      }
+    },
+    "C2_PCB_Mismatch_NoRC": {
+      "op": {
+        "v_7v_jfet": 7.0,
+        "v_vg": 0.8773,
+        "vds_u2": 1.5193,
+        "vds_jf1": 1.9489,
+        "v_out1": 0.057,
+        "v_out2": 0.057,
+        "v_out_10m": 0.0209,
+        "elapsed_s": 2.19
+      },
+      "ac": {
+        "elapsed_s": 2.31,
+        "OUT_100K": {
+          "av_1k_db": 70.004,
+          "f_lo_hz": 3.384,
+          "f_hi_mhz": 0.0978,
+          "err_10m_db": -62.742,
+          "pk_100k_20m_db": -3.212
+        },
+        "OUT_1M": {
+          "av_1k_db": 70.006,
+          "f_lo_hz": 5.213,
+          "f_hi_mhz": 0.8978,
+          "err_10m_db": -26.839,
+          "pk_100k_20m_db": -0.056
+        },
+        "OUT_10M": {
+          "av_1k_db": 52.369,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 13.0923,
+          "err_10m_db": 0.18,
+          "pk_100k_20m_db": 0.328
+        }
+      },
+      "noise": {
+        "OUT_100K": {
+          "10Hz": 1.336,
+          "100kHz": 1.217,
+          "10MHz": 1.236
+        },
+        "OUT_10M": {
+          "10Hz": 1.436,
+          "100kHz": 1.218,
+          "10MHz": 1.237
+        }
+      },
+      "psrr_pos": {
+        "OUT_100K": {
+          "100Hz": 103.76,
+          "1000Hz": 108.21,
+          "10000Hz": 86.83,
+          "100000Hz": 69.88,
+          "1000000Hz": 69.07,
+          "10000000Hz": 92.59
+        },
+        "OUT_10M": {
+          "100Hz": 103.73,
+          "1000Hz": 107.75,
+          "10000Hz": 86.76,
+          "100000Hz": 66.75,
+          "1000000Hz": 46.82,
+          "10000000Hz": 29.67
+        }
+      },
+      "psrr_neg": {
+        "OUT_100K": {
+          "100Hz": 95.9,
+          "1000Hz": 96.93,
+          "10000Hz": 94.89,
+          "100000Hz": 82.0,
+          "1000000Hz": 81.21,
+          "10000000Hz": 101.88
+        },
+        "OUT_10M": {
+          "100Hz": 95.91,
+          "1000Hz": 96.95,
+          "10000Hz": 94.9,
+          "100000Hz": 79.02,
+          "1000000Hz": 59.11,
+          "10000000Hz": 38.92
+        }
+      }
+    },
+    "C3_PCB_Mismatch_With7VRC": {
+      "op": {
+        "v_7v_jfet": 6.8277,
+        "v_vg": 0.8773,
+        "vds_u2": 1.5185,
+        "vds_jf1": 1.7774,
+        "v_out1": 0.057,
+        "v_out2": 0.057,
+        "v_out_10m": 0.0209,
+        "elapsed_s": 3.12
+      },
+      "ac": {
+        "elapsed_s": 3.04,
+        "OUT_100K": {
+          "av_1k_db": 70.004,
+          "f_lo_hz": 3.384,
+          "f_hi_mhz": 0.0978,
+          "err_10m_db": -62.734,
+          "pk_100k_20m_db": -3.211
+        },
+        "OUT_1M": {
+          "av_1k_db": 70.006,
+          "f_lo_hz": 5.213,
+          "f_hi_mhz": 0.8978,
+          "err_10m_db": -26.831,
+          "pk_100k_20m_db": -0.056
+        },
+        "OUT_10M": {
+          "av_1k_db": 52.369,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 13.0828,
+          "err_10m_db": 0.187,
+          "pk_100k_20m_db": 0.338
+        }
+      },
+      "noise": {
+        "OUT_100K": {
+          "10Hz": 1.336,
+          "100kHz": 1.217,
+          "10MHz": 1.236
+        },
+        "OUT_10M": {
+          "10Hz": 1.436,
+          "100kHz": 1.218,
+          "10MHz": 1.237
+        }
+      },
+      "psrr_pos": {
+        "OUT_100K": {
+          "100Hz": 103.76,
+          "1000Hz": 112.34,
+          "10000Hz": 95.35,
+          "100000Hz": 78.52,
+          "1000000Hz": 77.64,
+          "10000000Hz": 97.06
+        },
+        "OUT_10M": {
+          "100Hz": 103.74,
+          "1000Hz": 113.9,
+          "10000Hz": 95.28,
+          "100000Hz": 75.33,
+          "1000000Hz": 55.33,
+          "10000000Hz": 34.12
+        }
+      },
+      "psrr_neg": {
+        "OUT_100K": {
+          "100Hz": 95.9,
+          "1000Hz": 96.93,
+          "10000Hz": 94.89,
+          "100000Hz": 82.0,
+          "1000000Hz": 81.21,
+          "10000000Hz": 101.91
+        },
+        "OUT_10M": {
+          "100Hz": 95.91,
+          "1000Hz": 96.95,
+          "10000Hz": 94.9,
+          "100000Hz": 79.02,
+          "1000000Hz": 59.11,
+          "10000000Hz": 38.95
+        }
+      }
+    }
+  },
+  "group3": {
+    "temp_sweep": {
+      "0C": {
+        "op": {
+          "v_vg": 0.8773,
+          "v_n015": 0.615,
+          "v_n011": 2.2859,
+          "v_vo1m": 4.0633,
+          "vds_u2": 1.6709,
+          "vds_jf1": 1.7774,
+          "v_out1": 0.0011,
+          "v_out2": 0.0011,
+          "v_out_10m": 0.0241
+        },
+        "ac": {
+          "OUT_100K": {
+            "av_1k_db": 70.004,
+            "f_lo_hz": 3.384,
+            "f_hi_mhz": 0.0978,
+            "err_10m_db": -62.87,
+            "pk_100k_20m_db": -3.211
+          },
+          "OUT_1M": {
+            "av_1k_db": 70.005,
+            "f_lo_hz": 5.213,
+            "f_hi_mhz": 0.8986,
+            "err_10m_db": -26.967,
+            "pk_100k_20m_db": -0.056
+          },
+          "OUT_10M": {
+            "av_1k_db": 52.369,
+            "f_lo_hz": 3.378,
+            "f_hi_mhz": 13.0947,
+            "err_10m_db": 0.028,
+            "pk_100k_20m_db": 0.203
+          }
+        },
+        "noise": {
+          "OUT_100K": {
+            "10Hz": 1.256,
+            "100kHz": 1.148,
+            "10MHz": 1.165
+          },
+          "OUT_10M": {
+            "10Hz": 1.375,
+            "100kHz": 1.149,
+            "10MHz": 1.166
+          }
+        }
+      },
+      "27C": {
+        "op": {
+          "v_vg": 0.8773,
+          "v_n015": 0.5922,
+          "v_n011": 2.3118,
+          "v_vo1m": 4.0632,
+          "vds_u2": 1.7195,
+          "vds_jf1": 1.7514,
+          "v_out1": 0.0012,
+          "v_out2": 0.0012,
+          "v_out_10m": 0.0209
+        },
+        "ac": {
+          "OUT_100K": {
+            "av_1k_db": 70.004,
+            "f_lo_hz": 3.384,
+            "f_hi_mhz": 0.0978,
+            "err_10m_db": -62.989,
+            "pk_100k_20m_db": -3.211
+          },
+          "OUT_1M": {
+            "av_1k_db": 70.005,
+            "f_lo_hz": 5.213,
+            "f_hi_mhz": 0.8983,
+            "err_10m_db": -27.086,
+            "pk_100k_20m_db": -0.056
+          },
+          "OUT_10M": {
+            "av_1k_db": 52.369,
+            "f_lo_hz": 3.378,
+            "f_hi_mhz": 12.9234,
+            "err_10m_db": -0.067,
+            "pk_100k_20m_db": 0.158
+          }
+        },
+        "noise": {
+          "OUT_100K": {
+            "10Hz": 1.339,
+            "100kHz": 1.219,
+            "10MHz": 1.238
+          },
+          "OUT_10M": {
+            "10Hz": 1.438,
+            "100kHz": 1.22,
+            "10MHz": 1.239
+          }
+        }
+      },
+      "55C": {
+        "op": {
+          "v_vg": 0.8773,
+          "v_n015": 0.5684,
+          "v_n011": 2.3356,
+          "v_vo1m": 4.0632,
+          "vds_u2": 1.7672,
+          "vds_jf1": 1.7276,
+          "v_out1": 0.005,
+          "v_out2": 0.005,
+          "v_out_10m": 0.0182
+        },
+        "ac": {
+          "OUT_100K": {
+            "av_1k_db": 70.004,
+            "f_lo_hz": 3.384,
+            "f_hi_mhz": 0.0978,
+            "err_10m_db": -63.129,
+            "pk_100k_20m_db": -3.211
+          },
+          "OUT_1M": {
+            "av_1k_db": 70.005,
+            "f_lo_hz": 5.213,
+            "f_hi_mhz": 0.8979,
+            "err_10m_db": -27.226,
+            "pk_100k_20m_db": -0.056
+          },
+          "OUT_10M": {
+            "av_1k_db": 52.369,
+            "f_lo_hz": 3.378,
+            "f_hi_mhz": 12.7195,
+            "err_10m_db": -0.211,
+            "pk_100k_20m_db": 0.12
+          }
+        },
+        "noise": {
+          "OUT_100K": {
+            "10Hz": 1.425,
+            "100kHz": 1.292,
+            "10MHz": 1.313
+          },
+          "OUT_10M": {
+            "10Hz": 1.508,
+            "100kHz": 1.293,
+            "10MHz": 1.314
+          }
+        }
+      }
+    },
+    "out10m_step": {
+      "Step_50R_Matched": {
+        "ac_out_10m": {
+          "av_1k_db": 52.369,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 12.9234,
+          "err_10m_db": -0.067,
+          "pk_100k_20m_db": 0.158
+        },
+        "ac_out_10m_amp": {
+          "av_1k_db": 58.39,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 12.9234,
+          "err_10m_db": -0.067,
+          "pk_100k_20m_db": 0.158
+        },
+        "step": {
+          "options": ".options solver=alt method=gear trtol=7",
+          "tran": ".tran 0 2.5u 0 5n",
+          "elapsed_s": 2.5,
+          "npts": 524,
+          "v_base_mv": 20.889,
+          "v_fin_mv": 62.571,
+          "dv_fin_mv": 41.682,
+          "dv_pk_mv": 46.248,
+          "overshoot_pct": 10.96,
+          "tr_10_90_ns": 29.83,
+          "tail_reversals": 15,
+          "tail_max_rebound_mv": 7.3
+        }
+      },
+      "Step_Unterm_115pF": {
+        "ac_out_10m": {
+          "av_1k_db": 58.39,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 12.9413,
+          "err_10m_db": 0.009,
+          "pk_100k_20m_db": 0.234
+        },
+        "ac_out_10m_amp": {
+          "av_1k_db": 58.39,
+          "f_lo_hz": 3.378,
+          "f_hi_mhz": 13.5186,
+          "err_10m_db": 0.542,
+          "pk_100k_20m_db": 0.665
+        },
+        "step": {
+          "options": ".options solver=alt method=gear trtol=7",
+          "tran": ".tran 0 2.5u 0 5n",
+          "elapsed_s": 2.5,
+          "npts": 524,
+          "v_base_mv": 41.776,
+          "v_fin_mv": 125.142,
+          "dv_fin_mv": 83.366,
+          "dv_pk_mv": 93.277,
+          "overshoot_pct": 11.89,
+          "tr_10_90_ns": 30.0,
+          "tail_reversals": 15,
+          "tail_max_rebound_mv": 15.575
+        }
+      }
+    }
+  }
+}

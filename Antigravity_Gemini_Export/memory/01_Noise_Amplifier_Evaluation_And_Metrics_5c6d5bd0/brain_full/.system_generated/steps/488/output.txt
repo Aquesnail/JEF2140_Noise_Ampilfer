@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+
+Name                         LastWriteTime     
+----                         -------------     
+unterm_10m_115p_step.cir     2026/12/20 2:15:07
+coax_115p_50R_step.cir       2026/12/20 2:15:04
+coax_115p_50R_n_OUT_10M.cir  2026/12/20 2:15:02
+coax_115p_50R_n_OUT_1M.cir   2026/12/20 2:14:59
+coax_115p_50R_n_OUT_100K.cir 2026/12/20 2:14:57
+AC_coupled_100uF_50R_op.cir  2026/12/20 2:14:55
+Total elapsed time: 1.610 seconds.
+
+Files loaded:
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\direct_15p_50R_ac.cir
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\BCM847.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\jfex140.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\OPA161x.LIB
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\OPA843_LT2410.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\v6_loads\3V_VGND_3Branch_bias_named.txt
+
+
+

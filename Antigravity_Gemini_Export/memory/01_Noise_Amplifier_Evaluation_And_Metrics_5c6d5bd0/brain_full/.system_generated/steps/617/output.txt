@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+
+Name                             Length
+----                             ------
+3V_VGND_3Branch_bias_named.txt    23464
+AC_coupled_100uF_50R_op.cir        4887
+AC_coupled_100uF_50R_op.log        1934
+AC_coupled_100uF_50R_op.raw       60850
+BCM847.lib                         1529
+coax_115p_50R_ac.cir               4888
+coax_115p_50R_ac.log               1887
+coax_115p_50R_ac.op.raw             512
+coax_115p_50R_ac.raw              87359
+coax_115p_50R_n_OUT_100K.cir       5204
+coax_115p_50R_n_OUT_100K.db       24576
+coax_115p_50R_n_OUT_100K.log       2253
+coax_115p_50R_n_OUT_100K.op.raw   82782
+coax_115p_50R_n_OUT_100K.raw     923550
+coax_115p_50R_n_OUT_10M.cir        5203
+coax_115p_50R_n_OUT_10M.db        24576
+coax_115p_50R_n_OUT_10M.log        2251
+coax_115p_50R_n_OUT_10M.op.raw    82780
+coax_115p_50R_n_OUT_10M.raw      923546
+coax_115p_50R_n_OUT_1M.cir         5202
+coax_115p_50R_n_OUT_1M.db         24576
+coax_115p_50R_n_OUT_1M.log         2249
+coax_115p_50R_n_OUT_1M.op.raw     82778
+coax_115p_50R_n_OUT_1M.raw       923542
+coax_115p_50R_step.cir             5161
+coax_115p_50R_step.db             24576
+coax_115p_50R_step.log             2156
+coax_115p_50R_step.op.raw           866
+coax_115p_50R_step.raw             1878
+coax_115p_comp820p_ac.cir          4890
+coax_115p_comp820p_ac.log          1897
+coax_115p_comp820p_ac.op.raw        517
+coax_115p_comp820p_ac.raw         87361
+DC_coupled_50R_op.cir              4831
+DC_coupled_50R_op.log              1889
+DC_coupled_50R_op.raw             60736
+direct_15p_50R_ac.cir              4886
+direct_15p_50R_ac.log              1889
+direct_15p_50R_ac.op.raw            513
+direct_15p_50R_ac.raw             87359
+jfex140.lib                        2543
+OPA161x.LIB                       17278
+OPA843_LT2410.lib                  4311
+unterm_10m_115p_ac.cir             4915
+unterm_10m_115p_ac.log             1891
+unterm_10m_115p_ac.op.raw           514
+unterm_10m_115p_ac.raw            87362
+unterm_10m_115p_step.cir           5188
+unterm_10m_115p_step.log        1010576
+unterm_10m_115p_step.op.raw         870
+unterm_10m_115p_step.raw          21602
+
+

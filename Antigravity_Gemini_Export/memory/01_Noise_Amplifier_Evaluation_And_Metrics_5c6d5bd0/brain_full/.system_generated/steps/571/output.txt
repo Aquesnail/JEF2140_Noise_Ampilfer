@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+=== FLAGS touching VIN / Vg / x < -1400 ===
+  FLAG -1888 -160 0
+  FLAG -1888 -336 +10V
+  FLAG -2048 416 VIN
+  FLAG -1296 1584 Vg
+  FLAG -1600 416 Vg
+  FLAG -1344 416 Vg
+  FLAG -2816 144 7V
+  FLAG -3040 768 -3V
+  FLAG -2048 592 0
+  FLAG -2816 224 0
+  FLAG -3040 848 0
+
+=== WIRES with min(x1,x2) < -1400 ===
+  WIRE -1888 -272 -1888 -336
+  WIRE -1888 -160 -1888 -192
+  WIRE -1600 416 -2048 416
+  WIRE -2048 480 -2048 416
+  WIRE -2048 592 -2048 560
+  WIRE -1296 1584 -1408 1584
+
+=== SYMBOLS with x < -1400 ===
+  SYMBOL voltage -1888 -288 R0 | SYMATTR InstName V1 | SYMATTR Value 10V
+  SYMBOL voltage -2048 464 R0 | SYMATTR Value "" | SYMATTR Value2 AC 1
+  SYMBOL voltage -2816 128 R0 | SYMATTR InstName V3 | SYMATTR Value 7V
+  SYMBOL voltage -3040 752 R0 | SYMATTR InstName V4 | SYMATTR Value -3V

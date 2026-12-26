@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+C:\Program Files\KiCad\10.0\bin\kicad-cli.exe
+Warning: schematic has annotation errors, please use the schematic editor to fix them
+Warning: schematic has annotation errors, please use the schematic editor to fix them

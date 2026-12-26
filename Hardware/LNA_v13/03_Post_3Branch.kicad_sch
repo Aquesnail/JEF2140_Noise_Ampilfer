@@ -4968,7 +4968,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 213.36 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -5047,7 +5047,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 40.64 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -5203,7 +5203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5361,7 +5361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 132.08 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -6294,7 +6294,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 55.88 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6373,7 +6373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6452,7 +6452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 355.6 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -6610,7 +6610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7101,7 +7101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 200.66 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7277,7 +7277,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 147.32 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -8201,7 +8201,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 160.02 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -9626,7 +9626,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 185.42 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9867,7 +9867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 111.76 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -10115,7 +10115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10385,7 +10385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10455,7 +10455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF C0G"
+		(property "Value" "100nF 25V X7R"
 			(at 325.12 240.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10466,7 +10466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 322.58 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -10835,7 +10835,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF C0G"
+		(property "Value" "100nF 25V X7R"
 			(at 373.38 240.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10846,7 +10846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 370.84 238.76 0)
 			(hide yes)
 			(show_name no)

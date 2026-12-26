@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+len: 6538 first non-ascii: [194, 167, 194, 167]
+Valid UTF-8, has section: True

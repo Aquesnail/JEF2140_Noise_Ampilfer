@@ -1,0 +1,13 @@
+Duration: 26s
+Command exited with code 0.
+
+Command output:
+v13_as_is             : UGF=29.18 MHz, PM=40.95 deg
+no_R_in_u1_with_FB    : UGF=57.99 MHz, PM=87.53 deg
+with_R_in_u1_no_FB    : UGF=29.19 MHz, PM=40.96 deg
+no_R_in_u1_no_FB      : UGF=58.01 MHz, PM=87.54 deg
+OUT_10M noise (model KF) R_in_b3=0.001: 1Hz=10.853 | 10Hz=1.770 | 100Hz=1.301 | 1kHz=1.279 nV/rtHz
+OUT_10M noise (model KF) R_in_b3=100R : 1Hz=10.972 | 10Hz=1.840 | 100Hz=1.311 | 1kHz=1.280 nV/rtHz
+OUT_10M noise (model KF) R_in_b3=220R : 1Hz=11.277 | 10Hz=2.011 | 100Hz=1.337 | 1kHz=1.284 nV/rtHz
+OUT_10M noise (model KF) R_in_b3=330R : 1Hz=11.701 | 10Hz=2.234 | 100Hz=1.372 | 1kHz=1.288 nV/rtHz
+OUT_10M noise (model KF) R_in_b3=470R : 1Hz=12.418 | 10Hz=2.583 | 100Hz=1.433 | 1kHz=1.295 nV/rtHz

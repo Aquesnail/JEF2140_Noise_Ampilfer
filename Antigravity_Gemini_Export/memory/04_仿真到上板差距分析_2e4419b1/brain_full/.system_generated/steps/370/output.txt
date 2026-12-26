@@ -1,0 +1,44 @@
+Duration: 12s
+Command exited with code 0.
+
+Command output:
+Warning: schematic has annotation errors, please use the schematic editor to fix them
+=== LCSC_SYMS ===
+=== ERC SUMMARY ===
+{'returncode': 0}
+=== LNA_Test SHEETS ===
+  1 / -> LNA.kicad_sch
+  2 /Composite_AMP/ -> Composite_AMP.kicad_sch
+  3 /Composite_AMP1/ -> Composite_AMP.kicad_sch
+  4 /Power/ -> Power.kicad_sch
+  5 /Sallen-Key_Filter/ -> Filter.kicad_sch
+  6 /GainNet/ -> GainNet.kicad_sch
+  7 /Bias/ -> Bias.kicad_sch
+  8 /relay_2-3/ -> relay_2-2.kicad_sch
+  9 /GainNet/relay_2-4/ -> relay_2-2.kicad_sch
+  10 /relay_2-4/ -> relay_2-2.kicad_sch
+  11 /relay_2-5/ -> relay_2-2.kicad_sch
+  12 /IN1_HighFreq/ -> IN1_HighFreq.kicad_sch
+  13 /IN2_LowFreq/ -> IN2_LowFreq.kicad_sch
+  14 /Direct/ -> Direct.kicad_sch
+  15 /MCU/ -> MCU.kicad_sch
+=== KiCad 10 BUILT-IN SYMBOL CHECK ===
+  JFE2140   : ['Transistor_FET:JFE2140D', 'Transistor_FET:JFE2140D_1_1', 'Transistor_FET:JFE2140D_2_1', 'Transistor_FET:JFE2140D_3_0']
+  OPA1611   : []
+  OPA1612   : ['Amplifier_Operational:OPA1612AxD']
+  OPA843    : ['Amplifier_Operational:OPA843xD', 'Amplifier_Operational:OPA843xDBV']
+  MMBFJ309  : []
+  BCM847    : []
+  BC847BS   : ['Transistor_BJT:BC847BS']
+  BAV199    : ['Diode:BAV199DW']
+  BAV99     : ['Diode:BAV99', 'Diode:BAV99_0_1', 'Diode:BAV99_1_1', 'Diode:BAV99S']
+  S1M       : ['Diode:US1M', 'Memory_NVRAM:MB85RS1MT']
+  G6K       : ['Memory_RAM:W9812G6KH-5', 'Memory_RAM:W9812G6KH-5_1_1', 'Memory_RAM:W9812G6KH-6', 'Memory_RAM:W9812G6KH-6I', 'Relay:Omron_G6K-2', 'Relay:Omron_G6KU-2']
+  TPS7A49   : []
+  TPS7A30   : []
+  TPS7A47   : ['Regulator_Linear:TPS7A4701xRGW', 'Regulator_Linear:TPS7A4701xRGW_0_1', 'Regulator_Linear:TPS7A4701xRGW_1_1']
+  TPS7A33   : ['Regulator_Linear:TPS7A3301RGW', 'Regulator_Linear:TPS7A3301RGW_0_1', 'Regulator_Linear:TPS7A3301RGW_1_1']
+  TPS7A02   : []
+  LT3042    : ['Regulator_Linear:LT3042xMSE', 'Regulator_Linear:LT3042xMSE_0_1', 'Regulator_Linear:LT3042xMSE_1_1']
+  LT3045    : ['Regulator_Linear:LT3045xDD', 'Regulator_Linear:LT3045xDD_0_1', 'Regulator_Linear:LT3045xDD_1_1', 'Regulator_Linear:LT3045xMSE']
+  LT3094    : ['Regulator_Linear:LT3094xDD', 'Regulator_Linear:LT3094xMSE']

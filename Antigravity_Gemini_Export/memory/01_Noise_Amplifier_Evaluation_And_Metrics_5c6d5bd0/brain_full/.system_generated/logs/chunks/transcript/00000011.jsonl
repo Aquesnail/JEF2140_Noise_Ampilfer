@@ -1,0 +1,1 @@
+2140_Noise_Ampilfer.git\ncd JEF2140_Noise_Ampilfer\ngit fetch --all --tags\n```\n打开新对话时，直接让助手先读 [HANDOFF_CONTEXT.md](file:///c:/Projects/JEF2140_Noise_Ampilfer/HANDOFF_CONTEXT.md) 即可无缝继续（LTspice 首次打开前记得把 `<仓库根>\\Simulation\\models` 添加进 `Settings → Search Paths`）。"}

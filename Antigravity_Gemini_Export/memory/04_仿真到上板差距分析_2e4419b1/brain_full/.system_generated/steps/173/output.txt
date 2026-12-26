@@ -1,0 +1,41 @@
+Duration: 5m57s
+Command exited with code 0.
+
+Command output:
+ASC vs CIR max diff: 0.000e+00 dB | {'gain_100k': 70.00157277, 'gain_1m': 69.999514021, 'gain_10m': 52.3638897959}
+AC Rs=0  100K:102.00kHz 1M:0.986MHz 10M:11.981MHz | Zin@10Hz=215.07k
+AC Rs=50 100K:102.00kHz 1M:0.986MHz 10M:11.756MHz (10M=-1.470dB)
+Tian U5   : {'t_1k_db': 88.96, 'diff_db': -0.219, 'ugf_mhz': 11.348, 'pm_deg': 49.37, 'gm_db': None}
+Tian U1   : {'t_1k_db': 99.09, 'diff_db': 0.0, 'ugf_mhz': 57.847, 'pm_deg': 87.53, 'gm_db': None}
+Tian U_BUF: {'t_1k_db': 99.15, 'diff_db': -0.0, 'ugf_mhz': 33.908, 'pm_deg': 46.81, 'gm_db': None}
+Tian U_B1 : {'t_1k_db': 61.08, 'diff_db': -0.011, 'ugf_mhz': 21.221, 'pm_deg': 73.34, 'gm_db': None}
+Tian U_B2a: {'t_1k_db': 79.12, 'diff_db': -0.036, 'ugf_mhz': 22.619, 'pm_deg': 75.37, 'gm_db': None}
+Tian U_B2b: {'t_1k_db': 81.04, 'diff_db': -0.047, 'ugf_mhz': 19.637, 'pm_deg': 71.75, 'gm_db': None}
+Tian U_B3 : {'t_1k_db': 80.77, 'diff_db': -2.511, 'ugf_mhz': 27.052, 'pm_deg': 83.72, 'gm_db': 22.45}
+Step 100uV: {'os_pct': 5.86, 'tr_ns': 31.47, 'tail_mv': 0.0694}
+Corner NOM (27C): op={'Vds_U2': 1.374, 'Vds_JF1': 1.3516, 'U5_CM': 0.6828, 'U1_CM': 2.5199} | f_hi=11.754 err10M=-1.47 pkMid=0.0 | PM=49.37
+Corner M1  (27C): op={'Vds_U2': 1.1738, 'Vds_JF1': 1.5492, 'U5_CM': 0.6841, 'U1_CM': 2.5199} | f_hi=11.879 err10M=-1.348 pkMid=0.0 | PM=48.54
+Corner M2  (27C): op={'Vds_U2': 1.1448, 'Vds_JF1': 1.5975, 'U5_CM': 0.6665, 'U1_CM': 2.5202} | f_hi=11.88 err10M=-1.328 pkMid=0.0 | PM=48.84
+Corner M3  (27C): op={'Vds_U2': 1.1891, 'Vds_JF1': 1.1282, 'U5_CM': 0.6894, 'U1_CM': 2.5199} | f_hi=9.057 err10M=-3.841 pkMid=-0.0 | PM=54.55
+Corner SHG (0C): op={'Vds_U2': 1.5239, 'Vds_JF1': 1.3775, 'U5_CM': 0.6827, 'U1_CM': 2.5199} | f_hi=17.669 err10M=2.157 pkMid=2.614 | PM=37.16
+Noise: {'model': {'OUT_100K': {'1Hz': 10.018, '10Hz': 1.687, '100Hz': 1.29, '1kHz': 1.277, '100kHz': 1.276, '1MHz': 1.277, '10MHz': 1.293}, 'OUT_10M': {'1Hz': 11.277, '10Hz': 2.011, '100Hz': 1.337, '1kHz': 1.284, '100kHz': 1.278, '1MHz': 1.278, '10MHz': 1.295}}, 'ds': {'OUT_100K': {'1Hz': 12.074, '10Hz': 2.696, '100Hz': 1.451, '1kHz': 1.295, '100kHz': 1.277, '1MHz': 1.277, '10MHz': 1.293}, 'OUT_10M': {'1Hz': 13.138, '10Hz': 2.91, '100Hz': 1.493, '1kHz': 1.301, '100kHz': 1.278, '1MHz': 1.278, '10MHz': 1.295}}}
+FB xfer: {'pos_6V': {'max_db': -0.0011, 'at_100k': -9.2, 'at_1m': -28.3, 'at_10m': -58.0}, 'neg_6V': {'max_db': -0.0006, 'at_100k': -9.1, 'at_1m': -28.1, 'at_10m': -58.0}}
+PSRR NOM +6V_FE OUT_10M: {'100Hz': 128.2, '1kHz': 113.6, '10kHz': 97.7, '100kHz': 86.1, '1MHz': 85.2, '10MHz': 94.7}
+PSRR NOM -6V_FE OUT_10M: {'100Hz': 139.4, '1kHz': 120.2, '10kHz': 100.9, '100kHz': 89.3, '1MHz': 88.3, '10MHz': 96.6}
+PSRR M1  +6V_FE OUT_10M: {'100Hz': 110.2, '1kHz': 114.4, '10kHz': 97.7, '100kHz': 86.1, '1MHz': 85.2, '10MHz': 94.6}
+PSRR M1  -6V_FE OUT_10M: {'100Hz': 109.0, '1kHz': 124.1, '10kHz': 100.9, '100kHz': 89.3, '1MHz': 88.3, '10MHz': 96.5}
+OOB B1_2mV_500kHz: {'amp_min': -1.788, 'amp_max': 1.785, 'dc_shift_mv': -0.023}
+OOB B1_5mV_1MHz: {'amp_min': -2.306, 'amp_max': 2.303, 'dc_shift_mv': -0.195}
+OOB B2_5mV_5MHz: {'b2a_min': -0.678, 'b2a_max': 0.675, 'b2b_min': -0.983, 'b2b_max': 0.986, 'dc_shift_mv': 3.488}
+FS 3.5mVpk: {'swing': [-1.4336, 1.4715], 'thd_pct': '0.000000'}
+OL 10m : {'I_b1_ma': 0.04, 'I_b2_ma': 0.0, 'I_buf_ma': 0.0, 'I_b2b_ma': 3.6, 'I_b3_ma': 0.06, 'Vid_843_v': 0.4545, 'p6v_bnc_mv': 0.49, 'n6v_bnc_mv': 0.49, 'out10m': [-1.937, 1.786]}
+OL 100m: {'I_b1_ma': 4.27, 'I_b2_ma': 3.62, 'I_buf_ma': 0.01, 'I_b2b_ma': 4.53, 'I_b3_ma': 10.47, 'Vid_843_v': 0.8804, 'p6v_bnc_mv': 6.74, 'n6v_bnc_mv': 6.83, 'out10m': [-1.94, 1.791]}
+OL 1   : {'I_b1_ma': 5.99, 'I_b2_ma': 5.36, 'I_buf_ma': 1.13, 'I_b2b_ma': 6.01, 'I_b3_ma': 10.48, 'Vid_843_v': 0.887, 'p6v_bnc_mv': 11.74, 'n6v_bnc_mv': 12.08, 'out10m': [-1.94, 1.791]}
+Startup/Off B1_simul            : {'I_B1_ma': 5.97, 'I_B2_ma': 5.33, 'I_BUF_ma': 1.18, 'I_U1_ma': 1.41, 'I_U15_ma': 1.41}
+Startup/Off B2_FE_first         : {'I_B1_ma': 6.18, 'I_B2_ma': 6.18, 'I_BUF_ma': 6.18, 'I_U1_ma': 1.41, 'I_U15_ma': 1.41}
+Startup/Off B4_post_drop        : {'I_B1_ma': 5.93, 'I_B2_ma': 5.9, 'I_BUF_ma': 6.05, 'I_U1_ma': 0.0, 'I_U15_ma': 0.0}
+Startup/Off B5_FE_sym_1ms       : {'I_B1_ma': 4.6, 'I_B2_ma': 3.95, 'I_BUF_ma': 0.0, 'I_U1_ma': 4.0, 'I_U15_ma': 4.0}
+Startup/Off B6_FE_sym_5ms       : {'I_B1_ma': 3.71, 'I_B2_ma': 3.03, 'I_BUF_ma': 0.05, 'I_U1_ma': 3.69, 'I_U15_ma': 3.69}
+Startup/Off B7_FE_neg_first_1ms : {'I_B1_ma': 3.68, 'I_B2_ma': 3.0, 'I_BUF_ma': 0.05, 'I_U1_ma': 0.03, 'I_U15_ma': 0.03}
+
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\SIGNOFF_V13_RESULTS.md in 356.6 s

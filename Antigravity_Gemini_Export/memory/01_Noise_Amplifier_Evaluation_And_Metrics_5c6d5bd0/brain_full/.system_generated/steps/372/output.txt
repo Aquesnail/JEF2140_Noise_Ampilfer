@@ -1,0 +1,14 @@
+Duration: 2m33s
+Command exited with code 0.
+
+Command output:
+=== SchemeA_OPA1612Buf ===
+  NOISE OUT_100K: 1Hz=1.989  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_1M  : 1Hz=1.989  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_10M : 1Hz=4.487  10Hz=1.409  100kHz=1.211 nV/rtHz
+  AC    OUT_10M : 1k=58.39dB  10M=59.37dB (+0.98)  peak=+1.04dB  f_hi=13.59MHz
+=== SchemeC_SplitVSUM ===
+  NOISE OUT_100K: 1Hz=1.985  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_1M  : 1Hz=1.986  10Hz=1.308  100kHz=1.211 nV/rtHz
+  NOISE OUT_10M : 1Hz=6.297  10Hz=1.506  100kHz=1.211 nV/rtHz
+  AC    OUT_10M : 1k=58.39dB  10M=58.89dB (+0.50)  peak=+0.58dB  f_hi=13.59MHz

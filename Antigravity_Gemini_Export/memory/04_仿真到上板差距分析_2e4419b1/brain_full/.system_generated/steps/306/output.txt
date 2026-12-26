@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+ M HANDOFF_CONTEXT.md
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+ M Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+ M Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+ M Simulation/No_Virtual_GND/README.md
+ M Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt
+?? Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md
+?? Simulation/No_Virtual_GND/tests/p1_envelope_v13/
+?? Simulation/No_Virtual_GND/tests/signoff_v13/
+---TEMP CHECK---
+---UNTRACKED CONTENTS---
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\SIGNOFF_V13_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13\P1_ENVELOPE_V13_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13\run_p1_envelope_v13.py
+---DIFF STAT---
+warning: in the working copy of 'Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir', LF will be replaced by CRLF the next time Git touches it
+ HANDOFF_CONTEXT.md                                 |  69 ++---
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 42966 -> 57102 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     | 106 ++++---
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  90 ++++--
+ .../New_3Branch_with_7V_RC_Filter.cir              |  90 ++++--
+ Simulation/No_Virtual_GND/README.md                |  73 ++---
+ Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt   | 308 +++++++++++----------
+ 7 files changed, 431 insertions(+), 305 deletions(-)

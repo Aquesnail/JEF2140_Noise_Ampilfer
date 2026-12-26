@@ -1,0 +1,18 @@
+Command exited with code 1.
+
+Command output:
+read len: 14205
+netlist rc=0
+sim rc=1
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\_test_open.net(105): File not found.
+.lib BCM847.lib
+     ^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\_test_open.net(106): File not found.
+.lib jfex140.lib
+     ^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\_test_open.net(107): File not found.
+.lib OPA161x.LIB
+     ^^^^^^^^^^^
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\_test_open.net(108): File not found.
+.lib OPA843_LT2410.lib
+     ^^^^^^^^^^^^^^^^^

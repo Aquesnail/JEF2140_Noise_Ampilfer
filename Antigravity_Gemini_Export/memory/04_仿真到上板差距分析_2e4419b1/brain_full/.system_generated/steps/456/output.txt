@@ -1,0 +1,144 @@
+Command exited with code 0.
+
+Command output:
+Total components: 218 | Missing FP: []
+
+=== 1. LDO PowerPAD & Negative-Rail Polarity Checks ===
+  [PASS] U501 IN(8): got='+2S_SW' exp='+2S_SW'
+  [PASS] U501 EN(5): got='+2S_SW' exp='+2S_SW'
+  [PASS] U501 OUT(1): got='6V_FE' exp='6V_FE'
+  [PASS] U501 GND(4): got='GND' exp='GND'
+  [PASS] U501 PowerPAD(9): got='GND' exp='GND'
+  [PASS] U502 IN(8): got='-2S_SW' exp='-2S_SW'
+  [PASS] U502 EN(5): got='-2S_SW' exp='-2S_SW'
+  [PASS] U502 OUT(1): got='-6V_FE' exp='-6V_FE'
+  [PASS] U502 GND(4): got='GND' exp='GND'
+  [PASS] U502 PowerPAD(9): got='GND' exp='GND'
+  [PASS] U503 IN(8): got='+2S_SW' exp='+2S_SW'
+  [PASS] U503 EN(5): got='+2S_SW' exp='+2S_SW'
+  [PASS] U503 OUT(1): got='5V_POST' exp='5V_POST'
+  [PASS] U503 GND(4): got='GND' exp='GND'
+  [PASS] U503 PowerPAD(9): got='GND' exp='GND'
+  [PASS] U504 IN(8): got='-2S_SW' exp='-2S_SW'
+  [PASS] U504 EN(5): got='-2S_SW' exp='-2S_SW'
+  [PASS] U504 OUT(1): got='-5V_POST' exp='-5V_POST'
+  [PASS] U504 GND(4): got='GND' exp='GND'
+  [PASS] U504 PowerPAD(9): got='GND' exp='GND'
+
+=== 2. Polarized Tantalum C119051 Polarity Audit ===
+  [PASS] C203  (+)->/FE_CH1/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C204  (+)->/FE_CH1/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C205  (+)->/FE_CH1/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C207  (+)->/FE_CH1/VG     (+0.53V) | (-)->GND            (+0.00V) | dV=0.53V
+  [PASS] C208  (+)->/FE_CH1/VG     (+0.53V) | (-)->GND            (+0.00V) | dV=0.53V
+  [PASS] C303  (+)->/FE_CH2/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C304  (+)->/FE_CH2/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C305  (+)->/FE_CH2/N_TB   (-1.48V) | (-)->-6V_FE_FILT    (-6.00V) | dV=4.52V
+  [PASS] C307  (+)->/FE_CH2/VG     (+0.53V) | (-)->GND            (+0.00V) | dV=0.53V
+  [PASS] C308  (+)->/FE_CH2/VG     (+0.53V) | (-)->GND            (+0.00V) | dV=0.53V
+  [PASS] C501  (+)->+2S_SW         (+7.40V) | (-)->GND            (+0.00V) | dV=7.40V
+  [PASS] C502  (+)->+3V3           (+3.30V) | (-)->GND            (+0.00V) | dV=3.30V
+  [PASS] C506  (+)->+2S_SW         (+7.40V) | (-)->GND            (+0.00V) | dV=7.40V
+  [PASS] C507  (+)->6V_FE          (+6.00V) | (-)->GND            (+0.00V) | dV=6.00V
+  [PASS] C510  (+)->GND            (+0.00V) | (-)->-2S_SW         (-7.40V) | dV=7.40V
+  [PASS] C511  (+)->GND            (+0.00V) | (-)->-6V_FE         (-6.00V) | dV=6.00V
+  [PASS] C514  (+)->+2S_SW         (+7.40V) | (-)->GND            (+0.00V) | dV=7.40V
+  [PASS] C515  (+)->5V_POST        (+5.00V) | (-)->GND            (+0.00V) | dV=5.00V
+  [PASS] C518  (+)->GND            (+0.00V) | (-)->-2S_SW         (-7.40V) | dV=7.40V
+  [PASS] C519  (+)->GND            (+0.00V) | (-)->-5V_POST       (-5.00V) | dV=5.00V
+  [PASS] C521  (+)->6V_FE_FILT     (+6.00V) | (-)->GND            (+0.00V) | dV=6.00V
+  [PASS] C522  (+)->6V_FE_FILT     (+6.00V) | (-)->GND            (+0.00V) | dV=6.00V
+  [PASS] C523  (+)->6V_FE_FILT     (+6.00V) | (-)->GND            (+0.00V) | dV=6.00V
+  [PASS] C531  (+)->GND            (+0.00V) | (-)->-6V_FE_FILT    (-6.00V) | dV=6.00V
+  [PASS] C532  (+)->GND            (+0.00V) | (-)->-6V_FE_FILT    (-6.00V) | dV=6.00V
+  [PASS] C533  (+)->GND            (+0.00V) | (-)->-6V_FE_FILT    (-6.00V) | dV=6.00V
+  [PASS] C541  (+)->5V_POST_FILT   (+5.00V) | (-)->GND            (+0.00V) | dV=5.00V
+  [PASS] C542  (+)->5V_POST_FILT   (+5.00V) | (-)->GND            (+0.00V) | dV=5.00V
+  [PASS] C543  (+)->5V_POST_FILT   (+5.00V) | (-)->GND            (+0.00V) | dV=5.00V
+  [PASS] C551  (+)->GND            (+0.00V) | (-)->-5V_POST_FILT  (-5.00V) | dV=5.00V
+  [PASS] C552  (+)->GND            (+0.00V) | (-)->-5V_POST_FILT  (-5.00V) | dV=5.00V
+  [PASS] C553  (+)->GND            (+0.00V) | (-)->-5V_POST_FILT  (-5.00V) | dV=5.00V
+  [PASS] C561  (+)->6V_JFET        (+5.86V) | (-)->GND            (+0.00V) | dV=5.86V
+  [PASS] C562  (+)->6V_JFET        (+5.86V) | (-)->GND            (+0.00V) | dV=5.86V
+  [PASS] C563  (+)->6V_JFET        (+5.86V) | (-)->GND            (+0.00V) | dV=5.86V
+  [PASS] C604  (+)->+3V3           (+3.30V) | (-)->GND            (+0.00V) | dV=3.30V
+  [PASS] C605  (+)->+3V3           (+3.30V) | (-)->GND            (+0.00V) | dV=3.30V
+
+=== 3. Clamp Diodes & Active Protection Checks ===
+  [PASS] LBAV199LT1G D103 pin1: got='GND' exp='GND'
+  [PASS] LBAV199LT1G D103 pin2: got='GND' exp='GND'
+  [PASS] LBAV199LT1G D103 pin3: got='VIN_INT' exp='VIN_INT'
+  [PASS] BAV99 D401 pin1: got='GND' exp='GND'
+  [PASS] BAV99 D401 pin2: got='GND' exp='GND'
+  [PASS] BAV99 D401 pin3: got='/03_Post_3Branch/B3_INP' exp='/03_Post_3Branch/B3_INP'
+  [PASS] S1M anti-parallel D101(K)/D102(A): got=('/01_Input_Protect/VIN_AC', '/01_Input_Protect/VIN_AC') exp=('/01_Input_Protect/VIN_AC', '/01_Input_Protect/VIN_AC')
+  [PASS] S1M anti-parallel D101(A)/D102(K): got=('GND', 'GND') exp=('GND', 'GND')
+
+=== 4. Dual FE Channel & Post-Stage Critical Checks ===
+  [PASS] FE_CH1 JFE VCH(3): got='6V_JFET' exp='6V_JFET'
+  [PASS] FE_CH1 JFE VCL(7): got='-6V_FE_FILT' exp='-6V_FE_FILT'
+  [PASS] FE_CH1 U_AMP V+(8)/V-(4): got=('6V_FE_FILT', '-6V_FE_FILT') exp=('6V_FE_FILT', '-6V_FE_FILT')
+  [PASS] FE_CH1 C206 ties U_TAIL_INP to -6V_FE_FILT: got=('/FE_CH1/U_TAIL_INP', '-6V_FE_FILT') exp=('/FE_CH1/U_TAIL_INP', '-6V_FE_FILT')
+  [PASS] FE_CH1 R208 val: got='1K' exp='1K'
+  [PASS] FE_CH1 C202 val: got='3.9pF C0G' exp='3.9pF C0G'
+  [PASS] FE_CH1 Q_TAIL C1==C2: got=True exp=True
+  [PASS] FE_CH1 Q_TAIL B1==B2: got=True exp=True
+  [PASS] FE_CH1 Q_TAIL E1==E2: got=True exp=True
+  [PASS] FE_CH1 Q_CAS1 S->JFE_D1: got='/FE_CH1/D_JFE_P' exp='/FE_CH1/D_JFE_P'
+  [PASS] FE_CH1 Q_CAS2 S->JFE_D2: got='/FE_CH1/D_JFE_M' exp='/FE_CH1/D_JFE_M'
+  [PASS] FE_CH1 Q_CAS1 D->U_AMP IN-: got='/FE_CH1/VO_M' exp='/FE_CH1/VO_M'
+  [PASS] FE_CH1 Q_CAS2 D->U_AMP IN+: got='/FE_CH1/VO_P' exp='/FE_CH1/VO_P'
+  [PASS] FE_CH2 JFE VCH(3): got='6V_JFET' exp='6V_JFET'
+  [PASS] FE_CH2 JFE VCL(7): got='-6V_FE_FILT' exp='-6V_FE_FILT'
+  [PASS] FE_CH2 U_AMP V+(8)/V-(4): got=('6V_FE_FILT', '-6V_FE_FILT') exp=('6V_FE_FILT', '-6V_FE_FILT')
+  [PASS] FE_CH2 C306 ties U_TAIL_INP to -6V_FE_FILT: got=('/FE_CH2/U_TAIL_INP', '-6V_FE_FILT') exp=('/FE_CH2/U_TAIL_INP', '-6V_FE_FILT')
+  [PASS] FE_CH2 R308 val: got='1K' exp='1K'
+  [PASS] FE_CH2 C302 val: got='3.9pF C0G' exp='3.9pF C0G'
+  [PASS] FE_CH2 Q_TAIL C1==C2: got=True exp=True
+  [PASS] FE_CH2 Q_TAIL B1==B2: got=True exp=True
+  [PASS] FE_CH2 Q_TAIL E1==E2: got=True exp=True
+  [PASS] FE_CH2 Q_CAS1 S->JFE_D1: got='/FE_CH2/D_JFE_P' exp='/FE_CH2/D_JFE_P'
+  [PASS] FE_CH2 Q_CAS2 S->JFE_D2: got='/FE_CH2/D_JFE_M' exp='/FE_CH2/D_JFE_M'
+  [PASS] FE_CH2 Q_CAS1 D->U_AMP IN-: got='/FE_CH2/VO_M' exp='/FE_CH2/VO_M'
+  [PASS] FE_CH2 Q_CAS2 D->U_AMP IN+: got='/FE_CH2/VO_P' exp='/FE_CH2/VO_P'
+  [PASS] U_B1 (U401) != U_BUF (U403): got=True exp=True
+  [PASS] R_in_b1=680R, R_in_b2=680R, R_in_b2b=680R, R_in_buf=470R, R_in_b3=220R: got=('680R', '680R', '680R', '470R', '220R MELF') exp=('680R', '680R', '680R', '470R', '220R MELF')
+  [PASS] K101 11==21: got=True exp=True
+  [PASS] K101 14==24: got=True exp=True
+  [PASS] K102 11==21: got=True exp=True
+  [PASS] K102 14==24: got=True exp=True
+
+=== 5. Confirmed LCSC Part Counts ===
+  C119051   : 37x
+  C12740    : 1x
+  C1581022  : 10x
+  C16430    : 2x
+  C19330    : 4x
+  C3014317  : 1x
+  C33835    : 2x
+  C51704730 : 24x
+  C53330308 : 2x
+  C54560861 : 1x
+  C58012    : 4x
+
+ALL ELECTRICAL & POLARITY CHECKS PASSED!
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-01_Input_Protect.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-FE_CH1.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-FE_CH2.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-03_Post_3Branch.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-04_Power_4Rail.svg'.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\lna_v13_svgs\LNA_v13-05_MCU_Control.svg'.
+Done.
+
+Name                          Length
+----                          ------
+LNA_v13-01_Input_Protect.svg  754150
+LNA_v13-03_Post_3Branch.svg  1304427
+LNA_v13-04_Power_4Rail.svg   1724829
+LNA_v13-05_MCU_Control.svg   1311099
+LNA_v13-FE_CH1.svg            772890
+LNA_v13-FE_CH2.svg            778118
+LNA_v13.svg                   864559
+
+

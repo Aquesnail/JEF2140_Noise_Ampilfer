@@ -1,0 +1,42 @@
+Duration: 4m38s
+Command exited with code 0.
+
+Command output:
+=== 1. P0-1: +-6V_FE POWER-OFF WITH R_in_u1=1K ===
+  sym_1ms        : peak I(R_in_u1)=3.98mA | I(R_in_b1)=4.63mA
+  sym_5ms        : peak I(R_in_u1)=3.69mA | I(R_in_b1)=3.72mA
+  neg_first_1ms  : peak I(R_in_u1)=0.03mA | I(R_in_b1)=3.69mA
+
+=== 2. P0-2 & P0-3: OVERLOAD WITH R_in_b2b=680R & R_in_b3=220R/330R + BAV199 ===
+  rb3=220R 3.5m : I(B2b)= 0.34mA | I(B3)= 0.02mA | Vid(OPA843)=0.00V | OUT10M=[-1.434,+1.472]V
+  rb3=220R 10m  : I(B2b)= 3.60mA | I(B3)= 0.05mA | Vid(OPA843)=0.46V | OUT10M=[-1.937,+1.786]V
+  rb3=220R 100m : I(B2b)= 4.53mA | I(B3)= 9.62mA | Vid(OPA843)=1.07V | OUT10M=[-1.939,+1.788]V
+  rb3=220R 1    : I(B2b)= 6.01mA | I(B3)= 9.82mA | Vid(OPA843)=1.08V | OUT10M=[-1.940,+1.788]V
+  rb3=330R 3.5m : I(B2b)= 0.34mA | I(B3)= 0.02mA | Vid(OPA843)=0.00V | OUT10M=[-1.435,+1.470]V
+  rb3=330R 10m  : I(B2b)= 3.60mA | I(B3)= 0.05mA | Vid(OPA843)=0.45V | OUT10M=[-1.937,+1.786]V
+  rb3=330R 100m : I(B2b)= 4.53mA | I(B3)= 6.48mA | Vid(OPA843)=1.05V | OUT10M=[-1.939,+1.788]V
+  rb3=330R 1    : I(B2b)= 6.01mA | I(B3)= 6.61mA | Vid(OPA843)=1.06V | OUT10M=[-1.940,+1.788]V
+
+=== 3. P0-3 & P0-4: AC BANDWIDTH, NOISE & OUT-OF-BAND RIPPLE ===
+  rb3=220R: f_100k=93.6kHz | f_1m=0.708MHz | f_10m=11.761MHz (10M=-1.47dB) | en(100k/10M)=1.2777/1.2959 nV/rtHz
+  rb3=330R: f_100k=93.6kHz | f_1m=0.708MHz | f_10m=11.713MHz (10M=-1.51dB) | en(100k/10M)=1.2783/1.2966 nV/rtHz
+  OOB 2mV_500kHz : B1_AMP=[-1.79,+1.78]V | B2b=[-4.71,+4.69]V | OUT_100K DC=-57.51mV p2p=987.7mV
+  OOB 5mV_1MHz   : B1_AMP=[-2.31,+2.30]V | B2b=[-2.88,+4.68]V | OUT_100K DC=+31.41mV p2p=656.1mV
+
+=== 4. P0-5: -6V_FE DECOUPLING OPTIONS (PSRR- ON OUT_10M + DC DROP) ===
+  neg_filt=none       : PSRR-(100/1k/100k/1M/10M) = [139.4, 120.2, 80.2, 60.2, 39.5] dB
+  neg_filt=tail_15R: ERR lfer\Simulation\models\BAV199.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\BCM847.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\jfex140.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA161x.LIB
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA843_LT2410.lib
+
+
+  neg_filt=fb_all     : PSRR-(100/1k/100k/1M/10M) = [139.4, 120.2, 100.2, 111.4, 89.7] dB
+  neg_filt=rc_2r2_all: ERR lfer\Simulation\models\BAV199.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\BCM847.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\jfex140.lib
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA161x.LIB
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\models\OPA843_LT2410.lib
+
+

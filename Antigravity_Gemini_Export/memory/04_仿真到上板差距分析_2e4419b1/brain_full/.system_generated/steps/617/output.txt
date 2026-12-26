@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+Footprints on disk: 218
+Total footprint courtyard/pad area: 1682 mm^2 (at 35% density -> 4807 mm^2 = 69x69 mm)
+  Group 1xx:  19 parts, raw area =    329 mm^2
+  Group 2xx:  30 parts, raw area =    190 mm^2
+  Group 3xx:  30 parts, raw area =    190 mm^2
+  Group 4xx:  56 parts, raw area =    415 mm^2
+  Group 5xx:  67 parts, raw area =    354 mm^2
+  Group 6xx:  16 parts, raw area =    202 mm^2
+
+Key / large parts:
+  J101   VIN_SMA                   1.6 x   9.4 mm  (SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount)
+  J401   OUT_100K                  1.6 x   9.4 mm  (SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount)
+  J402   OUT_1M                    1.6 x   9.4 mm  (SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount)
+  J403   OUT_10M                   1.6 x   9.4 mm  (SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount)
+  J501   BAT_2S+2S                 6.7 x   1.9 mm  (JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical)
+  J601   SWD                       1.7 x   9.3 mm  (PinHeader_1x04_P2.54mm_Vertical)
+  JP201  VG_SEL                    3.6 x   1.5 mm  (SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm)
+  JP301  VG_SEL                    3.6 x   1.5 mm  (SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm)
+  K101   G6KU-2F-Y DC3             8.8 x   8.4 mm  (Relay_DPDT_Omron_G6K-2F-Y)
+  K102   G6KU-2F-Y DC3             8.8 x   8.4 mm  (Relay_DPDT_Omron_G6K-2F-Y)
+  Q201   JFE2140D                  6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  Q202   MMBFJ309                  3.0 x   2.5 mm  (C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR)
+  Q203   MMBFJ309                  3.0 x   2.5 mm  (C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR)
+  Q204   BCM847BS                  2.7 x   1.6 mm  (SOT-363_SC-70-6)
+  Q301   JFE2140D                  6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  Q302   MMBFJ309                  3.0 x   2.5 mm  (C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR)
+  Q303   MMBFJ309                  3.0 x   2.5 mm  (C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR)
+  Q304   BCM847BS                  2.7 x   1.6 mm  (SOT-363_SC-70-6)
+  SW101  RESET_1K                  8.5 x   6.5 mm  (SW_PUSH_6mm)
+  SW501  PWR_DPDT                  6.4 x   4.7 mm  (SW_CK_JS202011CQN_DPDT_Straight)
+  SW601  MODE_BTN                  8.5 x   6.5 mm  (SW_PUSH_6mm)
+  U201   OPA1612AxD                6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U301   OPA1612AxD                6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U401   OPA1612AxD                6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U402   OPA1612AxD                6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U403   OPA1612AxD                6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U404   OPA843xD                  6.9 x   4.4 mm  (SOIC-8_3.9x4.9mm_P1.27mm)
+  U501   TPS7A4901DGNR             5.8 x   2.5 mm  (HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm_ThermalVias)
+  U502   TPS7A3001DGNR             5.8 x   2.5 mm  (HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm_ThermalVias)
+  U503   TPS7A4901DGNR             5.8 x   2.5 mm  (HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm_ThermalVias)
+  U504   TPS7A3001DGNR             5.8 x   2.5 mm  (HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm_ThermalVias)
+  U505   HR73L33V                  3.5 x   3.7 mm  (C54560861_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR)
+  U601   STM32G071C8Ux             8.0 x   8.0 mm  (C3014317_UFQFPN-48_L7_0-W7_0-P0_50-BL-EP5_6)
+  U602   116B                      2.4 x   3.3 mm  (C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL)
+  U603   116B                      2.4 x   3.3 mm  (C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL)

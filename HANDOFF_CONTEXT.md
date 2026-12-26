@@ -28,7 +28,7 @@
 | 路径（相对仓库根） | 说明 |
 | :--- | :--- |
 | `HANDOFF_CONTEXT.md` | 本交接文档（`v14` 封板基线） |
-| `Hardware/LNA_v13/` | **唯一活 KiCad 10 工程**（`rev v14`：`C102–C106` `5×470nF C0G`、`R105=1M`、`Q204/Q304=BC847C SOT-23`、`R213/R313=1K`、`C213/C313=47pF C0G`、`C401/403=10uF BP`、`K103/K401=GAQY221S`、`R606/607=300R`、`PB2 COMP1/2`；ERC `0` error，228 器件） |
+| `Hardware/LNA_v13/` | **唯一活 KiCad 10 工程**（`rev v14`：`C102–C106` `5×470nF C0G`、`R105=1M`、`Q204/Q304=BC847C SOT-23`、`R213/R313=1K 0402`、`C213/C313=47pF C0G 0402`、`C207/C307=22uF 10V Tant 3216-18`、47R+20C 已缩 `0402`、`C401/403=10uF BP`、`K103/K401=GAQY221S`；ERC `0` error，226 器件） |
 | `Hardware/LNA_v13/libs/project/lna_v13_parts.kicad_sym` | 项目自定义符号库（已含 `GAQY221S`、`Omron_G6KU-2` 等） |
 | `Hardware/archive/LNA_pre_v10/`、`LNA_Test_pre_v10/` | 归档旧版（v10 前拓扑，勿用） |
 | `Simulation/models/` | 唯一共享模型库（`BAV199/BC847(已修子电路引脚)/BCM847/jfex140/OPA161x/OPA843_LT2410` 等） |
@@ -37,6 +37,7 @@
 | `Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md` | **`v14` 封板报告（首选入口：全量签核指标、BOM 变更、KiCad 签核、Layout 铁律）** |
 | `Simulation/No_Virtual_GND/tests/signoff_v14/verify_v14.py` | **`v14` 终版一键可复现校验脚本**（自动定位 LTspice，零污染） |
 | `Simulation/No_Virtual_GND/tests/bjt_corner_v14/` | **`v14` 单管 `BC847` 全工艺角验证脚本与报告**（`run_bjt_corner_v14.py` + `BJT_CORNER_V14_RESULTS.md`） |
+| `Simulation/No_Virtual_GND/docs/V14_Layout_Passives_And_TailServo_Notes.md` | **`v14` 尾流环方案 A 详析 + 全板阻容 `0402` 瘦身与 `VG` 贴片钽电容记录**（47 颗 `0603` 电阻 + 20 颗电容已缩 `0402`，`C207/C307` 已换 `22 µF 10 V` `3216` 钽电容） |
 | `Simulation/No_Virtual_GND/docs/V13_R3_Final_Freeze_Report.md` | `v13-r3` 历史封板报告（`D402` + BOM 瘦身 + 精简纠偏） |
 | `Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md` | `v13` 原始 5 P0 + 2 P1 加固报告 |
 
@@ -83,6 +84,7 @@
   4. **`GAQY221S` 串联顺序**：严格按 **`VIN_AC → R110 (100 Ω) → K103`** 与 **`VSUM → R420 (100 Ω) → K401`** 布线，把 `6 pF` 关断电容隔在 `100 Ω` 之后；`K103` 与 `K401` 物理分离，数字线 `K103_LED/K401_LED` 远离模拟前级。
   5. **`U_B1` 与 `U_BUF` 禁共封装**（已分拆至 `U401/U403`）；**`BUF_OUT → R416 → U404 (OPA843)` `< 5 mm` 且 `In1.Cu` 挖空**（保 `U_BUF PM = 45.70°`），`D401/D402` 紧贴 `U404` Pin 2/3。
   6. **`VO1±/VO2±` 远离 `OUT1/OUT2` 且底层挖空**；`OUT_10M` 丝印标注含直流偏置（接无隔直频谱仪须外接 50 Ω DC Block）。
+  7. **阻容 `0402` 瘦身与 `VG` 钽电容（已同步原理图）**：详见 [V14_Layout_Passives_And_TailServo_Notes.md](Simulation/No_Virtual_GND/docs/V14_Layout_Passives_And_TailServo_Notes.md)——47 颗电阻（Zone B 14 颗推荐采购 `0402` 薄膜，`R210/310` 保留 `0603`，16 颗 `MELF` 与 12 颗高功率/脉冲 `0603` 不动）+ 20 颗电容（含 17 颗电源/数字 `100 nF 25V X7R`、`C201/301`、`C608`）已批量改为 `0402`；`VG` 旁路已合并为每路 1 颗 `C207/C307`（`22 µF 10 V` 贴片钽电容 `CP_EIA-3216-18_Kemet-A`，Pin 1 `+` 接 `VG`、Pin 2 `-` 接 `GND`）。
 - **首板必测**：真实 `HD2/HD3`；`1–10 Hz` 实板噪底与热电势漂移；`100 µV` 阶跃过冲（`> 15%` 换 `C55/C56 = 22 pF`）；`COMP1/2 + GAQY221S` 实板触发阈值与防抖时序；低温 `|V_id(OPA843)|`。
 
 ---

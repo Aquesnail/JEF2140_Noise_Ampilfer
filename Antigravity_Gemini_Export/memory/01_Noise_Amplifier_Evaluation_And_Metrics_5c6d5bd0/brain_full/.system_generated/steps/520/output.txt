@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+Updated New_3Branch_100k_1M_10M.cir -> v7
+Updated New_3Branch_with_7V_RC_Filter.cir -> v7
+Updated New_3Branch_Noise_Breakdown.cir -> v7
+Updated New_3Branch_100k_1M_10M.asc -> v7 (added Rser_10M=50R)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\v7_asc_preview_b3.png (1241x544)
+Saved report + 4 figures to C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs
+v7 ASC->NET AC (unterminated) rc=0
+  Total elapsed time: 1.838 seconds.
+  gain_100k: mag(V(OUT_100K))=(70.0056726538dB,0°) at 1000
+  gain_1m: mag(V(OUT_1M))=(70.0068597786dB,0°) at 1000
+  gain_10m: mag(V(OUT_10M))=(58.390005718dB,0°) at 1000
+v7 ASC->NET AC (50R terminated) rc=0
+  Total elapsed time: 1.770 seconds.
+  gain_100k: mag(V(OUT_100K))=(70.0056726538dB,0°) at 1000
+  gain_1m: mag(V(OUT_1M))=(70.0068597786dB,0°) at 1000
+  gain_10m: mag(V(OUT_10M))=(52.3692367206dB,0°) at 1000

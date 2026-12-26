@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Get-Content : Cannot find path 'C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\New_3Branch_100k_1M_10M.lo
+g' because it does not exist.
+At line:1 char:411
++ ... M_10M.net"; Get-Content "C:\Projects\JEF2140_Noise_Ampilfer\Simulatio ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Projects\JEF...100k_1M_10M.log:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 

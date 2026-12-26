@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+MMBFJ309 (D=3.81,-5.08; S=3.81,5.08; G=-3.81,0):
+  Q202 rot=180 at (143.51, 106.68): {'D': (139.7, 101.6), 'S': (139.7, 111.76), 'G': (147.32, 106.68)}
+  Q203 mirror=y rot=180? Wait mirror=x: {'D': (175.26, 101.6), 'S': (175.26, 111.76), 'G': (167.64, 106.68)}
+  Wait! Q203 with rot=0 mirror=x puts D at (175.26, 101.60) TOP, S at (175.26, 111.76) BOTTOM, G at (167.64, 106.68) LEFT!
+  Q202 with rot=180 puts D at (139.70, 101.60) TOP, S at (139.70, 111.76) BOTTOM, G at (147.32, 106.68) RIGHT!
+  EXACT SYMMETRY FACE-TO-FACE!
+
+JFE2140D (U1: D=2.54,5.08; S=2.54,-5.08; G=-5.08,0):
+  Q201A rot=0    at (137.16, 134.62): {'D': (139.7, 129.54), 'S': (139.7, 139.7), 'G': (132.08, 134.62)}
+  Q201B mirror=y at (177.80, 134.62): {'D': (175.26, 129.54), 'S': (175.26, 139.7), 'G': (182.88, 134.62)}
+  EXACT VERTICAL ALIGNMENT: x=139.70 and x=175.26!

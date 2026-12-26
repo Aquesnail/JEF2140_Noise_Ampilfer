@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+=== v4 symbols with x >= 100 ===
+  C3 block: ['SYMATTR Value 2.2K', 'SYMBOL cap -1328 624 R0', 'SYMATTR InstName C3', 'SYMATTR Value 100nF', 'SYMBOL res -1168 400 R90', 'WINDOW 0 0 56 VBottom 2']
+  SYMBOL res 144 400 R0 | SYMATTR InstName R1 | SYMATTR Value 10R
+  SYMBOL res 144 320 R0 | SYMATTR InstName R2 | SYMATTR Value 390R
+  SYMBOL res 144 1568 R0 | SYMATTR InstName R23 | SYMATTR Value 10R
+  SYMBOL res 144 1488 R0 | SYMATTR InstName R24 | SYMATTR Value 390R
+  SYMBOL res 800 192 R90 | SYMATTR InstName R25 | SYMATTR Value 470R
+  SYMBOL BCM847DS 416 160 R0 | SYMATTR InstName U17
+  SYMBOL res 464 240 R0 | SYMATTR InstName R30 | SYMATTR Value 620R
+  SYMBOL res 464 48 R0 | SYMATTR InstName R31 | SYMATTR Value 30R
+  SYMBOL cap 688 192 R90 | SYMATTR InstName C17 | SYMATTR Value 220µF | SYMATTR SpiceLine Lser=20nH
+  SYMBOL BCM847DS 416 1328 R0 | SYMATTR InstName U18
+  SYMBOL res 464 1408 R0 | SYMATTR InstName R47 | SYMATTR Value 620R
+  SYMBOL res 464 1216 R0 | SYMATTR InstName R54 | SYMATTR Value 30R
+  SYMBOL res 704 288 R90 | SYMATTR InstName R26 | SYMATTR Value 500K
+  SYMBOL res 608 240 R90 | SYMATTR InstName R56 | SYMATTR Value 5R
+  SYMBOL res 608 1408 R90 | SYMATTR InstName R46 | SYMATTR Value 5R
+  SYMBOL cap 688 96 R90 | SYMATTR InstName C30 | SYMATTR Value 100nF | SYMATTR SpiceLine Lser=1nH
+  C3 block: ['WINDOW 0 0 32 VBottom 2', 'WINDOW 3 32 32 VTop 2', 'SYMATTR InstName C30', 'SYMATTR Value 100nF', 'SYMATTR SpiceLine Lser=1nH', 'SYMBOL res 848 1408 R90']
+  SYMBOL res 848 1408 R90 | SYMATTR InstName R57 | SYMATTR Value 470R
+  SYMBOL cap 736 1408 R90 | SYMATTR InstName C31 | SYMATTR Value 220µF | SYMATTR SpiceLine Lser=20nH
+  C3 block: ['WINDOW 0 0 32 VBottom 2', 'WINDOW 3 32 32 VTop 2', 'SYMATTR InstName C31', 'SYMATTR Value 220µF', 'SYMATTR SpiceLine Lser=20nH', 'SYMBOL res 752 1504 R90']
+  SYMBOL res 752 1504 R90 | SYMATTR InstName R58 | SYMATTR Value 500K
+  SYMBOL cap 736 1312 R90 | SYMATTR InstName C32 | SYMATTR Value 100nF | SYMATTR SpiceLine Lser=1nH
+  C3 block: ['WINDOW 0 0 32 VBottom 2', 'WINDOW 3 32 32 VTop 2', 'SYMATTR InstName C32', 'SYMATTR Value 100nF', 'SYMATTR SpiceLine Lser=1nH', 'SYMBOL cap 688 16 R90']
+  SYMBOL cap 688 16 R90 | SYMATTR InstName C35 | SYMATTR Value 220µF | SYMATTR SpiceLine Lser=20nH
+  C3 block: ['WINDOW 0 0 32 VBottom 2', 'WINDOW 3 32 32 VTop 2', 'SYMATTR InstName C35', 'SYMATTR Value 220µF', 'SYMATTR SpiceLine Lser=20nH', 'SYMBOL cap 736 1616 R90']
+  SYMBOL cap 736 1616 R90 | SYMATTR InstName C36 | SYMATTR Value 220µF | SYMATTR SpiceLine Lser=20nH
+  C3 block: ['WINDOW 0 0 32 VBottom 2', 'WINDOW 3 32 32 VTop 2', 'SYMATTR InstName C36', 'SYMATTR Value 220µF', 'SYMATTR SpiceLine Lser=20nH', 'SYMBOL res -1024 1440 R0']
+=== v4 TEXT lines ===
+  TEXT -280 16 Left 2 ;.ac dec 100 10m 100Meg
+  TEXT -1032 -800 Left 2 ;.tran 0 100s 0 startup
+  TEXT -280 -64 Left 2 ;.op
+  TEXT -944 -512 Left 2 ;.op
+  TEXT -1048 -360 Left 2 ;.model RELAY SW(Ron=10m Roff=100Meg Vt=0.5)
+  TEXT -968 -840 Left 2 ;.noise V(OUT5) V2 dec 100 0.1 100MEG
+  TEXT -280 1184 Left 2 ;.ac dec 100 10m 100Meg
+  TEXT -288 1144 Left 2 ;.tran 0 100s 0
+  TEXT -280 1104 Left 2 ;.op
+  TEXT -968 -936 Left 2 ;.ac dec 600 10m 100Meg
+  TEXT -968 -984 Left 2 !.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+  TEXT -968 -1032 Left 2 ;.save V(VIN) V(VGND) V(OUT1) V(OUT2) V(OUT3)
+  TEXT -968 -1080 Left 2 ;.options solver=norm numdgt=15
+  TEXT -968 -1128 Left 2 ;.meas AC gain_1k FIND mag(V(OUT3)/V(VIN,VGND)) AT=1k
+  TEXT -968 -1176 Left 2 ;.meas AC gain_10meg FIND mag(V(OUT3)/V(VIN,VGND)) AT=10Meg
+  TEXT -968 -896 Left 2 ;.savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s
+  TEXT 8 -488 Left 2 !.model MMBFJ309 NJF(Beta=4.682m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-2.075\n+ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u\n+ Vk=74.1 Cgd=6.2p M=0.3622 Pb=0.5 Fc=0.5 Cgs=6.2p Kf=3.19e-18 Af=1)
+  TEXT -2560 -256 Left 2 ;PULSE(0 10 5ms 1ms 1ms 100 1000)
+  TEXT -992 -752 Left 2 ;.options method=gear
+  TEXT -968 -688 Left 2 ;.tran 0 2ms 0
+  TEXT -2248 648 Left 2 ;PULSE(0 0.001 10us 1ns 1ns 50us 100us)
+  TEXT -688 -592 Left 2 ;.nodeset V(VGND)=3 V(VGND_5V)=5\n.nodeset V(OUT3)=5 V(N001)=5\n.nodeset V(OUT4)=5 V(N003)=5 V(N002)=5
+  TEXT -488 -840 Left 2 !.noise V(OUT1) V2 dec 100 1HZ 100Meg
+  TEXT -496 -808 Left 2 ;.noise V(OUT4) V2 dec 100 1 100Meg
+  TEXT 1032 -112 Left 2 ;偏置电流有点大，这里R48,R53一定一定一定要比较严格的匹配，要不然中点误差会很大
+  TEXT 416 480 Left 2 ;这里用普通铝电解就够了,记得加陶瓷，铝电解ESL大且电解液中电荷移动有时间
+  TEXT 416 520 Left 2 ;为了降低两路之间失配的影响，都进行了隔直处理
+=== Check built-in res.asy / cap.asy ===
+Found sym dir: C:\Users\GoodUser\AppData\Local\LTspice\lib\sym
+--- res.asy ---
+  LINE Normal 16 88 16 96
+  LINE Normal 0 80 16 88
+  LINE Normal 32 64 0 80
+  LINE Normal 0 48 32 64
+  LINE Normal 32 32 0 48
+  LINE Normal 16 16 16 24
+  LINE Normal 16 24 32 32
+  WINDOW 0 36 40 Left 2
+  WINDOW 3 36 76 Left 2
+  PIN 16 16 NONE 0
+  PIN 16 96 NONE 0
+--- cap.asy ---
+  LINE Normal 16 36 16 64
+  LINE Normal 16 28 16 0
+  LINE Normal 0 28 32 28
+  LINE Normal 0 36 32 36
+  WINDOW 0 24 8 Left 2
+  WINDOW 3 24 56 Left 2
+  PIN 16 0 NONE 0
+  PIN 16 64 NONE 0

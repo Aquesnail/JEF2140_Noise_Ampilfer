@@ -1,0 +1,18 @@
+Duration: 20s
+Command exited with code 0.
+
+Command output:
+New_3Branch_100k_1M_10M.cir rc=0
+
+out_100k_1k: mag(V(OUT_100K))=(70.0046961679dB,0掳) at 1000
+out_1m_1k: mag(V(OUT_1M))=(70.0049573768dB,0掳) at 1000
+out_10m_1k: mag(V(OUT_10M))=(58.3890280536dB,0掳) at 1000
+PSRR_JFET_Mismatch_WorstCase.cir rc=0
+m_10: mag(V(OUT_10M))=(-11.3127094131dB,0掳) at 10
+m_1k: mag(V(OUT_10M))=(-71.7591410403dB,0掳) at 1000
+m_100k: mag(V(OUT_10M))=(-10.2680653504dB,0掳) at 100000
+m_1m: mag(V(OUT_10M))=(9.62977421408dB,0掳) at 1000000
+m_10m: mag(V(OUT_10M))=(27.2255523098dB,0掳) at 10000000
+py_compile rc=0
+
+

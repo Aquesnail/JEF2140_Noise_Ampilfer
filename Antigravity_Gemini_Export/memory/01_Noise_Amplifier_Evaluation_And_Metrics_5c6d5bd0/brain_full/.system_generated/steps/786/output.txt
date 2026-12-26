@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+ M .gitignore
+ M HANDOFF_CONTEXT.md
+warning: in the working copy of 'HANDOFF_CONTEXT.md', LF will be replaced by CRLF the next time Git touches it
+[main b9373d4] docs(handoff): update HANDOFF_CONTEXT.md for cross-PC v9 handoff and ignore *.net
+ 2 files changed, 135 insertions(+), 125 deletions(-)
+To github.com:Aquesnail/JEF2140_Noise_Ampilfer.git
+   8849169..b9373d4  main -> main
+## main...origin/main
+b9373d4 (HEAD -> main, origin/main, origin/HEAD) docs(handoff): update HANDOFF_CONTEXT.md for cross-PC v9 handoff and ignore *.net
+8849169 (tag: sim-v9-signoff, origin/sim/v9-signoff, sim/v9-signoff) sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+841d10f sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)

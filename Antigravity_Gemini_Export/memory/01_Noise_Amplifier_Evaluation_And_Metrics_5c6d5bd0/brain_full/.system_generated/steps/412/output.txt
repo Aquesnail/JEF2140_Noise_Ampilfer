@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+
+Name                      Length LastWriteTime     
+----                      ------ -------------     
+v6_startup_tran.cir         4700 2026/12/20 1:49:58
+v6_startup_tran.log         3601 2026/12/20 1:50:07
+v6_startup_tran.op.raw     82280 2026/12/20 1:50:07
+v6_startup_tran.raw    437992384 2026/12/20 1:51:47
+Gmin = 4.71868e-07
+vernier = 0.197116
+Gmin = 3.09426e-07
+vernier = 0.262821
+vernier = 0.350428
+Gmin = 1.56469e-07
+vernier = 0.467238
+vernier = 0.622983
+Gmin = 5.42344e-08
+vernier = 0.830644
+Gmin = 1.02385e-08
+vernier = 1
+Gmin = 1.1379e-09
+Gmin = 1.22181e-10
+Gmin = 1.3119e-11
+Gmin = 1.40865e-12
+Gmin = 1.51252e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+
+

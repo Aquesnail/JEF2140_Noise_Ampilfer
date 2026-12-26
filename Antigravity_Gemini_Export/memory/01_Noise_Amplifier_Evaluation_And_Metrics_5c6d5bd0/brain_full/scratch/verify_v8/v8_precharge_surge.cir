@@ -1,0 +1,27 @@
+* v8 +12V Hot-Plug PRECHARGE Surge Verification (R_run_sw open -> R_pre=100R)
+.lib BAV199.lib
+Vsrc IN_SRC 0 PULSE(0 12 1u 1u 1u 50m 100m)
+Rsrc IN_SRC VIN 0.5
+R_pre VIN VIN_PRE 100R
+Cin1a VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1b VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1c VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin1d VIN_PRE VIN_AC 2.2uF Rser=25m Lser=6nH
+Cin_hf1 VIN_PRE VIN_AC 100nF Rser=10m Lser=1nH
+Cin_hf2 VIN_PRE VIN_AC 10nF Rser=10m Lser=0.8nH
+Rbias_ac VIN_AC 0 1Meg
+R_relay VIN_AC VIN_INT 0.1
+C_relay VIN_INT 0 2pF
+R_bleed VIN_INT 0 10Meg
+Vprot_sens VIN_INT PROT_N 0
+X_Dprot 0 0 PROT_N BAV199
+Rgate VIN_INT GATE_EQ 5
+Ciss GATE_EQ 0 26pF
+.tran 0 10m 0 1u
+.save V(VIN_INT) I(Vprot_sens)
+.meas TRAN v_pk MAX V(VIN_INT) FROM=0 TO=10m
+.meas TRAN i_pk MAX abs(I(Vprot_sens)) FROM=0 TO=10m
+.meas TRAN v_1m FIND V(VIN_INT) AT=1m
+.meas TRAN v_5m FIND V(VIN_INT) AT=5m
+.meas TRAN v_10m FIND V(VIN_INT) AT=10m
+.end

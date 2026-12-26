@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+At line:35 char:52
++     ref = re.search(r'\(property \"Reference\" \"([^\"]+)\"', m.group ...
++                                                    ~
+Missing type name after '['.
+At line:53 char:2
++ "
++  ~
+Missing closing ')' in expression.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingTypename
+ 

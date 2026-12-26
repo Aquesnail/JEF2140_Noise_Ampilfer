@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Projects\JEF2140_Noise_Ampilfer\.gitignore starting at line 36 (+2/-0 lines).

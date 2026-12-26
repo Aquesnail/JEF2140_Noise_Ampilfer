@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+71d9106
+Switched to a new branch 'sim/v9-signoff'
+71d9106 (HEAD -> sim/v9-signoff, tag: sim-v8-baseline, sim/v8-input-ac-coupling, main) sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca (sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs

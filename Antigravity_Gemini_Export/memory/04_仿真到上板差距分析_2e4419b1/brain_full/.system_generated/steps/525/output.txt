@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+ALL AUDIT CHECKS PASSED! comps=218, tantalum_C119051_verified=37, missing_fp=0, single_pin_nets=0

@@ -1,0 +1,196 @@
+Command exited with code 0.
+
+Command output:
+=== LBAV199 / BAV199 in LNA_Test ===
+  D4 BAV199DW Package_TO_SOT_SMD:SOT-363_SC-70-6
+    net Net-(D4A-A1) <- [('D4', '1')]
+    net Net-(D4A-K2) <- [('D4', '2')]
+    net Net-(D4A-K3A4) <- [('D4', '6')]
+  D1 BAV199DW Package_TO_SOT_SMD:SOT-363_SC-70-6
+    net Net-(D1A-A1) <- [('D1', '1')]
+    net Net-(D1A-K2) <- [('D1', '2')]
+    net Net-(D1A-K3A4) <- [('D1', '6')]
+  D2 BAV199DW Package_TO_SOT_SMD:SOT-363_SC-70-6
+    net Net-(D1A-A1) <- [('D2', '1')]
+    net Net-(D1A-K2) <- [('D2', '2')]
+    net Net-(D1A-K3A4) <- [('D2', '6')]
+  D3 BAV199DW Package_TO_SOT_SMD:SOT-363_SC-70-6
+    net +10V <- [('D3', '2')]
+    net /Direct/OUT_Direct <- [('D3', '6')]
+    net GND <- [('D3', '1')]
+
+=== STM32G071 (48 pins) ===
+   1: PC13                   bidirectional @(-33.02 -12.7 0)
+   2: PC14-OSC32_IN          bidirectional @(-33.02 -15.24 0)
+   3: PC15-OSC32_OUT         bidirectional @(-33.02 -17.78 0)
+   4: VBAT                   power_in      @(-5.08 40.64 270)
+   5: VREF+                  power_in      @(0 40.64 270)
+   6: VDD                    power_in      @(5.08 40.64 270)
+   7: VSS                    power_in      @(0 -38.1 90)
+   8: PF0-OSC_IN             bidirectional @(22.86 -22.86 180)
+   9: PF1-OSC_OUT            bidirectional @(22.86 -25.4 180)
+  10: PF2-NRST               bidirectional @(22.86 -27.94 180)
+  11: PA0                    bidirectional @(-33.02 27.94 0)
+  12: PA1                    bidirectional @(-33.02 25.4 0)
+  13: PA2                    bidirectional @(-33.02 7.62 0)
+  14: PA3                    bidirectional @(-33.02 5.08 0)
+  15: PA4                    bidirectional @(-33.02 2.54 0)
+  16: PA5                    bidirectional @(-33.02 0 0)
+  17: PA6                    bidirectional @(-33.02 -2.54 0)
+  18: PA7                    bidirectional @(-33.02 -5.08 0)
+  19: PB0                    bidirectional @(22.86 27.94 180)
+  20: PB1                    bidirectional @(22.86 25.4 180)
+  21: PB2                    bidirectional @(22.86 7.62 180)
+  22: PB10                   bidirectional @(22.86 22.86 180)
+  23: PB11                   bidirectional @(22.86 20.32 180)
+  24: PB12                   bidirectional @(22.86 17.78 180)
+  25: PB13                   bidirectional @(22.86 15.24 180)
+  26: PB14                   bidirectional @(22.86 12.7 180)
+  27: PB15                   bidirectional @(22.86 10.16 180)
+  28: PA8                    bidirectional @(-33.02 -7.62 0)
+  29: PA9                    bidirectional @(-33.02 -10.16 0)
+  30: PC6                    bidirectional @(-33.02 -20.32 0)
+  31: PC7                    bidirectional @(-33.02 -22.86 0)
+  32: PA10                   bidirectional @(-33.02 22.86 0)
+  33: PA11                   bidirectional @(-33.02 20.32 0)
+  34: PA12                   bidirectional @(-33.02 17.78 0)
+  35: PA13-SYS_SWDIO         bidirectional @(-33.02 15.24 0)
+  36: PA14-BOOT0-SYS_SWCLK   input         @(-33.02 12.7 0)
+  37: PA15                   bidirectional @(-33.02 10.16 0)
+  38: PD0                    bidirectional @(22.86 -12.7 180)
+  39: PD1                    bidirectional @(22.86 -15.24 180)
+  40: PD2                    bidirectional @(22.86 -17.78 180)
+  41: PD3                    bidirectional @(22.86 -20.32 180)
+  42: PB3                    bidirectional @(22.86 5.08 180)
+  43: PB4                    bidirectional @(22.86 2.54 180)
+  44: PB5                    bidirectional @(22.86 0 180)
+  45: PB6                    bidirectional @(22.86 -2.54 180)
+  46: PB7                    bidirectional @(22.86 -5.08 180)
+  47: PB8                    bidirectional @(22.86 -7.62 180)
+  48: PB9                    bidirectional @(22.86 -10.16 180)
+
+=== DPDT / Toggle / Slide switches ===
+  Button_Switch_THT.pretty: ['SW_CK_JS202011AQN_DPDT_Angled.kicad_mod', 'SW_CK_JS202011CQN_DPDT_Straight.kicad_mod', 'SW_E-Switch_EG2219_DPDT_Angled.kicad_mod', 'SW_Push_2P2T_Toggle_CK_PVA2OAH5xxxxxxV2.kicad_mod', 'SW_Push_2P2T_Toggle_CK_PVA2xxH1xxxxxxV2.kicad_mod', 'SW_Push_2P2T_Toggle_CK_PVA2xxH2xxxxxxV2.kicad_mod', 'SW_Push_2P2T_Toggle_CK_PVA2xxH3xxxxxxV2.kicad_mod', 'SW_Push_2P2T_Toggle_CK_PVA2xxH4xxxxxxV2.kicad_mod', 'SW_Push_2P2T_Vertical_E-Switch_800UDP8P1A1M6.kicad_mod', 'SW_PUSH_E-Switch_FS5700DP_DPDT.kicad_mod']
+  Button_Switch_SMD.pretty: ['SW_DPDT_CK_JS202011JCQN.kicad_mod', 'SW_SPDT_Shouhan_MSK12C02.kicad_mod']
+
+=== Film cap footprints P5/P7.5/P10 ===
+  P7.5: ['C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.0mm_W3.0mm_P7.50mm_FKS3_FKP3.kicad_mod', 'C_Rect_L10.0mm_W3.0mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.0mm_W4.0mm_P7.50mm_FKS3_FKP3.kicad_mod', 'C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.0mm_W5.0mm_P5.00mm_P7.50mm.kicad_mod', 'C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.3mm_W5.0mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.3mm_W5.7mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.3mm_W7.2mm_P7.50mm_MKS4.kicad_mod']
+  P5.0: ['C_Rect_L10.0mm_W5.0mm_P5.00mm_P7.50mm.kicad_mod', 'C_Rect_L7.0mm_W2.0mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W2.5mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W3.5mm_P2.50mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W3.5mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W4.5mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W6.0mm_P5.00mm.kicad_mod', 'C_Rect_L7.0mm_W6.5mm_P5.00mm.kicad_mod', 'C_Rect_L7.2mm_W11.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2.kicad_mod', 'C_Rect_L7.2mm_W2.5mm_P5.00mm.kicad_mod']
+  P10.0: ['C_Rect_L11.0mm_W2.8mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W3.4mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W3.5mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W4.2mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W4.3mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W5.1mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W5.3mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W6.3mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W6.4mm_P10.00mm_MKT.kicad_mod', 'C_Rect_L11.0mm_W7.3mm_P10.00mm_MKT.kicad_mod']
+
+=== MSOP-8-1EP / HVSSOP-8 ===
+['MSOP-8-1EP_3x3mm_P0.65mm_EP1.5x1.8mm.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.5x1.8mm_ThermalVias.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm_ThermalVias.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.95x2.15mm.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP1.95x2.15mm_ThermalVias.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP2.5x3mm_Mask1.73x2.36mm.kicad_mod', 'MSOP-8-1EP_3x3mm_P0.65mm_EP2.5x3mm_Mask1.73x2.36mm_ThermalVias.kicad_mod', 'HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm.kicad_mod', 'HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm_ThermalVias.kicad_mod']
+
+=== Symbol check for LBAV199LT1G internal graphics ===
+
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 1.27 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "LBAV199LT1G"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "lcsc_footprints:C12740_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811021215_LRC-LBAV199LT1G_C12740.pdf"
+      (at -2.286 0.127 0)
+      (effects
+        (font (size 1.27 1.27))
+        (hide yes)
+      )
+    )
+    (property "Description" "LBAV199LT1G"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+        (hide yes)
+      )
+    )
+    (property "LCSC" "C12740"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+        (hide yes)
+      )
+    )
+    (property "Manufacturer" "LRC(乐山无线电)"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+        (hide yes)
+      )
+    )
+    (symbol "LBAV199LT1G_1_1"
+      (polyline
+        (pts
+          (xy -2.54000508001016 -2.54000508001016)
+          (xy -5.08001016002032 -0.0)
+          (xy -7.62001524003048 -2.54000508001016)
+          (xy -2.54000508001016 -2.54000508001016)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -7.366014732029464 -0.0)
+          (xy -2.54000508001016 -0.0)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54000508001016 -0.0)
+          (xy 5.08001016002032 -2.54000508001016)
+          (xy 7.62001524003048 -0.0)
+          (xy 2.54000508001016 -0.0)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 7.366014732029464 -2.54000508001016)
+          (xy 2.54000508001016 -2.54000508001016)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -5.08001016002032 -0.0)
+          (xy -5.08001016002032 2.54000508001016)
+          (xy 5.08001016002032 2.54000508001016)
+          (xy 5.08001016002032 -0.0)
+        )
+        (stroke (width 0) (type default) (color 0 0 0 0))
+        (fill (type none))
+
+
+=== Passive FP exact checks ===
+  OK   Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod
+  OK   Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod
+  OK   Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod
+  OK   Resistor_SMD.pretty/R_MiniMELF_MMA-0204.kicad_mod
+  OK   Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod
+  OK   Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod
+  OK   Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod
+  OK   Capacitor_Tantalum_SMD.pretty/CP_EIA-3216-18_Kemet-A.kicad_mod
+  OK   Capacitor_THT.pretty/CP_Radial_D8.0mm_P3.50mm.kicad_mod
+  OK   Capacitor_THT.pretty/CP_Radial_D6.3mm_P2.50mm.kicad_mod
+
+LNA_v13 exists? False

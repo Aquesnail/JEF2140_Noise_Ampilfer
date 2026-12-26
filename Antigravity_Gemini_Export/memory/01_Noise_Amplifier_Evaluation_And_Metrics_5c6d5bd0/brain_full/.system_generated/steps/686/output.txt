@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+149: FLAG -1888 -160 0
+153: FLAG -2048 416 VIN
+180: FLAG -2816 144 7V
+202: FLAG -2048 592 0
+205: FLAG -2816 224 0
+246: SYMBOL voltage -2048 464 R0
+367: SYMBOL voltage -2816 128 R0

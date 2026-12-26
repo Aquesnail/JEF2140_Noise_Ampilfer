@@ -1,0 +1,20 @@
+Duration: 14s
+Command exited with code 1.
+
+Command output:
+
+=== 1. REGENERATE NAMED-ONLY BIAS FILE ===
+  [OK] Regenerated 3V_VGND_3Branch_bias_named.txt in 10.52s: kept 880/900 nodes, V(7v_jfet)=6.827705964 V
+
+=== 2. END-TO-END .ASC -> .NET VERIFICATION ===
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v9.py", line 438, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v9.py", line 430, in main
+    summary["asc_to_net"] = verify_asc_to_net()
+                            ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v9.py", line 249, in verify_asc_to_net
+    assert re.search(r"(?im)^Cfilt_10u\s+7V_JFET\s+0\s+10uF\b.*Rser=20m", net_txt), "Cfilt_10u mismatch!"
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Cfilt_10u mismatch!

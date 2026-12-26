@@ -1,0 +1,19 @@
+The search for ""C1581022" LCSC OR 立创商城 电容 封装 脚距" returned the following summary:
+您好！您提供的立创商城编号 **“C1581022”** 在商城系统中未能直接检索到精确匹配的常规商品信息（立创商城编号通常为 C 开头后跟 4-7 位数字，例如 C14663 等）[1]。
+
+为了帮您准确确认该电容的**封装**与**脚距**，建议您通过以下几种方式进行核对：
+
+1. **核对商城编号**：请检查立创商城编号是否多输入或少输入了位数（例如核对订单、BOM表或立创 EDA 中的原编号）[1]。
+2. **直接在立创商城搜索栏输入型号**：如果手头有该电容的原厂制造商型号（MPN），可以直接输入型号查询其规格书（Datasheet）[1]。
+3. **根据常见电容封装推算脚距**：
+   * **贴片陶瓷电容 / 钽电容**（SMD）：常见封装有 0402、0603、0805、1206 等，无传统引脚脚距，直接看焊盘间距。
+   * **插件电解电容**：脚距通常随直径变化（例如直径 4mm/5mm 的脚距一般为 2.0mm，直径 6.3mm 的脚距一般为 2.5mm，直径 8mm/10mm 的脚距一般为 3.5mm 或 5.0mm）。
+   * **CBB / 安规电容**：通常脚距有 P=5mm、7.5mm、10mm、15mm 等规格（可在商品详情页的“封装”或“引脚间距”参数中查看）[2]。
+
+如果您能补充该电容的**品牌、容值、耐压值**或**原厂型号**，我可以为您进一步提供详细的封装与脚距信息！
+
+Sources:
+[1] [schemalyzer.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTgGBVQxaUL26WWzNdp2hS41Uk9-ImJJK-dQSo1-zTFmoKccUhxcP3f-4rl8sN8LTsgKi3Rw1ZIOdYqKPXNOSlOo2xtRWSIy7KL3lizwMxGbphAU6W2YWtp-yn9ln5ZWipQxd52kBwo68Sk9Fcw0I7UnUaGVyiKwM9EB5TQ9-sfMQ=)
+[2] [jlc-smt.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuDUXDsSrZfIEylt_JAvcr6DNQVKGZIbpm9g0uhQ8TxnAq4dPIFzfhcmqWStB20YuyjTg0KzyAB_ZWl1eW7h13-aNRy6Sd4JFjsylcTvWM9ATYeSKScQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

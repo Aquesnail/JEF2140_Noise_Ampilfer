@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+rm 'Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net'
+[main 7d79eca] sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+ Date: Sun Dec 20 02:26:04 2026 +0800
+ 11 files changed, 161 insertions(+), 25 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/docs/LNA_Evaluation_Report.md
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig1_freq_response_noise.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig2_noise_breakdown_stacked.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig3_psrr_curves.png
+ create mode 100644 Simulation/No_Virtual_GND/docs/fig4_mmbfj309_headroom_and_peaking.png
+7d79eca (HEAD -> main, sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 (sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)

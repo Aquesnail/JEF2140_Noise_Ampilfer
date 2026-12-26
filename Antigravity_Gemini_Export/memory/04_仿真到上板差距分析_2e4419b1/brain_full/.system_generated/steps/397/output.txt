@@ -1,0 +1,19 @@
+The search for ""C19330" LCSC OR 立创商城 磁珠 封装 DCR" returned the following summary:
+在立创商城中，商品编号（LCSC）**C19330** 对应的磁珠详细参数如下[1]：
+
+* **原厂型号**：`BLM18AG601SN1D`（制造商：muRata 村田）[1]
+* **元件分类**：片式铁氧体磁珠（Chip Ferrite Bead）[2]
+* **封装尺寸**：**0603**（公制 1608 / 尺寸：1.6mm × 0.8mm × 0.8mm）[3][4]
+* **直流电阻 (DCR)**：**最大 380 mΩ**（即 $0.38\,\Omega$，初始典型值左右）[2][4]
+* **标称阻抗**：$600\,\Omega \pm 25\%$ @ 100MHz[5]
+* **额定电流**：500 mA[5]
+* **工作温度**：$-55^\circ\text{C} \sim +125^\circ\text{C}$[5]
+
+Sources:
+[1] [szlcsc.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRpGLXjExwmgW6pBVgv502bgwPO_xQ0WB9JHhDrwOvqTW7o20LctUb0kYl8XRLsEEJtUqnqs7tNq-e0TgjHDC4jVDI0lWCDDyn36jdd8eov-mJFhI7hY0=)
+[2] [axtekic.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmZNHnAnGqkDfmZCjoxSMsgM32yUqD318NHhPg-0TuS550U9un2tqMeTgeizhlLstKk6EsjE6DGMFeEGnJarj2z-zLkKsnQdNeTyBEnWtg1Tr_Pt99GsSdNPUXgUnOMatTDR19WUAIn6iDBWJnWhzWQmWS1yb_Nw==)
+[3] [mouser.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHFj_9ZdnvThKb4qxF4yGcEAJUqRJjJk_Ac03NHKtNnkW2Dyca7TU3KiCwvDUSHg9TbEaKL33xlA9tTT15uFUlBQo1I4vCXeyHmwpoSUKllDDJurwYCAjb09X3gM9-r9ZqrF1oewPVCJCtlC7ZZBAXyvS8u_j7PO4utcigR3-WXgWYGii7Q_BJstj3_d--xrrSlFhE7L8AJ5f1g5qY)
+[4] [sohu.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuY0eV72vPyCA5RtR_ewzxOeISGEk221TVNfRWq1ExKiFotM8CioWDTeMyTkqsU4YYMSaMuaEIQTSIZBLI6rR1fLW6tXOrPCVSuEjaFUnGmGcdffROeQqfcqTgleR8Z7aL)
+[5] [zwkey.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKNuAqNAuYQ15ERJxqxhXvaxpnoVdNggK7jZLomyrMKv5G6nI7Ej2P3QLVw1xDCmvDNRhW9Z_24STHCwfOQxvAjr6kR2pwG7HUXoUrEtyTWqGroLT6D-DUfUpyvw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

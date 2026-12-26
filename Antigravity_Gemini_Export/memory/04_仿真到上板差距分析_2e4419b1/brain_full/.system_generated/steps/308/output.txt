@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+warning: in the working copy of 'Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/p1_envelope_v13/run_p1_envelope_v13.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/signoff_v13/run_signoff_v13.py', LF will be replaced by CRLF the next time Git touches it
+[main d8af4bd] sim(v13): freeze 5 P0 fixes + 2 P1 polish upgrades and P1 envelope suite
+ 12 files changed, 2274 insertions(+), 305 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/p1_envelope_v13/run_p1_envelope_v13.py
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v13/SIGNOFF_V13_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v13/run_signoff_v13.py
+commit d8af4bd686059c1dbaa7336e54120a0d9036af62 (HEAD -> main, tag: sim-v13-signoff)
+Author: Aquesnail <168797150@qq.com>
+Date:   Sun Dec 20 12:03:10 2026 -0500
+
+    sim(v13): freeze 5 P0 fixes + 2 P1 polish upgrades and P1 envelope suite
+
+ HANDOFF_CONTEXT.md                                 |  69 +-
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 42966 -> 57102 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     | 106 ++-
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  90 ++-
+ .../New_3Branch_with_7V_RC_Filter.cir              |  90 ++-
+ Simulation/No_Virtual_GND/README.md                |  73 +-
+ .../No_Virtual_GND/docs/V13_Freeze_Report.md       |  86 +++
+ Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt   | 308 ++++----
+ .../p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md     | 110 +++
+ .../tests/p1_envelope_v13/run_p1_envelope_v13.py   | 795 +++++++++++++++++++++
+ .../tests/signoff_v13/SIGNOFF_V13_RESULTS.md       |  97 +++
+ .../tests/signoff_v13/run_signoff_v13.py           | 755 +++++++++++++++++++
+ 12 files changed, 2274 insertions(+), 305 deletions(-)

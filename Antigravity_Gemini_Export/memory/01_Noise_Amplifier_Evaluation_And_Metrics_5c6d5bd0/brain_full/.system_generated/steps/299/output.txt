@@ -1,0 +1,14 @@
+Task: 5c6d5bd0-46ff-4c28-9655-4178169e67e9/task-294
+Status: RUNNING
+Log: file:///C:/Users/GoodUser/.gemini/antigravity/brain/5c6d5bd0-46ff-4c28-9655-4178169e67e9/.system_generated/tasks/task-294.log
+Log output:
+<truncated 4 lines>
+G_1.05V]  11_Ext_hiVto   | VG=1.05V | Vds_U2=0.785V | Vds_JF1=2.101V | Vout1=-95.4mV | peak=+1.13dB | PSRR+@10=87.1 | PSRR-@1k/1M=90.5/59.2
+[VG_1.05V]  12_Ext_loVto   | VG=1.05V | Vds_U2=2.692V | Vds_JF1=0.190V | Vout1=+68.2mV | peak=+3.63dB | PSRR+@10=56.4 | PSRR-@1k/1M=55.6/46.2
+[VG_1.25V]  00_Nom         | VG=1.23V | Vds_U2=2.066V | Vds_JF1=0.817V | Vout1=+0.1mV | peak=+0.52dB | PSRR+@10=115.5 | PSRR-@1k/1M=123.3/63.4
+[VG_1.25V]  01_Vto-1.0V    | VG=1.23V | Vds_U2=2.656V | Vds_JF1=0.226V | Vout1=+50.3mV | peak=+2.73dB | PSRR+@10=56.3 | PSRR-@1k/1M=55.5/48.1
+[VG_1.25V]  05_Vto+1.0V    | VG=1.23V | Vds_U2=1.072V | Vds_JF1=1.813V | Vout1=-85.4mV | peak=+0.56dB | PSRR+@10=89.3 | PSRR-@1k/1M=88.5/66.3
+[VG_1.25V]  11_Ext_hiVto   | VG=1.23V | Vds_U2=0.959V | Vds_JF1=1.927V | Vout1=-95.2mV | peak=+1.15dB | PSRR+@10=87.2 | PSRR-@1k/1M=90.6/59.0
+[VG_1.25V]  12_Ext_loVto   | VG=1.23V | Vds_U2=2.724V | Vds_JF1=0.157V | Vout1=+56.0mV | peak=+3.91dB | PSRR+@10=55.7 | PSRR-@1k/1M=54.9/45.6
+
+Last progress: 7s ago

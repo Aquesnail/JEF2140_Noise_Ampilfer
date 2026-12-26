@@ -1,0 +1,15 @@
+Task: 5c6d5bd0-46ff-4c28-9655-4178169e67e9/task-250
+Status: RUNNING
+Log: file:///C:/Users/GoodUser/.gemini/antigravity/brain/5c6d5bd0-46ff-4c28-9655-4178169e67e9/.system_generated/tasks/task-250.log
+Log output:
+DONE 00_Nominal
+DONE 03_Vto_+0.2V
+DONE 01_Vto_-1.0V
+DONE 02_Vto_-0.5V
+DONE 05_Vto_+1.0V
+DONE 04_Vto_+0.5V
+DONE 06_Beta_-30pct
+DONE 08_Lambda_+100pct
+DONE 07_Beta_+50pct
+
+Last progress: 5s ago

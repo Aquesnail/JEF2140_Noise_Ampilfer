@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+
+==================== OUT_10M (unique device vars=764) ====================
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\parse_noise_clean.py", line 133, in <module>
+    report_raw("OUT_10M", BASE_DIR / "New_3Branch_Noise_Breakdown.raw", show_sub=True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\parse_noise_clean.py", line 107, in report_raw
+    inoise = data["V(inoise)"][i]
+             ~~~~^^^^^^^^^^^^^
+KeyError: 'V(inoise)'

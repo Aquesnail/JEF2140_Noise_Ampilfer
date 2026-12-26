@@ -1,0 +1,8 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+Wrote pm6_pm5_bias_named.txt: kept 933/953 nodes
+Verified New_3Branch_Noise_Breakdown.cir: rc=0
+Verified New_3Branch_with_7V_RC_Filter.cir: rc=0
+Updated New_3Branch_100k_1M_10M.asc: 52618 bytes

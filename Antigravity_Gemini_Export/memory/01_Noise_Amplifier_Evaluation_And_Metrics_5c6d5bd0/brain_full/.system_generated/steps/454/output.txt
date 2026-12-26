@@ -1,0 +1,764 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\5c6d5bd0-46ff-4c28-9655-4178169e67e9\\scratch\\erc_lna_test.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 15,
+    "violation_count": 196,
+    "error_count": 97,
+    "warning_count": 99,
+    "violations": [
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "标签 'FILTER_100K'",
+            "pos": {
+              "x": 172.72,
+              "y": 24.13
+            },
+            "uuid": "25f3787f-fe73-4196-b29c-da44cf2287ab"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "标签 'FILTER_1M'",
+            "pos": {
+              "x": 172.72,
+              "y": 27.94
+            },
+            "uuid": "5acf7b01-307d-45c5-a2f2-03d060aff109"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label not connected",
+        "items": [
+          {
+            "description": "标签 'FILTER_1M'",
+            "pos": {
+              "x": 220.98,
+              "y": 72.39
+            },
+            "uuid": "a4b9e677-4f41-4665-a437-2244311d9f54"
+          }
+        ],
+        "severity": "error",
+        "type": "label_dangling"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "标签 'Gain_Net_High'",
+            "pos": {
+              "x": 179.07,
+              "y": 73.66
+            },
+            "uuid": "9bfced54-5fbf-46aa-9060-e462aa706076"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "标签 'Gain_Net_Low'",
+            "pos": {
+              "x": 181.61,
+              "y": 73.66
+            },
+            "uuid": "227b5b06-f694-4ec5-b2d2-6c0dd111b5c8"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 20.32 mm",
+            "pos": {
+              "x": 172.72,
+              "y": 24.13
+            },
+            "uuid": "5fe1e15a-013c-4185-9d9d-7654eeaa1704"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 20.32 mm",
+            "pos": {
+              "x": 172.72,
+              "y": 27.94
+            },
+            "uuid": "9f92d26e-f4ff-4b7c-a932-aaf762548738"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 8.89 mm",
+            "pos": {
+              "x": 212.09,
+              "y": 21.59
+            },
+            "uuid": "bfc105a6-bf99-46fc-85f2-2f8593e984d4"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 8.89 mm",
+            "pos": {
+              "x": 212.09,
+              "y": 24.13
+            },
+            "uuid": "1d9a6a5b-c4a4-4b43-b734-e55bf91787ff"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "垂直线, 长度 2.54 mm",
+            "pos": {
+              "x": 218.44,
+              "y": 69.85
+            },
+            "uuid": "0bafcc19-91b5-4351-bb48-6950b03f60ad"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "垂直线, 长度 2.54 mm",
+            "pos": {
+              "x": 222.25,
+              "y": 69.85
+            },
+            "uuid": "8b7c522c-9167-4788-af88-a61d1bcd5cd1"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 2.54 mm",
+            "pos": {
+              "x": 247.65,
+              "y": 24.13
+            },
+            "uuid": "50b99ca2-323b-47bc-814b-6eb1de00c40d"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 5.08 mm",
+            "pos": {
+              "x": 247.65,
+              "y": 21.59
+            },
+            "uuid": "4cc58420-f3b5-473d-988e-f6390e4faf80"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT2_2'",
+            "pos": {
+              "x": 118.11,
+              "y": 74.93
+            },
+            "uuid": "a582f1c8-9222-4946-af74-728e755162cb"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT1_2'",
+            "pos": {
+              "x": 118.11,
+              "y": 85.09
+            },
+            "uuid": "9c553784-df0a-4728-a43d-78ee20516e68"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "在符号库中 'G6K-2' 找不到符号 'Relay'",
+        "items": [
+          {
+            "description": "符号 K6 [G6K-2]",
+            "pos": {
+              "x": 129.54,
+              "y": 82.55
+            },
+            "uuid": "f22d234f-c282-407c-b609-2129d176434f"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_symbol_issues"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 6.35 mm",
+            "pos": {
+              "x": 58.42,
+              "y": 86.36
+            },
+            "uuid": "e6a4ec7d-7feb-42dd-9876-d5a7820915c7"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT_L_CTRL'",
+            "pos": {
+              "x": 149.86,
+              "y": 120.65
+            },
+            "uuid": "b9038d05-cb4a-47dc-ace3-f0fac293cfab"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'OUT_H_CTRL'",
+            "pos": {
+              "x": 149.86,
+              "y": 123.19
+            },
+            "uuid": "7bb8e561-f555-44b5-9956-d812190740c1"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'SCL'",
+            "pos": {
+              "x": 172.72,
+              "y": 76.2
+            },
+            "uuid": "c321b9dc-4449-4577-9a04-a95de562a662"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'BAT_STAT'",
+            "pos": {
+              "x": 172.72,
+              "y": 120.65
+            },
+            "uuid": "b7bf0d38-28e7-43c4-a397-f7a7cafde680"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'SDA'",
+            "pos": {
+              "x": 175.26,
+              "y": 76.2
+            },
+            "uuid": "a149df02-dd83-465c-bc94-baed8416b33a"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "标签 'DM'",
+            "pos": {
+              "x": 176.53,
+              "y": 110.49
+            },
+            "uuid": "62d9be64-dfec-4da8-a46c-1395f36a4070"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "标签 'DP'",
+            "pos": {
+              "x": 176.53,
+              "y": 113.03
+            },
+            "uuid": "3c06bbb9-f405-44e6-b8a4-b847a22fe731"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'CHARGER_EN'",
+            "pos": {
+              "x": 181.61,
+              "y": 138.43
+            },
+            "uuid": "c06af8c2-f4a8-4233-87a9-52b7e5aeeabc"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 6.35 mm",
+            "pos": {
+              "x": 223.52,
+              "y": 38.1
+            },
+            "uuid": "1e823bc2-95d9-4c0f-b0a2-afe2f69814e6"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 2.54 mm",
+            "pos": {
+              "x": 227.33,
+              "y": 41.91
+            },
+            "uuid": "ec9e0640-2ae7-43ed-949d-c8b90f29847c"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 6.35 mm",
+            "pos": {
+              "x": 223.52,
+              "y": 55.88
+            },
+            "uuid": "86ab3a7a-a9b7-4c34-b828-557da3cd1d29"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 2.54 mm",
+            "pos": {
+              "x": 227.33,
+              "y": 59.69
+            },
+            "uuid": "18aca8a4-53d5-4a35-b0c8-e2e7dd3c7b30"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 6.35 mm",
+            "pos": {
+              "x": 223.52,
+              "y": 74.93
+            },
+            "uuid": "f48fe942-c6e0-45bb-9a7a-932536c8cbb8"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 2.54 mm",
+            "pos": {
+              "x": 227.33,
+              "y": 78.74
+            },
+            "uuid": "7c698bb6-d742-409a-b226-d371e57bfbfa"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 5.08 mm",
+            "pos": {
+              "x": 247.65,
+              "y": 34.29
+            },
+            "uuid": "09be8285-3e48-4249-bd19-c50045bed355"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 5.08 mm",
+            "pos": {
+              "x": 252.73,
+              "y": 52.07
+            },
+            "uuid": "c7d4f471-cbf5-4429-97ec-92d2b77f9b72"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "未连接的连线端点",
+        "items": [
+          {
+            "description": "水平线, 长度 5.08 mm",
+            "pos": {
+              "x": 252.73,
+              "y": 71.12
+            },
+            "uuid": "2c767019-6a1d-468f-a875-3960fed7d3ea"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'HPF_1M_IN'",
+            "pos": {
+              "x": 87.63,
+              "y": 73.66
+            },
+            "uuid": "0804ef82-9e0a-45eb-bc36-160923f5e04d"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "Label connected to only one pin",
+        "items": [
+          {
+            "description": "层次标签 'HPF_100K_IN'",
+            "pos": {
+              "x": 87.63,
+              "y": 113.03
+            },
+            "uuid": "b4f767ae-8dc4-44f6-bfdf-b16e0aba018c"
+          }
+        ],
+        "severity": "warning",
+        "type": "isolated_pin_label"
+      },
+      {
+        "description": "符号 Q1 在未放置的单元 [ B ] 中存在输入引脚",
+        "items": [
+          {
+            "description": "符号 Q1 [BC847BS]",
+            "pos": {
+              "x": 173.99,
+              "y": 72.39
+            },
+            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+          }
+        ],
+        "severity": "warning",
+        "type": "missing_input_pin"
+      },
+      {
+        "description": "符号 Q1 有未放置的单元 [ B ]",
+        "items": [
+          {
+            "description": "符号 Q1 [BC847BS]",
+            "pos": {
+              "x": 173.99,
+              "y": 72.39
+            },
+            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+          }
+        ],
+        "severity": "warning",
+        "type": "missing_unit"
+      },
+      {
+        "description": "符号 Q2 在未放置的单元 [ B ] 中存在输入引脚",
+        "items": [
+          {
+            "description": "符号 Q2 [BC847BS]",
+            "pos": {
+              "x": 173.99,
+              "y": 72.39
+            },
+            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+          }
+        ],
+        "severity": "warning",
+        "type": "missing_input_pin"
+      },
+      {
+        "description": "符号 Q2 有未放置的单元 [ B ]",
+        "items": [
+          {
+            "description": "符号 Q2 [BC847BS]",
+            "pos": {
+              "x": 173.99,
+              "y": 72.39
+            },
+            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+          }
+        ],
+        "severity": "warning",
+        "type": "missing_unit"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+            "pos": {
+              "x": 67.31,
+              "y": 63.5
+            },
+            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+            "pos": {
+              "x": 67.31,
+              "y": 63.5
+            },
+            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U18 引脚 4 [PG, Open collector, Line]",
+            "pos": {
+              "x": 67.31,
+              "y": 66.04
+            },
+            "uuid": "14b3c4e8-c42b-458f-922b-607d38181259"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol U19 引脚 4 [PG, Open collector, Line]",
+            "pos": {
+              "x": 67.31,
+              "y": 91.44
+            },
+            "uuid": "0204949c-e6cc-4498-9dd8-bc3dcb016ed0"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Pin not connected",
+        "items": [
+          {
+            "description": "Symbol #PWR088 引脚 1 [Power input, Line]",
+            "pos": {
+              "x": 87.63,
+              "y": 91.44
+            },
+            "uuid": "13d116d3-71d3-4d2a-95e9-4e8fda618256"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_connected"
+      },
+      {
+        "description": "Input Power pin not driven by any Output Power pins",
+        "items": [
+          {
+            "description": "Symbol #PWR015 引脚 1 [Power input, Line]",
+            "pos": {
+              "x": 134.62,
+              "y": 50.8
+            },
+            "uuid": "58d54d51-963d-4ce0-b609-ac33d278f2b5"
+          }
+        ],
+        "severity": "error",
+        "type": "power_pin_not_driven"
+      },
+      {
+        "description": "Input pin not driven by any Output pins",
+        "items": [
+          {
+            "description": "Symbol U15 引脚 5 [SCL, Input, Line]",
+            "pos": {
+              "x": 172.72,
+              "y": 72.39
+            },
+            "uuid": "8aa80e12-e5f4-4e94-9c80-0b98a583c413"
+          }
+        ],
+        "severity": "error",
+        "type": "pin_not_driven"
+      },
+      {
+        "description": "层次标签 SCL 在父图纸内没有匹配的图纸引脚",
+        "items": [
+          {
+            "description": "层次标签 'SCL'",
+            "pos": {
+              "x": 172.72,
+              "y": 76.2
+            },
+            "uuid": "c321b9dc-4449-4577-9a04-a95de562a662"
+          }
+        ],
+        "severity": "error",
+        "type": "hier_label_mismatch"
+      },
+      {
+        "description": "层次标签 BAT_STAT 在父图纸内没有匹配的图纸引脚",
+        "items": [
+          {
+            "description": "层次标签 'BAT_STAT'",
+            "pos": {
+              "x": 172.72,
+              "y": 120.65
+            },
+            "uuid": "b7bf0d38-28e7-43c4-a397-f7a7cafde680"
+          }
+        ],
+        "severity": "error",
+        "type": "hier_label_mismatch"
+      },
+      {
+        "description": "层次标签 SDA 在父图纸内没有匹配的图纸引脚",
+        "items": [
+          {
+            "description": "层次标签 'SDA'",
+            "pos": {
+              "x": 175.26,
+              "y": 76.2
+            },
+            "uuid": "a149df02-dd83-465c-bc94-baed8416b33a"
+          }
+        ],
+        "severity": "error",
+        "type": "hier_label_mismatch"
+      }
+    ],
+    "truncated": true
+  }
+}

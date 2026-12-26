@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+-174 dBm/Hz ->   0.45 nV/rtHz
+-165 dBm/Hz ->   1.26 nV/rtHz
+-160 dBm/Hz ->   2.24 nV/rtHz
+-150 dBm/Hz ->   7.07 nV/rtHz
+-140 dBm/Hz ->  22.36 nV/rtHz
+-130 dBm/Hz ->  70.71 nV/rtHz
+OUT_100K : open= 3855.3 nV/rtHz (1.53 mVrms) | 50ohm-matched=1927.7 nV/rtHz (-101.3 dBm/Hz)
+OUT_1M   : open= 3855.3 nV/rtHz (4.93 mVrms) | 50ohm-matched=1927.7 nV/rtHz (-101.3 dBm/Hz)
+OUT_10M  : open= 1012.6 nV/rtHz (4.68 mVrms) | 50ohm-matched= 506.3 nV/rtHz (-112.9 dBm/Hz)

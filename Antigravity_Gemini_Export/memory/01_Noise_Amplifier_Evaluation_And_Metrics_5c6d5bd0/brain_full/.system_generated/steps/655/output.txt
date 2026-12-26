@@ -1,0 +1,32 @@
+Duration: 19s
+Command exited with code 0.
+
+Command output:
+=== CHECK 3.1 MHz RIPPLE IN STEP_50R ===
+  trap_t1 (3.39s, 2533 pts):
+    OUT1       : dv=+4.000mV  tail[1.0..2.4u] p2p=0.0001mV (0.00%)
+    VSUM       : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0010mV (0.03%)
+    BUF_OUT    : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0011mV (0.03%)
+    OUT_10M_AMP: dv=+83.358mV  tail[1.0..2.4u] p2p=0.6637mV (0.80%)
+    OUT_10M    : dv=+41.679mV  tail[1.0..2.4u] p2p=0.3319mV (0.80%)
+  gear_t1 (3.22s, 2529 pts):
+    OUT1       : dv=+4.000mV  tail[1.0..2.4u] p2p=0.0001mV (0.00%)
+    VSUM       : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0010mV (0.03%)
+    BUF_OUT    : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0011mV (0.03%)
+    OUT_10M_AMP: dv=+83.358mV  tail[1.0..2.4u] p2p=0.6638mV (0.80%)
+    OUT_10M    : dv=+41.679mV  tail[1.0..2.4u] p2p=0.3319mV (0.80%)
+  gear_t7_rel1e4 (3.56s, 2530 pts):
+    OUT1       : dv=+4.000mV  tail[1.0..2.4u] p2p=0.0001mV (0.00%)
+    VSUM       : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0010mV (0.03%)
+    BUF_OUT    : dv=+3.957mV  tail[1.0..2.4u] p2p=0.0011mV (0.03%)
+    OUT_10M_AMP: dv=+83.358mV  tail[1.0..2.4u] p2p=0.6638mV (0.80%)
+    OUT_10M    : dv=+41.679mV  tail[1.0..2.4u] p2p=0.3319mV (0.80%)
+
+=== CHECK -1.000V PLATEAU IN OL_1V_POS ===
+  t=0.003s: OUT1=+6.282 VSUM=+2.683 B1_FB=+1.821 B1_CG=+0.037 B1_AMP=+6.790 OUT_100K=+6.789 OUT_1M=+6.740 OUT_10M=+2.474
+  t=0.010s: OUT1=-2.632 VSUM=-1.327 B1_FB=-0.696 B1_CG=-0.016 B1_AMP=-2.797 OUT_100K=-2.796 OUT_1M=+6.615 OUT_10M=-1.273
+  t=0.100s: OUT1=-2.697 VSUM=-1.427 B1_FB=-0.855 B1_CG=-0.692 B1_AMP=-2.797 OUT_100K=-2.796 OUT_1M=+6.604 OUT_10M=-1.275
+  t=0.500s: OUT1=-2.707 VSUM=-1.331 B1_FB=-1.000 B1_CG=-0.997 B1_AMP=-1.208 OUT_100K=-1.208 OUT_1M=-0.997 OUT_10M=-0.670
+  t=1.000s: OUT1=-2.708 VSUM=-1.190 B1_FB=-1.000 B1_CG=-1.000 B1_AMP=-1.000 OUT_100K=-1.000 OUT_1M=-1.000 OUT_10M=-0.479
+  t=2.000s: OUT1=-2.708 VSUM=-0.951 B1_FB=-0.951 B1_CG=-0.961 B1_AMP=-0.158 OUT_100K=-0.158 OUT_1M=-0.770 OUT_10M=-0.354
+  t=3.000s: OUT1=-2.708 VSUM=-0.760 B1_FB=-0.760 B1_CG=-0.768 B1_AMP=-0.121 OUT_100K=-0.121 OUT_1M=-0.636 OUT_10M=-0.278

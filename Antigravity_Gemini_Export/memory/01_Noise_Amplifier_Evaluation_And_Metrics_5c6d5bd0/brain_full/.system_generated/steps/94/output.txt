@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+ M "Simulation/No_Virtual_GND/\346\226\260\346\226\271\346\241\210_\344\270\211\350\267\257\345\210\206\347\272\247\345\220\216\347\272\247_100k_1M_10M/README.md"
+?? "Simulation/No_Virtual_GND/\346\226\260\346\226\271\346\241\210_PSRR_JFET\345\244\261\351\205\215\346\211\253\346\217\217/"
+?? "Simulation/No_Virtual_GND/\346\226\260\346\226\271\346\241\210_\344\270\211\350\267\257\345\210\206\347\272\247\345\220\216\347\272\247_100k_1M_10M/New_3Branch_Noise_Breakdown.cir"
+---NEW NOISE FOLDER---
+
+---NEW PSRR FOLDER---
+Name                                Length
+----                                ------
+New_3Branch_Noise_Breakdown.cir       4450
+New_3Branch_Noise_Breakdown.log       4902
+New_3Branch_Noise_Breakdown.op.raw   41423
+New_3Branch_Noise_Breakdown.raw    3501706
+__pycache__                               
+PSRR_JFET_Mismatch_WorstCase.cir      5708
+PSRR_MISMATCH_RESULTS.md              4741
+run_psrr_mismatch_sweep.py           11271
+
+

@@ -1,0 +1,16 @@
+The search for ""C119051" LCSC OR 立创商城 钽电容 封装 耐压 ESR" returned the following summary:
+在立创商城（LCSC）中，物料编码 **C119051** 对应的钽电容详细参数如下[1][2]：
+
+* **制造商（Manufacturer）：** 湖南湘怡电子 (Xiangyee)[2]
+* **厂商型号（MFR Part #）：** CA45-A016K106T[2]
+* **封装（Package）：** **A型** / **CASE-A-3216-16 (mm)** （帝国尺寸：1206）[2]
+* **耐压（Voltage - Rated）：** **16V**[2]
+* **容值（Capacitance）：** **10µF** （误差 ±10%）[2]
+* **等效串联电阻（ESR）：** **3Ω** （测试频率为 100kHz 时）[2]
+* **工作温度范围：** -55℃ ~ +125℃[2]
+
+Sources:
+[1] [lcsc.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEujIcJolKQvpYTskIiuswo8QQrrU5bj-t8hebG_QXzVJfYscnypdXnMJI8KJw7f0nsvxL8jI7FPKZnGpXug2rFrDh1wRt1hgLw8FOnJAzCh3ivh20wqB_Vqf7jYeBadetlqCfgZa0=)
+[2] [jlcpcb.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUCMxdTKuCUskUpZxPo1VpiEiHwFfKHpjjPytYNY4bOAaDp7Ybddt7C4ykSRlxfUkdYAHHpHwZEQZXgyrCTT3n4qbK6HJWlfySz-iZKmM3_twBK62K_IdXUYHDm9cl3wZ5rw_WKhIhj077TYluKzMZnOfGE2l3jOW9x8822kY=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

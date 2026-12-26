@@ -1,0 +1,108 @@
+Command exited with code 0.
+
+Command output:
+01_Input_Protect.kicad_sch   bal=0 rc=3 err=Failed to load schematic
+02_FE_Channel.kicad_sch      bal=0 rc=0 err=
+03_Post_3Branch.kicad_sch    bal=0 rc=0 err=
+04_Power_4Rail.kicad_sch     bal=0 rc=3 err=Failed to load schematic
+05_MCU_Control.kicad_sch     bal=0 rc=3 err=Failed to load schematic
+LNA_v13.kicad_sch            bal=0 rc=3 err=Failed to load schematic
+
+--- HEAD OF LNA_v13.kicad_sch ---
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c6ed8377-99a3-5428-b89d-c4db0e824b1d")
+	(paper "A3")
+	(title_block
+		(title "JFE2140 LNA v13 - Top Level")
+		(date "2026-12-21")
+		(rev "v13-r1")
+		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
+	)
+	(lib_symbols
+	)
+	(rectangle (start 25.4 248.92) (end 393.7 281.94) (stroke (width 0.254) (type dash) (color 40 90 160 1)) (fill (type none)) (uuid "07080d79-ab9c-52fe-a7fb-b52776c6effe"))
+	(text "JFE2140 Ultra-Low-Noise Preamp (v13, sim-v13-signoff)" (exclude_from_sim no) (at 20.32 17.78 0) (effects (font (size 3.2 3.2) bold) (justify left)) (uuid "5a9f362b-a524-5cb3-b279-1cd0285e2420"))
+	(text "Architecture: Dual-parallel JFE2140+MMBFJ309+OPA1612 FE + Passive Sum + 3-Branch Post (100k/1M/10M)
+Power: 4S (2S+2S center-tap GND) -> TPS7A4901/TPS7A3001 (+-6V_FE, +-5V_POST) + BLM18AG601SN1D (C19330) + 3x10uF Tantalum (C119051)
+MCU: STM32G071C8Ux (C3014317) powered by HR73L33V (C54560861, 24V/1.5uA), Latching G6KU-2F-Y DC3 relays via 116B (C53330308)
+Grounding: MCU GND + Analog Center-Tap GND + Metal Enclosure tied at Input BNC/SMA shell (Single-Point). External dual-2S charging ONLY!" (exclude_from_sim no) (at 20.32 27.94 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "6bfcde7a-5b65-5f4b-a0f0-b405dddf88c1"))
+	(text "KEY HARDWARE & BOM NOTES (CHECK BEFORE PCB)" (exclude_from_sim no) (at 27.94 252.73 0) (effects (font (size 2 2) bold) (justify left)) (uuid "95876ecb-bf98-53d4-890d-f1fda743c513"))
+	(text "1. TPS7A3001DGNR (C33835) PowerPAD (pin 9) MUST connect to GND, NOT -VIN. All negative-rail tantalum caps (C119051) have '+' (pin 1) to GND.
+2. C1581022 (220uF BP electrolytic): verify exact diameter/lead pitch in LCSC before PCB layout. 470uF slots built as 2x220uF + 1x100uF BP (=540uF).
+3. U_B1 and U_BUF are strictly SEPARATE OPA1612AxD packages (unused half = grounded unity follower, NOT driving any input guard ring).
+4. Keep BUF_OUT -> OPA843 trace < 5mm (< 3pF). Keep VO1+/VO2+ far from OUT1/OUT2. Place 0603 DNP RC snubber at VIN_LIM -> GND.
+5. OUT_10M has DC offset (~20-80mV typ, up to +-1.9V overload): add silkscreen warning 'Use 50R DC Block with SA without DC block'.
+6. G6KU-2F-Y DC3 (K2 SIG_RLY) must be NO and close >=100ms after power-up, open immediately on power-off. Hand-match MMBFJ309 (-1.8V..-2.3V)." (exclude_from_sim no) (at 27.94 265.43 0) (effects (font (size 1.35 1.35)) (justify left)) (uuid "422e18ba-157e-558a-9d2c-f2c4ba794853"))
+	(sheet
+		(at 25.4 60.96)
+		(size 68.58 45.72)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(stroke (width 0.254) (type solid)) (fill (color 245 248 255 1))
+		(uuid "1e1f70c8-7c95-5952-9ecd-2f99adf75f43")
+		(property "Sheetname" "01_Input_Protect" (at 25.4 59.46 0) (effects (font (size 1.8 1.8) bold) (justify left bottom)))
+		(property "Sheetfile" "01_Input_Protect.kicad_sch" (at 25.4 108.18 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances
+			(project "LNA_v13" (path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d" (page "2")))
+		)
+	)
+	(sheet
+		(at 127 60.96)
+		(size 71.12 50.8)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(stroke (width 0.254) (type solid)) (fill (color 245 248 255 1))
+		(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
+		(property "Sheetname" "FE_CH1" (at 127 59.46 0) (effects (font (size 1.8 1.8) bold) (justify left bottom)))
+		(property "Sheetfile" "02_FE_Channel.kicad_sch" (at 127 113.26 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(pin "VIN_INT" input (at 127 71.12 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "98656de1-4c5e-5495-9613-68d4aae88ada"))
+		(pin "6V_JFET" input (at 127 81.28 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "97e7e615-58b3-5c80-b132-c218e9b53db3"))
+		(pin "6V_FE_FILT" input (at 127 91.44 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d683b928-8ebd-53bc-9e57-4c02d9eca334"))
+		(pin "-6V_FE_FILT" input (at 127 101.6 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "33d9d42b-59c3-560f-ae82-33f384899175"))
+		(pin "OUT_CH" output (at 198.12 86.36 0) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d5e1f1eb-2e5d-585d-8d37-a37e98553c21"))
+		(instances
+			(project "LNA_v13" (path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d" (page "3")))
+		)
+	)
+	(sheet
+		(at 127 132.08)
+		(size 71.12 50.8)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(stroke (width 0.254) (type solid)) (fill (color 245 248 255 1))
+		(uuid "35e584bb-2bcd-598d-90e4-86f32a1f01b4")
+		(property "Sheetname" "FE_CH2" (at 127 130.58 0) (effects (font (size 1.8 1.8) bold) (justify left bottom)))
+		(property "Sheetfile" "02_FE_Channel.kicad_sch" (at 127 184.38 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(pin "VIN_INT" input (at 127 142.24 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "99386c62-72fe-5c0e-90e3-50474ec0f1fa"))
+
+--- HEAD OF 01_Input_Protect.kicad_sch (lines 1-30) ---
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1e1f70c8-7c95-5952-9ecd-2f99adf75f43")
+	(paper "A3")
+	(title_block
+		(title "01 - Input Protection, DC-Block & Clamping")
+		(date "2026-12-21")
+		(rev "v13-r1")
+		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)

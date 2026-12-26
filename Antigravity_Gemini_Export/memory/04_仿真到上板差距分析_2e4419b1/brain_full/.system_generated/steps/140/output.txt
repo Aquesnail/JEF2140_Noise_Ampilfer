@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py", line 716, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py", line 450, in main
+    asc_chk = check_asc_consistency()
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py", line 424, in check_asc_consistency
+    diffs = {k: abs(mn[k] - mc[kc]) for k, kc in (("gain_100k", "out_100k_1k"), ("gain_1m", "out_1m_1k"), ("gain_10m", "out_10m_1k"))}
+                    ~~^^^
+KeyError: 'gain_100k'

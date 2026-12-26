@@ -1,0 +1,1967 @@
+{
+  "count": 218,
+  "footprints": [
+    {
+      "ref": "R505",
+      "value": "32.4K 1%",
+      "x_mm": 132.245,
+      "y_mm": 93.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R305",
+      "value": "1.3K 0.1% MELF",
+      "x_mm": 73.035,
+      "y_mm": 135.315,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R203",
+      "value": "390R MELF",
+      "x_mm": 99.255,
+      "y_mm": 128.615,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C212",
+      "value": "10nF C0G",
+      "x_mm": 103.715,
+      "y_mm": 144.855,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R602",
+      "value": "100K",
+      "x_mm": 138.845,
+      "y_mm": 139.575,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C555",
+      "value": "10n",
+      "x_mm": 157.385,
+      "y_mm": 89.755,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C307",
+      "value": "10uF 16V",
+      "x_mm": 78.94,
+      "y_mm": 131.265,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R416",
+      "value": "220R MELF",
+      "x_mm": 106.705,
+      "y_mm": 115.335,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C541",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 72.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C513",
+      "value": "10nF C0G",
+      "x_mm": 151.645,
+      "y_mm": 95.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C602",
+      "value": "10nF C0G",
+      "x_mm": 131.715,
+      "y_mm": 154.795,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R208",
+      "value": "1K",
+      "x_mm": 94.225,
+      "y_mm": 126.515,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "D101",
+      "value": "S1M",
+      "x_mm": 145.35,
+      "y_mm": 106.735,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "K102",
+      "value": "G6KU-2F-Y DC3",
+      "x_mm": 136.105,
+      "y_mm": 110.235,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R102",
+      "value": "50R DNP",
+      "x_mm": 150.095,
+      "y_mm": 117.265,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R408",
+      "value": "680R",
+      "x_mm": 105.685,
+      "y_mm": 105.705,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U401",
+      "value": "OPA1612AxD",
+      "x_mm": 99.455,
+      "y_mm": 95.26,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R210",
+      "value": "1.15K",
+      "x_mm": 94.225,
+      "y_mm": 131.535,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C101",
+      "value": "220pF C0G DNP",
+      "x_mm": 132.565,
+      "y_mm": 130.255,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C308",
+      "value": "10uF 16V",
+      "x_mm": 78.94,
+      "y_mm": 134.415,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C512",
+      "value": "10nF C0G",
+      "x_mm": 151.645,
+      "y_mm": 93.695,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C304",
+      "value": "10uF 16V",
+      "x_mm": 78.94,
+      "y_mm": 124.965,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C414",
+      "value": "100uF BP",
+      "x_mm": 78.9644,
+      "y_mm": 88.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R302",
+      "value": "10R MELF",
+      "x_mm": 73.035,
+      "y_mm": 125.265,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R506",
+      "value": "10K 1%",
+      "x_mm": 132.245,
+      "y_mm": 95.585,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C417",
+      "value": "220uF BP",
+      "x_mm": 78.9644,
+      "y_mm": 107.725,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C426",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 86.525,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C201",
+      "value": "10pF C0G",
+      "x_mm": 103.715,
+      "y_mm": 136.975,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R304",
+      "value": "1.3K 0.1% MELF",
+      "x_mm": 73.035,
+      "y_mm": 131.965,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C105",
+      "value": "10nF C0G",
+      "x_mm": 132.565,
+      "y_mm": 132.225,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U505",
+      "value": "HR73L33V",
+      "x_mm": 153.9966,
+      "y_mm": 99.555,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C606",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 152.735,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R312",
+      "value": "1K",
+      "x_mm": 68.005,
+      "y_mm": 136.555,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U403",
+      "value": "OPA1612AxD",
+      "x_mm": 99.455,
+      "y_mm": 108.43,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C605",
+      "value": "10uF 16V",
+      "x_mm": 134.01,
+      "y_mm": 140.535,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C510",
+      "value": "10uF",
+      "x_mm": 129.11,
+      "y_mm": 78.925,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C551",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 82.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R106",
+      "value": "4.7R MELF",
+      "x_mm": 139.565,
+      "y_mm": 132.135,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C554",
+      "value": "100n",
+      "x_mm": 123.405,
+      "y_mm": 83.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C427",
+      "value": "10nF C0G",
+      "x_mm": 117.145,
+      "y_mm": 102.735,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C209",
+      "value": "100nF C0G",
+      "x_mm": 99.055,
+      "y_mm": 138.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C544",
+      "value": "100n",
+      "x_mm": 123.405,
+      "y_mm": 79.825,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C601",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 146.035,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R412",
+      "value": "700R",
+      "x_mm": 109.695,
+      "y_mm": 100.685,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C104",
+      "value": "100nF C0G",
+      "x_mm": 145.415,
+      "y_mm": 128.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R308",
+      "value": "1K",
+      "x_mm": 68.005,
+      "y_mm": 126.515,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R509",
+      "value": "1M 1%",
+      "x_mm": 136.255,
+      "y_mm": 88.055,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R311",
+      "value": "10K",
+      "x_mm": 68.005,
+      "y_mm": 134.045,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J501",
+      "value": "BAT_2S+2S",
+      "x_mm": 141.735,
+      "y_mm": 90.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C410",
+      "value": "5.6nF C0G",
+      "x_mm": 117.145,
+      "y_mm": 94.855,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U503",
+      "value": "TPS7A4901DGNR",
+      "x_mm": 152.745,
+      "y_mm": 76.44,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C562",
+      "value": "10uF 16V",
+      "x_mm": 146.255,
+      "y_mm": 72.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R414",
+      "value": "160R",
+      "x_mm": 109.695,
+      "y_mm": 105.705,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C424",
+      "value": "100uF BP",
+      "x_mm": 88.7091,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R402",
+      "value": "220R MELF",
+      "x_mm": 106.705,
+      "y_mm": 111.985,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R418",
+      "value": "100R",
+      "x_mm": 113.705,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R415",
+      "value": "470R",
+      "x_mm": 113.705,
+      "y_mm": 93.155,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C508",
+      "value": "10nF C0G",
+      "x_mm": 151.645,
+      "y_mm": 89.755,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C401",
+      "value": "220uF BP",
+      "x_mm": 69.2197,
+      "y_mm": 69.525,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R201",
+      "value": "10R MELF",
+      "x_mm": 99.255,
+      "y_mm": 121.915,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U504",
+      "value": "TPS7A3001DGNR",
+      "x_mm": 152.745,
+      "y_mm": 81.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "D601",
+      "value": "GREEN",
+      "x_mm": 128.275,
+      "y_mm": 155.105,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R212",
+      "value": "1K",
+      "x_mm": 94.225,
+      "y_mm": 136.555,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C504",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 69.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "JP201",
+      "value": "VG_SEL",
+      "x_mm": 107.975,
+      "y_mm": 141.975,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C523",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 82.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J601",
+      "value": "SWD",
+      "x_mm": 137.525,
+      "y_mm": 146.655,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C531",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 85.225,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R601",
+      "value": "10K",
+      "x_mm": 138.845,
+      "y_mm": 137.065,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q203",
+      "value": "MMBFJ309",
+      "x_mm": 111.15,
+      "y_mm": 138.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C565",
+      "value": "10nF C0G",
+      "x_mm": 157.385,
+      "y_mm": 91.725,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U603",
+      "value": "116B",
+      "x_mm": 142.17,
+      "y_mm": 150.795,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R207",
+      "value": "4.53K",
+      "x_mm": 94.225,
+      "y_mm": 124.005,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C545",
+      "value": "10n",
+      "x_mm": 157.385,
+      "y_mm": 87.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R104",
+      "value": "1K",
+      "x_mm": 150.095,
+      "y_mm": 122.285,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C502",
+      "value": "10uF 16V",
+      "x_mm": 129.11,
+      "y_mm": 69.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U402",
+      "value": "OPA1612AxD",
+      "x_mm": 99.455,
+      "y_mm": 101.845,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C301",
+      "value": "10pF C0G",
+      "x_mm": 77.495,
+      "y_mm": 136.975,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C409",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 73.125,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R307",
+      "value": "4.53K",
+      "x_mm": 68.005,
+      "y_mm": 124.005,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q204",
+      "value": "BCM847BS",
+      "x_mm": 112.775,
+      "y_mm": 142.04,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R507",
+      "value": "32.4K 1%",
+      "x_mm": 132.245,
+      "y_mm": 98.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U502",
+      "value": "TPS7A3001DGNR",
+      "x_mm": 152.745,
+      "y_mm": 71.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C204",
+      "value": "10uF 16V",
+      "x_mm": 105.16,
+      "y_mm": 124.965,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "SW501",
+      "value": "PWR_DPDT",
+      "x_mm": 141.035,
+      "y_mm": 96.09,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C303",
+      "value": "10uF 16V",
+      "x_mm": 78.94,
+      "y_mm": 121.815,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U301",
+      "value": "OPA1612AxD",
+      "x_mm": 85.995,
+      "y_mm": 130.185,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J403",
+      "value": "OUT_10M",
+      "x_mm": 98.55,
+      "y_mm": 87.375,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C302",
+      "value": "3.9pF C0G",
+      "x_mm": 77.495,
+      "y_mm": 138.945,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C207",
+      "value": "10uF 16V",
+      "x_mm": 105.16,
+      "y_mm": 131.265,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C511",
+      "value": "10uF",
+      "x_mm": 129.11,
+      "y_mm": 82.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R202",
+      "value": "10R MELF",
+      "x_mm": 99.255,
+      "y_mm": 125.265,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R417",
+      "value": "2K",
+      "x_mm": 113.705,
+      "y_mm": 95.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R209",
+      "value": "10R",
+      "x_mm": 94.225,
+      "y_mm": 129.025,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C522",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 78.925,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R410",
+      "value": "100R",
+      "x_mm": 109.695,
+      "y_mm": 95.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C542",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 75.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R306",
+      "value": "7.5K",
+      "x_mm": 68.005,
+      "y_mm": 121.495,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C552",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 85.225,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C423",
+      "value": "220uF BP",
+      "x_mm": 88.7091,
+      "y_mm": 88.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C532",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 66.325,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C406",
+      "value": "220uF BP",
+      "x_mm": 69.2197,
+      "y_mm": 88.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R105",
+      "value": "220K MELF",
+      "x_mm": 139.565,
+      "y_mm": 128.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "SW601",
+      "value": "MODE_BTN",
+      "x_mm": 122.605,
+      "y_mm": 137.835,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C564",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 86.525,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C311",
+      "value": "100nF C0G",
+      "x_mm": 72.835,
+      "y_mm": 142.015,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R511",
+      "value": "15R",
+      "x_mm": 136.255,
+      "y_mm": 93.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C404",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 69.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R206",
+      "value": "7.5K",
+      "x_mm": 94.225,
+      "y_mm": 121.495,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R510",
+      "value": "470K 1%",
+      "x_mm": 136.255,
+      "y_mm": 90.565,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C103",
+      "value": "2.2uF 63V CL23B",
+      "x_mm": 138.565,
+      "y_mm": 124.335,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C509",
+      "value": "10nF C0G",
+      "x_mm": 151.645,
+      "y_mm": 91.725,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C543",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 78.925,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C514",
+      "value": "10uF",
+      "x_mm": 129.11,
+      "y_mm": 85.225,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "K101",
+      "value": "G6KU-2F-Y DC3",
+      "x_mm": 125.755,
+      "y_mm": 110.235,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q302",
+      "value": "MMBFJ309",
+      "x_mm": 80.93,
+      "y_mm": 138.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C416",
+      "value": "220uF BP",
+      "x_mm": 78.9644,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q301",
+      "value": "JFE2140D",
+      "x_mm": 85.995,
+      "y_mm": 123.6,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R309",
+      "value": "10R",
+      "x_mm": 68.005,
+      "y_mm": 129.025,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C429",
+      "value": "10nF C0G",
+      "x_mm": 117.145,
+      "y_mm": 104.705,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R502",
+      "value": "10K 1%",
+      "x_mm": 128.235,
+      "y_mm": 100.605,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C561",
+      "value": "10uF 16V",
+      "x_mm": 146.255,
+      "y_mm": 69.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C533",
+      "value": "10uF",
+      "x_mm": 140.54,
+      "y_mm": 69.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C518",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 69.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R501",
+      "value": "40.2K 1%",
+      "x_mm": 128.235,
+      "y_mm": 98.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C516",
+      "value": "10nF C0G",
+      "x_mm": 154.515,
+      "y_mm": 87.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R101",
+      "value": "2.2R 1206",
+      "x_mm": 145.395,
+      "y_mm": 132.115,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U201",
+      "value": "OPA1612AxD",
+      "x_mm": 112.215,
+      "y_mm": 130.185,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C534",
+      "value": "100n",
+      "x_mm": 123.405,
+      "y_mm": 76.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q303",
+      "value": "MMBFJ309",
+      "x_mm": 84.93,
+      "y_mm": 138.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R409",
+      "value": "900R",
+      "x_mm": 109.695,
+      "y_mm": 93.155,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C521",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 75.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R419",
+      "value": "50R 1%",
+      "x_mm": 113.705,
+      "y_mm": 100.685,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "D401",
+      "value": "BAV99",
+      "x_mm": 112.185,
+      "y_mm": 109.185,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C208",
+      "value": "10uF 16V",
+      "x_mm": 105.16,
+      "y_mm": 134.415,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C206",
+      "value": "10nF C0G",
+      "x_mm": 103.715,
+      "y_mm": 140.915,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C604",
+      "value": "10uF 16V",
+      "x_mm": 134.01,
+      "y_mm": 137.385,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U501",
+      "value": "TPS7A4901DGNR",
+      "x_mm": 152.745,
+      "y_mm": 67.13,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C425",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 83.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C525",
+      "value": "10n",
+      "x_mm": 154.515,
+      "y_mm": 93.695,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R107",
+      "value": "10M",
+      "x_mm": 150.095,
+      "y_mm": 124.795,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C607",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 156.085,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R508",
+      "value": "10K 1%",
+      "x_mm": 132.245,
+      "y_mm": 100.605,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C506",
+      "value": "10uF",
+      "x_mm": 129.11,
+      "y_mm": 72.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R413",
+      "value": "100R",
+      "x_mm": 109.695,
+      "y_mm": 103.195,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "FB501",
+      "value": "BLM18AG601",
+      "x_mm": 128.235,
+      "y_mm": 88.055,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R310",
+      "value": "1.15K",
+      "x_mm": 68.005,
+      "y_mm": 131.535,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R603",
+      "value": "1K",
+      "x_mm": 138.845,
+      "y_mm": 142.085,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q202",
+      "value": "MMBFJ309",
+      "x_mm": 107.15,
+      "y_mm": 138.095,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C205",
+      "value": "10uF 16V",
+      "x_mm": 105.16,
+      "y_mm": 128.115,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C535",
+      "value": "10n",
+      "x_mm": 154.515,
+      "y_mm": 95.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R301",
+      "value": "10R MELF",
+      "x_mm": 73.035,
+      "y_mm": 121.915,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C309",
+      "value": "100nF C0G",
+      "x_mm": 72.835,
+      "y_mm": 138.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J101",
+      "value": "VIN_SMA",
+      "x_mm": 62.9125,
+      "y_mm": 95.0,
+      "angle_deg": 180.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R211",
+      "value": "10K",
+      "x_mm": 94.225,
+      "y_mm": 134.045,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C503",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 66.425,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C412",
+      "value": "220uF BP",
+      "x_mm": 78.9644,
+      "y_mm": 69.525,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C428",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 89.875,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R411",
+      "value": "680R",
+      "x_mm": 109.695,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R205",
+      "value": "1.3K 0.1% MELF",
+      "x_mm": 99.255,
+      "y_mm": 135.315,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C415",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 76.475,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C418",
+      "value": "100uF BP",
+      "x_mm": 88.7091,
+      "y_mm": 69.525,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C519",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 72.625,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C407",
+      "value": "220uF BP",
+      "x_mm": 69.2197,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C310",
+      "value": "10nF C0G",
+      "x_mm": 77.495,
+      "y_mm": 142.885,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U602",
+      "value": "116B",
+      "x_mm": 142.17,
+      "y_mm": 146.505,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "D103",
+      "value": "LBAV199LT1G",
+      "x_mm": 133.13,
+      "y_mm": 127.165,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R504",
+      "value": "10K 1%",
+      "x_mm": 132.245,
+      "y_mm": 90.565,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R404",
+      "value": "680R",
+      "x_mm": 105.685,
+      "y_mm": 95.665,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R503",
+      "value": "40.2K 1%",
+      "x_mm": 132.245,
+      "y_mm": 88.055,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C517",
+      "value": "10nF C0G",
+      "x_mm": 154.515,
+      "y_mm": 89.755,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C603",
+      "value": "100nF C0G",
+      "x_mm": 123.405,
+      "y_mm": 149.385,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C422",
+      "value": "220uF BP",
+      "x_mm": 88.7091,
+      "y_mm": 79.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R303",
+      "value": "390R MELF",
+      "x_mm": 73.035,
+      "y_mm": 128.615,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R407",
+      "value": "160R",
+      "x_mm": 105.685,
+      "y_mm": 103.195,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C210",
+      "value": "10nF C0G",
+      "x_mm": 103.715,
+      "y_mm": 142.885,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J402",
+      "value": "OUT_1M",
+      "x_mm": 98.55,
+      "y_mm": 78.325,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C102",
+      "value": "2.2uF 63V CL23B",
+      "x_mm": 138.565,
+      "y_mm": 118.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R405",
+      "value": "7.9K",
+      "x_mm": 105.685,
+      "y_mm": 98.175,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C403",
+      "value": "220uF BP",
+      "x_mm": 69.2197,
+      "y_mm": 79.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C421",
+      "value": "390pF C0G",
+      "x_mm": 117.145,
+      "y_mm": 100.765,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C505",
+      "value": "10nF C0G",
+      "x_mm": 151.645,
+      "y_mm": 87.785,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R406",
+      "value": "100R",
+      "x_mm": 105.685,
+      "y_mm": 100.685,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C507",
+      "value": "10uF",
+      "x_mm": 129.11,
+      "y_mm": 75.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C501",
+      "value": "10uF 16V",
+      "x_mm": 129.11,
+      "y_mm": 66.325,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C563",
+      "value": "10uF 16V",
+      "x_mm": 146.255,
+      "y_mm": 75.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C202",
+      "value": "3.9pF C0G",
+      "x_mm": 103.715,
+      "y_mm": 138.945,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R103",
+      "value": "100R",
+      "x_mm": 150.095,
+      "y_mm": 119.775,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "SW101",
+      "value": "RESET_1K",
+      "x_mm": 122.605,
+      "y_mm": 127.085,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C405",
+      "value": "120pF C0G",
+      "x_mm": 117.145,
+      "y_mm": 92.885,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C515",
+      "value": "10uF",
+      "x_mm": 134.825,
+      "y_mm": 66.325,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R403",
+      "value": "10K",
+      "x_mm": 105.685,
+      "y_mm": 93.155,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "J401",
+      "value": "OUT_100K",
+      "x_mm": 98.55,
+      "y_mm": 69.275,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C312",
+      "value": "10nF C0G",
+      "x_mm": 77.495,
+      "y_mm": 144.855,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "FB503",
+      "value": "BLM18AG601",
+      "x_mm": 128.235,
+      "y_mm": 93.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "FB502",
+      "value": "BLM18AG601",
+      "x_mm": 128.235,
+      "y_mm": 90.565,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q304",
+      "value": "BCM847BS",
+      "x_mm": 86.555,
+      "y_mm": 142.04,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C520",
+      "value": "10nF C0G",
+      "x_mm": 154.515,
+      "y_mm": 91.725,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C402",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 66.425,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "FB504",
+      "value": "BLM18AG601",
+      "x_mm": 128.235,
+      "y_mm": 95.585,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C420",
+      "value": "100pF C0G",
+      "x_mm": 117.145,
+      "y_mm": 98.795,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "JP301",
+      "value": "VG_SEL",
+      "x_mm": 83.2,
+      "y_mm": 146.0,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C408",
+      "value": "100uF BP",
+      "x_mm": 69.2197,
+      "y_mm": 107.725,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C413",
+      "value": "220uF BP",
+      "x_mm": 78.9644,
+      "y_mm": 79.075,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "Q201",
+      "value": "JFE2140D",
+      "x_mm": 112.215,
+      "y_mm": 123.6,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C203",
+      "value": "10uF 16V",
+      "x_mm": 105.16,
+      "y_mm": 121.815,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "D102",
+      "value": "S1M",
+      "x_mm": 145.35,
+      "y_mm": 111.285,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R401",
+      "value": "220R MELF",
+      "x_mm": 106.705,
+      "y_mm": 108.635,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C553",
+      "value": "10uF",
+      "x_mm": 146.255,
+      "y_mm": 66.325,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C305",
+      "value": "10uF 16V",
+      "x_mm": 78.94,
+      "y_mm": 128.115,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C411",
+      "value": "82pF C0G",
+      "x_mm": 117.145,
+      "y_mm": 96.825,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C524",
+      "value": "100n",
+      "x_mm": 123.405,
+      "y_mm": 73.125,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U404",
+      "value": "OPA843xD",
+      "x_mm": 99.455,
+      "y_mm": 115.015,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C306",
+      "value": "10nF C0G",
+      "x_mm": 77.495,
+      "y_mm": 140.915,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "U601",
+      "value": "STM32G071C8Ux",
+      "x_mm": 130.73,
+      "y_mm": 148.86,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "R204",
+      "value": "1.3K 0.1% MELF",
+      "x_mm": 99.255,
+      "y_mm": 131.965,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C211",
+      "value": "100nF C0G",
+      "x_mm": 99.055,
+      "y_mm": 142.015,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    },
+    {
+      "ref": "C419",
+      "value": "100nF C0G",
+      "x_mm": 114.015,
+      "y_mm": 79.825,
+      "angle_deg": 0.0,
+      "layer": "F.Cu",
+      "locked": false
+    }
+  ]
+}

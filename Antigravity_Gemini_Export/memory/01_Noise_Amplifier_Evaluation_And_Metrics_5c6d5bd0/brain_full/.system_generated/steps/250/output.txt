@@ -1,0 +1,19 @@
+Duration: 9m11s
+Command exited with code 0.
+
+Command output:
+DONE 00_Nominal
+DONE 03_Vto_+0.2V
+DONE 01_Vto_-1.0V
+DONE 02_Vto_-0.5V
+DONE 05_Vto_+1.0V
+DONE 04_Vto_+0.5V
+DONE 06_Beta_-30pct
+DONE 08_Lambda_+100pct
+DONE 07_Beta_+50pct
+DONE 09_Cap_+30pct
+DONE 10_Realistic_unmatched
+DONE 13_J309_real_plus_JFE_2mV_2pct
+DONE 12_Extreme_unmatched_loVto
+DONE 11_Extreme_unmatched_hiVto
+Saved MMBFJ309_MISMATCH_RESULTS.md

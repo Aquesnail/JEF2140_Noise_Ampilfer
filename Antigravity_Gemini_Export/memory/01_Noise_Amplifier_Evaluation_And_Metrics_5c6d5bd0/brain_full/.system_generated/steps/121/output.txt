@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+C:\Projects\JEF2140_Simulation_BACKUP_20261219.zip -> OK (278 entries)
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\archive\LTspice_deprecated_20261219.zip -> OK (126 entries)

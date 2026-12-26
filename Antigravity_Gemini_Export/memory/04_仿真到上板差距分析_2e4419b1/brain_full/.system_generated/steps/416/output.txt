@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                
+--------                                                                                
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs                                
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\fp-lib-table                        
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_pcb                   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_pro                   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\sym-lib-table                       
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\lcsc                           
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\project                        
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\lcsc\3dmodels                  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\lcsc\footprints.pretty         
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\lcsc\symbols                   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\project\lna_mcu.kicad_sym      
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\libs\project\lna_v13_parts.kicad_sym
+
+

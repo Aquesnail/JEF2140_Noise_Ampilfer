@@ -1,0 +1,12 @@
+Duration: 12s
+Command exited with code 0.
+
+Command output:
+Wrote pm6_pm5_bias_named.txt: kept 937/957 nodes
+Verified New_3Branch_Noise_Breakdown.cir: rc=0
+Verified New_3Branch_with_7V_RC_Filter.cir: rc=0
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\AppData\Local\Temp\lna_v13_p1merge.py", line 212, in <module>
+    assert "µ" not in new_txt, "Must keep ASCII u"
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: Must keep ASCII u

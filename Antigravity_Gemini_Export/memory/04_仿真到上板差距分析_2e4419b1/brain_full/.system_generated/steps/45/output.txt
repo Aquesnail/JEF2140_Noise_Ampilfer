@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+
+Name                                         Length LastWriteTime      
+----                                         ------ -------------      
+libs                                                2026/12/19 23:16:24
+Bias.kicad_sch                               97998  2026/12/19 23:16:24
+Composite_AMP.kicad_sch                      141226 2026/12/19 23:16:24
+Direct.kicad_sch                             20472  2026/12/19 23:16:24
+Filter.kicad_sch                             70651  2026/12/19 23:16:24
+fp-lib-table                                 184    2026/12/19 23:16:24
+GainNet.kicad_sch                            74050  2026/12/19 23:16:24
+IN1_HighFreq.kicad_sch                       41345  2026/12/19 23:16:24
+IN2_LowFreq.kicad_sch                        47059  2026/12/19 23:16:24
+Input_Net.kicad_sch                          68091  2026/12/19 23:16:24
+ioc2kicad.json                               40     2026/12/19 23:16:24
+LNA.kicad_pcb                                2129   2026/12/19 23:16:24
+LNA.kicad_prl                                2290   2026/12/20 1:59:54 
+LNA.kicad_pro                                18676  2026/12/19 23:16:24
+LNA.kicad_sch                                78130  2026/12/19 23:16:24
+MCU.kicad_sch                                46733  2026/12/19 23:16:24
+Power.kicad_sch                              420632 2026/12/19 23:16:24
+relay_2-2.kicad_sch                          38185  2026/12/19 23:16:24
+sym-lib-table                                310    2026/12/19 23:16:24
+sym-lib-table.bak-before-fix-20261201-211607 292    2026/12/19 23:16:24
+sym-lib-table.bak-before-ioc2kicad           197    2026/12/19 23:16:24
+
+
+
+Name                              Length  LastWriteTime      
+----                              ------  -------------      
+docs                                      2026/12/20 22:52:46
+tests                                     2026/12/20 22:52:46
+3V_VGND_3Branch_bias_named.txt    24155   2026/12/20 11:41:35
+3V_VGND_JFET_FILTER_BJT.txt       12392   2026/12/19 23:51:06
+New_3Branch_100k_1M_10M.asc       42966   2026/12/20 22:52:46
+New_3Branch_100k_1M_10M.cir       8924    2026/12/20 22:52:46
+New_3Branch_100k_1M_10M.db        24576   2026/12/20 11:49:44
+New_3Branch_100k_1M_10M.log       2155    2026/12/20 11:49:44
+New_3Branch_100k_1M_10M.op.raw    83972   2026/12/20 11:49:43
+New_3Branch_100k_1M_10M.raw       9871932 2026/12/20 11:49:44
+New_3Branch_Noise_Breakdown.cir   4095    2026/12/20 22:52:46
+New_3Branch_with_7V_RC_Filter.cir 4720    2026/12/20 22:52:46
+pm6_pm5_bias_named.txt            25724   2026/12/20 22:52:46
+README.md                         5508    2026/12/20 22:52:46
+
+

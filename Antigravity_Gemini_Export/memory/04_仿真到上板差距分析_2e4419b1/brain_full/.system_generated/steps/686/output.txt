@@ -1,0 +1,26 @@
+The search for "memory export conversation knowledge" returned the following summary:
+Managing, exporting, and transferring conversation history and knowledge bases in **Google Antigravity** involves understanding how sessions are stored locally, how memory is scoped, and the workarounds available for exporting data[1][2][3].
+
+### 1. How Conversation History & Memory Are Stored
+* **Directory & Workspace Scoping:** Antigravity CLI and IDE scope conversation histories locally to your current working directory or workspace to maintain context hygiene[4][1]. 
+* **Local Storage Format:** On disk, raw session threads and conversation states are stored locally as binary **Protocol Buffer (`.pb`) files** (typically found under local configuration paths like `~/.config/antigravity/` on macOS/Linux or `%APPDATA%\Antigravity\` on Windows)[1][2]. Because they are stored in binary format rather than plain JSON or text, raw file parsing requires specialized handling[3].
+* **Ephemeral Agent Memory vs. Knowledge Items:** Native agent sessions do not inherently carry conversational memory across separate contexts unless explicitly written down[5]. Antigravity relies on repository context files (like markdown documentation or custom instructions) or built-in workspace configuration files to retain persistent rules[1][5].
+
+### 2. Exporting Conversations and Knowledge
+Because an automated, user-friendly "Export to JSON/ZIP" button is a frequent feature request among users dealing with protobuf constraints[3], developers and teams typically rely on a few standard approaches to export or migrate chat data:
+
+* **Open-Source Exporters & Community Tools:** Because of the `.pb` storage format, the developer community has built open-source utilities and specialized skills (such as community-created chat-exporter skills and SDK wrappers on GitHub) designed to parse local Antigravity session logs and convert them into readable formats like Markdown[2].
+* **Manual Workspace State Migration:** If you are moving your session history across machines or backing up your environment, you can copy the local workspace configuration folder directly:
+  * **macOS / Linux:** `~/.config/antigravity/`[1]
+  * **Windows:** `%APPDATA%\Antigravity\`[1]
+* **Repository Context Artifacts (Recommended for Knowledge Sharing):** To export key insights, architectural decisions, or summaries so they persist across accounts or machines, prompt the agent to save them as Markdown documentation files (e.g., inside a `.agents/` directory or project documentation) and commit them to your repository[1]. 
+* **Third-Party Memory Plugins:** Some external integrations (such as hosted memory plugins compatible with Antigravity CLI) can hook into your workflow to stream and sync chat interactions into external semantic memory layers for cross-session recall[5].
+
+Sources:
+[1] [google.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_3TB6jlOrJn-yTW0mIoscsWeDifFKeFYGTtbHRj56P0EtuTd34TxXE1Yn5Z4tgDTToFAz_hudPmeDJmy-MQHmfS5GDvsPuL6RPjVBuzlrAokFNltAQPh6wLoeEfwOLS9jEWQd-VBis9qeQW6ju5m0)
+[2] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJjRKAHIapVqovGfqtuvHs2c4tpIk1HPT9fFGetSBMNvSD6dC2ivUOZeW0Rwc1ip7kyFYIxBuEoD9iEm8GVrc7goD908Z8gsHwnkp2mB1TM-CC4X7PvszE30fCOHktKN3N3xsByVgFYet_f35ZvDf39eLuuJZMdKVM7lmTe0W0zGs5KWIxs_zPpcP_qtDO9b6oLDtP4TihRw==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYoBrnJsHCs3zk0SrXNGzCPg7dTuf1fCKUiuyPR5hILS2blxPQmcAjVXvdT_QwQfZVzSkCU73T3LExHfCvRqI4oyjD1NE3-v-MXkPz54bbxl2c6r0gvA4D-2cMTX1R8ImiCnGi3mJ6Bxjv1PRAdNihISjwnn8=)
+[4] [antigravity.google](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLadShz9end5ygCwaciTWWWaafavedPMjBfmLuFUa0Ey_pMN-7pWUuE3LtKUdqFbk0o7sGhLJKw6jpcDOPcJsoOEPIABTEzTTQanjWf3CVTH1EoUSg-B1xKCJ3cfTALb-Hjv5VV-5t)
+[5] [supermemory.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdZ7BmlN3nWs3l301NMSg_xFaj4ulAFnOxTLZyaK75yvPvE1h9ZBkVYo86vJ27rfqciLPNA8vnnA7KQo656ZRsixDvRKFyd6Db5wf5ktVIRcX8k5E-sQv-ezBReGtfVE82E-yH)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+
+---KICAD CLI---
+---ROOT---
+FullName                                                                                             Length
+--------                                                                                             ------
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA                                                            
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test                                                       
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs                                                       
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Bias.kicad_sch                                       93378 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Composite_AMP.kicad_sch                              115159
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Filter.kicad_sch                                     70651 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\fp-lib-table                                         184   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\GainNet.kicad_sch                                    72892 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Input_Net.kicad_sch                                  68091 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_pcb                                        2129  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_prl                                        2290  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_pro                                        18437 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\LNA.kicad_sch                                        131717
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\MCU.kicad_sch                                        30503 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\Power.kicad_sch                                      445034
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\relay_2-2.kicad_sch                                  39143 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\sym-lib-table                                        197   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs\lcsc                                                  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs\lcsc\3dmodels                                         
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs\lcsc\footprints.pretty                                
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA\libs\lcsc\symbols                                          
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs                                                  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Bias.kicad_sch                                  97998 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Composite_AMP.kicad_sch                         141226
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Direct.kicad_sch                                20472 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Filter.kicad_sch                                70651 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\fp-lib-table                                    184   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\GainNet.kicad_sch                               74050 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\IN1_HighFreq.kicad_sch                          41345 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\IN2_LowFreq.kicad_sch                           47059 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Input_Net.kicad_sch                             68091 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\ioc2kicad.json                                  40    
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_pcb                                   2129  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_prl                                   2290  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_pro                                   18676 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_sch                                   78130 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\MCU.kicad_sch                                   46733 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\Power.kicad_sch                                 420632
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\relay_2-2.kicad_sch                             38185 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table                                   310   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table.bak-before-fix-20261201-211607    292   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\sym-lib-table.bak-before-ioc2kicad              197   
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\lcsc                                             
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project                                          
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\lcsc\3dmodels                                    
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\lcsc\footprints.pretty                           
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\lcsc\symbols                                     
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\lna_mcu.kicad_sym                  30172 
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\Software_pintable.csv              1230  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\Software_report.md                 2334  
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\STM32G071C8Ux_Software_preview.png 139604
+C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_Test\libs\project\STM32G071C8Ux_Software_unit1.svg   200785
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+                                                                                                           
+
+

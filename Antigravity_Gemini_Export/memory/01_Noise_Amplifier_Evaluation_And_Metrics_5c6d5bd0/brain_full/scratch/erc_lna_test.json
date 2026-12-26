@@ -1,0 +1,3429 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T01:59:53",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef",
+            "violations": [
+                {
+                    "description": "Label not connected",
+                    "items": [
+                        {
+                            "description": "标签 'FILTER_100K'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 24.13
+                            },
+                            "uuid": "25f3787f-fe73-4196-b29c-da44cf2287ab"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected",
+                    "items": [
+                        {
+                            "description": "标签 'FILTER_1M'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 27.94
+                            },
+                            "uuid": "5acf7b01-307d-45c5-a2f2-03d060aff109"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected",
+                    "items": [
+                        {
+                            "description": "标签 'FILTER_1M'",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 72.39
+                            },
+                            "uuid": "a4b9e677-4f41-4665-a437-2244311d9f54"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "标签 'Gain_Net_High'",
+                            "pos": {
+                                "x": 179.07,
+                                "y": 73.66
+                            },
+                            "uuid": "9bfced54-5fbf-46aa-9060-e462aa706076"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "标签 'Gain_Net_Low'",
+                            "pos": {
+                                "x": 181.61,
+                                "y": 73.66
+                            },
+                            "uuid": "227b5b06-f694-4ec5-b2d2-6c0dd111b5c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 20.32 mm",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 24.13
+                            },
+                            "uuid": "5fe1e15a-013c-4185-9d9d-7654eeaa1704"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 20.32 mm",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 27.94
+                            },
+                            "uuid": "9f92d26e-f4ff-4b7c-a932-aaf762548738"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 8.89 mm",
+                            "pos": {
+                                "x": 212.09,
+                                "y": 21.59
+                            },
+                            "uuid": "bfc105a6-bf99-46fc-85f2-2f8593e984d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 8.89 mm",
+                            "pos": {
+                                "x": 212.09,
+                                "y": 24.13
+                            },
+                            "uuid": "1d9a6a5b-c4a4-4b43-b734-e55bf91787ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "垂直线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 69.85
+                            },
+                            "uuid": "0bafcc19-91b5-4351-bb48-6950b03f60ad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "垂直线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 69.85
+                            },
+                            "uuid": "8b7c522c-9167-4788-af88-a61d1bcd5cd1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 24.13
+                            },
+                            "uuid": "50b99ca2-323b-47bc-814b-6eb1de00c40d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 5.08 mm",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 21.59
+                            },
+                            "uuid": "4cc58420-f3b5-473d-988e-f6390e4faf80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT2_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 74.93
+                            },
+                            "uuid": "a582f1c8-9222-4946-af74-728e755162cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT1_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 85.09
+                            },
+                            "uuid": "9c553784-df0a-4728-a43d-78ee20516e68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "在符号库中 'G6K-2' 找不到符号 'Relay'",
+                    "items": [
+                        {
+                            "description": "符号 K6 [G6K-2]",
+                            "pos": {
+                                "x": 129.54,
+                                "y": 82.55
+                            },
+                            "uuid": "f22d234f-c282-407c-b609-2129d176434f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 6.35 mm",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 86.36
+                            },
+                            "uuid": "e6a4ec7d-7feb-42dd-9876-d5a7820915c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT_L_CTRL'",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 120.65
+                            },
+                            "uuid": "b9038d05-cb4a-47dc-ace3-f0fac293cfab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT_H_CTRL'",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 123.19
+                            },
+                            "uuid": "7bb8e561-f555-44b5-9956-d812190740c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'SCL'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 76.2
+                            },
+                            "uuid": "c321b9dc-4449-4577-9a04-a95de562a662"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'BAT_STAT'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 120.65
+                            },
+                            "uuid": "b7bf0d38-28e7-43c4-a397-f7a7cafde680"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'SDA'",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 76.2
+                            },
+                            "uuid": "a149df02-dd83-465c-bc94-baed8416b33a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "标签 'DM'",
+                            "pos": {
+                                "x": 176.53,
+                                "y": 110.49
+                            },
+                            "uuid": "62d9be64-dfec-4da8-a46c-1395f36a4070"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "标签 'DP'",
+                            "pos": {
+                                "x": 176.53,
+                                "y": 113.03
+                            },
+                            "uuid": "3c06bbb9-f405-44e6-b8a4-b847a22fe731"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'CHARGER_EN'",
+                            "pos": {
+                                "x": 181.61,
+                                "y": 138.43
+                            },
+                            "uuid": "c06af8c2-f4a8-4233-87a9-52b7e5aeeabc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 6.35 mm",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 38.1
+                            },
+                            "uuid": "1e823bc2-95d9-4c0f-b0a2-afe2f69814e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 41.91
+                            },
+                            "uuid": "ec9e0640-2ae7-43ed-949d-c8b90f29847c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 6.35 mm",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 55.88
+                            },
+                            "uuid": "86ab3a7a-a9b7-4c34-b828-557da3cd1d29"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 59.69
+                            },
+                            "uuid": "18aca8a4-53d5-4a35-b0c8-e2e7dd3c7b30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 6.35 mm",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 74.93
+                            },
+                            "uuid": "f48fe942-c6e0-45bb-9a7a-932536c8cbb8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 2.54 mm",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 78.74
+                            },
+                            "uuid": "7c698bb6-d742-409a-b226-d371e57bfbfa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 5.08 mm",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 34.29
+                            },
+                            "uuid": "09be8285-3e48-4249-bd19-c50045bed355"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 5.08 mm",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 52.07
+                            },
+                            "uuid": "c7d4f471-cbf5-4429-97ec-92d2b77f9b72"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "未连接的连线端点",
+                    "items": [
+                        {
+                            "description": "水平线, 长度 5.08 mm",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 71.12
+                            },
+                            "uuid": "2c767019-6a1d-468f-a875-3960fed7d3ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'HPF_1M_IN'",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 73.66
+                            },
+                            "uuid": "0804ef82-9e0a-45eb-bc36-160923f5e04d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "层次标签 'HPF_100K_IN'",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 113.03
+                            },
+                            "uuid": "b4f767ae-8dc4-44f6-bfdf-b16e0aba018c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Composite_AMP/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/e389934d-3f04-495a-94d6-14cd83b511f3",
+            "violations": [
+                {
+                    "description": "符号 Q1 在未放置的单元 [ B ] 中存在输入引脚",
+                    "items": [
+                        {
+                            "description": "符号 Q1 [BC847BS]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 72.39
+                            },
+                            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "符号 Q1 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 Q1 [BC847BS]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 72.39
+                            },
+                            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/Composite_AMP1/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/bfa4bbcd-4782-487e-8e32-292647cfacd3",
+            "violations": [
+                {
+                    "description": "符号 Q2 在未放置的单元 [ B ] 中存在输入引脚",
+                    "items": [
+                        {
+                            "description": "符号 Q2 [BC847BS]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 72.39
+                            },
+                            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "符号 Q2 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 Q2 [BC847BS]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 72.39
+                            },
+                            "uuid": "1ca0fea5-4766-445a-b27c-cfe09f52b3ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/ad2e2446-82d0-4e60-a3e6-8d7d98b52d56",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 63.5
+                            },
+                            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U18 引脚 6 [PGFB, Input, Line]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 63.5
+                            },
+                            "uuid": "c9c664e0-48be-47a8-8a38-c3398036c777"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U18 引脚 4 [PG, Open collector, Line]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 66.04
+                            },
+                            "uuid": "14b3c4e8-c42b-458f-922b-607d38181259"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U19 引脚 4 [PG, Open collector, Line]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 91.44
+                            },
+                            "uuid": "0204949c-e6cc-4498-9dd8-bc3dcb016ed0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR088 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 91.44
+                            },
+                            "uuid": "13d116d3-71d3-4d2a-95e9-4e8fda618256"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR015 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 50.8
+                            },
+                            "uuid": "58d54d51-963d-4ce0-b609-ac33d278f2b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U15 引脚 5 [SCL, Input, Line]",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 72.39
+                            },
+                            "uuid": "8aa80e12-e5f4-4e94-9c80-0b98a583c413"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "层次标签 SCL 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'SCL'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 76.2
+                            },
+                            "uuid": "c321b9dc-4449-4577-9a04-a95de562a662"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 BAT_STAT 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'BAT_STAT'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 120.65
+                            },
+                            "uuid": "b7bf0d38-28e7-43c4-a397-f7a7cafde680"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 SDA 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'SDA'",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 76.2
+                            },
+                            "uuid": "a149df02-dd83-465c-bc94-baed8416b33a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 CHARGER_EN 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'CHARGER_EN'",
+                            "pos": {
+                                "x": 181.61,
+                                "y": 138.43
+                            },
+                            "uuid": "c06af8c2-f4a8-4233-87a9-52b7e5aeeabc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U15 引脚 1 [A1, Input, Line]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 72.39
+                            },
+                            "uuid": "d40238c2-c38e-44dc-beb4-4380ca753741"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "层次标签 V2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'V2'",
+                            "pos": {
+                                "x": 212.09,
+                                "y": 45.72
+                            },
+                            "uuid": "08a985f1-7e05-4b6c-885c-c32a22d6165a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 V1 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'V1'",
+                            "pos": {
+                                "x": 212.09,
+                                "y": 63.5
+                            },
+                            "uuid": "70b51452-6808-4a55-a38d-86ffa7ce672d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 1 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 33.02
+                            },
+                            "uuid": "43b21733-37d9-4535-b162-8cb97e46e317"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 2 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 38.1
+                            },
+                            "uuid": "22d1404c-c417-4fba-ae8c-257021010b99"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 3 [VSS, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 43.18
+                            },
+                            "uuid": "74d2c4aa-99bc-401e-964d-540099549236"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 1 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 50.8
+                            },
+                            "uuid": "633b4e1f-1ade-4724-8292-dbbe9e96bf3a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 2 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 55.88
+                            },
+                            "uuid": "d1c34bc9-bde7-47f2-9628-ea8d1a04d038"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 3 [VSS, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 60.96
+                            },
+                            "uuid": "624be411-af2b-4323-b1cf-3bd698bfa984"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 1 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 69.85
+                            },
+                            "uuid": "08bdecf1-f59b-4c77-b719-f7d15260002d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 2 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 74.93
+                            },
+                            "uuid": "59d28240-67dc-4f73-b9d3-d3775c07a17c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 3 [VSS, Unspecified, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 80.01
+                            },
+                            "uuid": "e13eed0f-ca3d-48fc-bf97-50e9cc1d8246"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 6 [OUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 33.02
+                            },
+                            "uuid": "932b2242-049b-4b2b-be55-40433c2248ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 5 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 38.1
+                            },
+                            "uuid": "4287e4da-fb71-483d-bad3-7c5648b0d00f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U17 引脚 4 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 43.18
+                            },
+                            "uuid": "75a96a37-2d71-4115-929b-2d8189a408fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 6 [OUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 50.8
+                            },
+                            "uuid": "202b4daf-bca0-4008-8af1-1f56e1064e82"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 5 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 55.88
+                            },
+                            "uuid": "c401f43b-1785-489f-b7d8-de18bbd6e079"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U21 引脚 4 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 60.96
+                            },
+                            "uuid": "85fc16ac-7f44-4c47-9396-d6e8ff8bc1b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 6 [OUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 69.85
+                            },
+                            "uuid": "9b2a0754-ed31-435f-be0c-3c116a717d9d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 5 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 74.93
+                            },
+                            "uuid": "b73225bb-1e57-4d60-b611-8e9e6332bbd0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U22 引脚 4 [NC, Unspecified, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 80.01
+                            },
+                            "uuid": "e41a9e31-baa6-4963-8584-e24a8aff085f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 40.64
+                            },
+                            "uuid": "a90f0be1-ca90-489e-9f77-22a2afc508e6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 40.64
+                            },
+                            "uuid": "a90f0be1-ca90-489e-9f77-22a2afc508e6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol Q9 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 58.42
+                            },
+                            "uuid": "a3dfe900-c8ea-4df8-9646-66ece7449940"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol Q9 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 58.42
+                            },
+                            "uuid": "a3dfe900-c8ea-4df8-9646-66ece7449940"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol Q13 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 77.47
+                            },
+                            "uuid": "7de31530-499f-4a17-8765-19b840b802e8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol Q13 引脚 1 [G, Input, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 77.47
+                            },
+                            "uuid": "7de31530-499f-4a17-8765-19b840b802e8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U11 引脚 1 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 22.86
+                            },
+                            "uuid": "a3974bf2-a667-4bb8-9e6c-4863d61c8dad"
+                        },
+                        {
+                            "description": "Symbol #PWR083 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 27.94,
+                                "y": 22.86
+                            },
+                            "uuid": "1a2422cf-b639-4089-94ff-85adbc886a9e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U11 引脚 2 [VIN, Unspecified, Line]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 25.4
+                            },
+                            "uuid": "b82aa9ac-c3ef-4e62-ac20-bf14e755c717"
+                        },
+                        {
+                            "description": "Symbol #PWR081 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 27.94,
+                                "y": 25.4
+                            },
+                            "uuid": "44ead751-8f4d-4a8d-ad64-619510e6b4cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U14 引脚 1 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 38.1
+                            },
+                            "uuid": "ed156034-57a3-4ac3-9392-ed816d49cdcb"
+                        },
+                        {
+                            "description": "Symbol #PWR084 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 27.94,
+                                "y": 38.1
+                            },
+                            "uuid": "c4b1d424-17f0-42af-83d1-4a5270779f52"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U14 引脚 2 [VIN, Unspecified, Line]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 40.64
+                            },
+                            "uuid": "c187938b-041c-4139-83ad-7b5c59204ce7"
+                        },
+                        {
+                            "description": "Symbol #PWR082 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 27.94,
+                                "y": 40.64
+                            },
+                            "uuid": "fc8e210c-4261-41fd-a83d-4be1ce28ccf0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U11 引脚 3 [VOUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 25.4
+                            },
+                            "uuid": "790cab02-41ee-41a3-810c-0135e5a01b0a"
+                        },
+                        {
+                            "description": "Symbol #PWR079 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 25.4
+                            },
+                            "uuid": "503e73b5-02c2-48a0-b0bc-7b44e9f3e030"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U14 引脚 3 [VOUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 40.64
+                            },
+                            "uuid": "c9dbebcc-442a-4750-b46d-eb923eea596b"
+                        },
+                        {
+                            "description": "Symbol #PWR080 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 40.64
+                            },
+                            "uuid": "8e39546e-f237-489f-b057-b07f0f3ed33a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 6 [LED, Unspecified, Line]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 123.19
+                            },
+                            "uuid": "37f23bcc-f263-4d76-8dfa-d67596728522"
+                        },
+                        {
+                            "description": "Symbol D6 引脚 2 [A, Passive, Line]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 123.19
+                            },
+                            "uuid": "dcf258ff-6a63-42ea-a80f-87e3e0a20c59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 7 [TIME_SET, Unspecified, Line]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 125.73
+                            },
+                            "uuid": "89cb9794-79d6-4a58-be97-4522738d19ee"
+                        },
+                        {
+                            "description": "Symbol R46 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 125.73
+                            },
+                            "uuid": "ae666f5d-31e0-4475-b28a-903002835033"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 10 [CON_SEL, Unspecified, Line]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 133.35
+                            },
+                            "uuid": "1a652413-c0f9-4d72-b683-5eacc9191a44"
+                        },
+                        {
+                            "description": "Symbol R77 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 133.35
+                            },
+                            "uuid": "9fd65f70-fb0a-4455-b3d6-939dc67b6d8e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 11 [ISET, Unspecified, Line]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 135.89
+                            },
+                            "uuid": "a7cfc84a-5a04-4f99-90af-59bfe97a1cc5"
+                        },
+                        {
+                            "description": "Symbol R78 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 135.89
+                            },
+                            "uuid": "9a8d2bd4-7bb6-4dc5-a790-78e2f3c167d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 25 [EP, Unspecified, Line]",
+                            "pos": {
+                                "x": 201.93,
+                                "y": 105.41
+                            },
+                            "uuid": "1f8ede9d-c1fa-4566-b497-40bd5307f4c8"
+                        },
+                        {
+                            "description": "Symbol #PWR0104 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 201.93,
+                                "y": 105.41
+                            },
+                            "uuid": "e930f6eb-b95a-47a8-b152-097122f1da5c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 22 [VOUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 115.57
+                            },
+                            "uuid": "b1c76267-5830-4eb9-b089-5f68525e7d9f"
+                        },
+                        {
+                            "description": "Symbol C69 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 115.57
+                            },
+                            "uuid": "66ebed82-5984-4ed2-ab93-2f552d3233ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 21 [VOUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 118.11
+                            },
+                            "uuid": "b2592d05-981a-4ed4-a0d7-4f568cca2126"
+                        },
+                        {
+                            "description": "Symbol U16 引脚 22 [VOUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 115.57
+                            },
+                            "uuid": "b1c76267-5830-4eb9-b089-5f68525e7d9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 20 [VSYS, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 120.65
+                            },
+                            "uuid": "24cc0252-21e4-44f4-a599-40b8e64f1e46"
+                        },
+                        {
+                            "description": "Symbol C76 引脚 2 [Passive, Line]",
+                            "pos": {
+                                "x": 255.27,
+                                "y": 120.65
+                            },
+                            "uuid": "7cca63b3-679b-47fa-ba5a-bf9a3627eaee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 19 [VSYS, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 123.19
+                            },
+                            "uuid": "d26927f4-d992-4b57-9b7f-ddc9071ca701"
+                        },
+                        {
+                            "description": "Symbol U16 引脚 20 [VSYS, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 120.65
+                            },
+                            "uuid": "24cc0252-21e4-44f4-a599-40b8e64f1e46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 18 [PGND, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 125.73
+                            },
+                            "uuid": "d8672533-833a-4a59-8ea5-bc15d2e96eb1"
+                        },
+                        {
+                            "description": "Symbol C69 引脚 2 [Passive, Line]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 107.95
+                            },
+                            "uuid": "9861253e-2d3b-4946-b42f-56ede64218b7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 17 [LX, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 128.27
+                            },
+                            "uuid": "39e69066-ef21-490f-8626-6f3941a50f42"
+                        },
+                        {
+                            "description": "Symbol L1 引脚 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 130.81
+                            },
+                            "uuid": "da68f699-bffa-48ca-a553-a45853765d34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 16 [LX, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 130.81
+                            },
+                            "uuid": "c8ff70d6-8969-4cc2-be3b-469f9582966e"
+                        },
+                        {
+                            "description": "Symbol U16 引脚 17 [LX, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 128.27
+                            },
+                            "uuid": "39e69066-ef21-490f-8626-6f3941a50f42"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 15 [LX, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 133.35
+                            },
+                            "uuid": "905d0a2d-f00e-4fc5-9b20-09ff3eec8295"
+                        },
+                        {
+                            "description": "Symbol U16 引脚 16 [LX, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 130.81
+                            },
+                            "uuid": "c8ff70d6-8969-4cc2-be3b-469f9582966e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 14 [BST, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 135.89
+                            },
+                            "uuid": "82325373-72db-4c70-bedf-55a14f3824f6"
+                        },
+                        {
+                            "description": "Symbol C68 引脚 2 [Passive, Line]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 135.89
+                            },
+                            "uuid": "3553784e-b17d-4816-b4fd-5ef823be38df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U16 引脚 13 [VIN, Unspecified, Line]",
+                            "pos": {
+                                "x": 220.98,
+                                "y": 138.43
+                            },
+                            "uuid": "84a16e36-4665-4f45-b37b-70b2827af9bb"
+                        },
+                        {
+                            "description": "Symbol R81 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 138.43
+                            },
+                            "uuid": "25f2816b-1383-4220-8a1d-3388039071e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 34.29
+                            },
+                            "uuid": "5ae5f268-5190-4d73-b038-174bf01049fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 52.07
+                            },
+                            "uuid": "327a666d-ee4e-4c51-98ea-08cc1cb43cd3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 71.12
+                            },
+                            "uuid": "c2953aff-8f14-4918-9fc2-7ad7a18636e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 38.1
+                            },
+                            "uuid": "d2278a3f-1e0a-4201-84df-d88a0f862228"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 41.91
+                            },
+                            "uuid": "39f5d470-9fdb-4022-9781-aedd46fd4171"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 55.88
+                            },
+                            "uuid": "7a0997e5-1a60-42eb-aead-988f914dea09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 59.69
+                            },
+                            "uuid": "20d63cc9-135f-4df0-a6d2-845b686a54af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 74.93
+                            },
+                            "uuid": "fca5d9c5-2316-45ab-b4c2-b385643542a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                },
+                {
+                    "description": "Unconnected \"no connection\" flag",
+                    "items": [
+                        {
+                            "description": "没有连接",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 78.74
+                            },
+                            "uuid": "63844226-f18e-4ff5-920c-c492d73a19cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_dangling"
+                }
+            ]
+        },
+        {
+            "path": "/Sallen-Key_Filter/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/edd3aa55-1c3e-49ac-a3be-4cbb171dc2e0",
+            "violations": []
+        },
+        {
+            "path": "/GainNet/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/867f2fc5-8a53-4a49-b0bf-8a63d434a79f",
+            "violations": [
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R45 引脚 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 104.14
+                            },
+                            "uuid": "916c4c46-5963-4385-a280-b74cca6bc099"
+                        },
+                        {
+                            "description": "Symbol C40 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 109.22
+                            },
+                            "uuid": "820925f4-66a2-420c-8fb8-bca884e89c48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Output 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R45 引脚 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 90.17,
+                                "y": 99.06
+                            },
+                            "uuid": "f873abfc-c336-44c5-bc6c-c4380d492c8a"
+                        },
+                        {
+                            "description": "Symbol U5 引脚 6 [Output, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 88.9
+                            },
+                            "uuid": "0feb5c4e-11df-4aac-9b66-fd3009fc3061"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R49 引脚 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 196.85,
+                                "y": 67.31
+                            },
+                            "uuid": "07a743c8-c726-4696-b1cf-52ab617df178"
+                        },
+                        {
+                            "description": "Symbol C31 引脚 2 [Passive, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 73.66
+                            },
+                            "uuid": "c9075acb-8930-4a0c-b474-515707cb1ccf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R49 引脚 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 201.93,
+                                "y": 71.12
+                            },
+                            "uuid": "0ba44113-8574-468c-a821-acbce36b2a61"
+                        },
+                        {
+                            "description": "Symbol R51 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 201.93,
+                                "y": 73.66
+                            },
+                            "uuid": "eaef90f7-45b9-45f5-9948-d58353566c9a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R48 引脚 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 101.6
+                            },
+                            "uuid": "1f770f70-af3d-436c-87b2-70443cdc01e2"
+                        },
+                        {
+                            "description": "Symbol R47 引脚 2 [Passive, Line]",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 101.6
+                            },
+                            "uuid": "04bba023-a90e-4b78-a3e7-10fa76addb02"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Output 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol R48 引脚 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 96.52
+                            },
+                            "uuid": "cbc3a8f4-e98c-434d-b789-184e16012209"
+                        },
+                        {
+                            "description": "Symbol U7 引脚 6 [Output, Line]",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 86.36
+                            },
+                            "uuid": "21b1493f-73aa-46a7-8109-8afbd502e03d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Bias/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/2c4d3c2f-cc04-4695-b0e2-9d0ee5e5cc13",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 68.58
+                            },
+                            "uuid": "71fc86b9-130b-48fe-9991-26cdb34c03ff"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "符号 U1 在未放置的单元 [ C ] 中存在输入电源引脚",
+                    "items": [
+                        {
+                            "description": "符号 U1 [NE5532]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 62.23
+                            },
+                            "uuid": "556fd94e-d958-4407-bbf1-23a46e394875"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "符号 U1 有未放置的单元 [ C ]",
+                    "items": [
+                        {
+                            "description": "符号 U1 [NE5532]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 62.23
+                            },
+                            "uuid": "556fd94e-d958-4407-bbf1-23a46e394875"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "符号 U4 在未放置的单元 [ A, B ] 中存在输入引脚",
+                    "items": [
+                        {
+                            "description": "符号 U4 [OPA1612AxD]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 90.17
+                            },
+                            "uuid": "94e4ecaa-c786-4bf1-8f75-ab9ce0810eba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "符号 U4 有未放置的单元 [ A, B ]",
+                    "items": [
+                        {
+                            "description": "符号 U4 [OPA1612AxD]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 90.17
+                            },
+                            "uuid": "94e4ecaa-c786-4bf1-8f75-ab9ce0810eba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/relay_2-3/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/dde45651-d4b3-4634-9a40-be7bc009836d",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR065 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 54.61
+                            },
+                            "uuid": "a96fd97b-b166-432e-8609-9e986112d7e6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT2_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 74.93
+                            },
+                            "uuid": "a582f1c8-9222-4946-af74-728e755162cb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT1_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 85.09
+                            },
+                            "uuid": "9c553784-df0a-4728-a43d-78ee20516e68"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U10 引脚 5 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 54.61
+                            },
+                            "uuid": "e04198fb-3d33-4438-b4ad-cc3dcb1ef89b"
+                        },
+                        {
+                            "description": "Symbol #PWR065 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 54.61
+                            },
+                            "uuid": "a96fd97b-b166-432e-8609-9e986112d7e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U10 引脚 6 [OUT1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 57.15
+                            },
+                            "uuid": "64155188-7247-4d0e-8304-2c34eab3706e"
+                        },
+                        {
+                            "description": "Symbol K3 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 92.71
+                            },
+                            "uuid": "23f2429b-ebfd-404a-afa1-a4a74c1197b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U10 引脚 3 [IN2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 52.07
+                            },
+                            "uuid": "d61da4c4-fc8e-4c6f-ba1d-c0b322fbe28d"
+                        },
+                        {
+                            "description": "Symbol U10 引脚 4 [IN1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 52.07
+                            },
+                            "uuid": "ea102996-764d-41dd-87aa-5079151c80d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U10 引脚 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 54.61
+                            },
+                            "uuid": "fc74318f-57f8-4f07-8cfa-a257d0e51413"
+                        },
+                        {
+                            "description": "Symbol #PWR066 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 54.61
+                            },
+                            "uuid": "b56b8001-3a1b-4d0b-8455-ce440291bbfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U10 引脚 1 [OUT2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 57.15
+                            },
+                            "uuid": "b6790339-c8d1-4dae-b7c9-b4f65ec3b89b"
+                        },
+                        {
+                            "description": "Symbol K3 引脚 8 [Passive, Line]",
+                            "pos": {
+                                "x": 137.16,
+                                "y": 92.71
+                            },
+                            "uuid": "0b7a6b60-9db3-4b88-85c6-d2fe7a839402"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/GainNet/relay_2-4/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/867f2fc5-8a53-4a49-b0bf-8a63d434a79f/8d660dc3-98c0-475d-83d8-dbf60a14fdc1",
+            "violations": [
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U20 引脚 5 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 54.61
+                            },
+                            "uuid": "e04198fb-3d33-4438-b4ad-cc3dcb1ef89b"
+                        },
+                        {
+                            "description": "Symbol #PWR095 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 54.61
+                            },
+                            "uuid": "a96fd97b-b166-432e-8609-9e986112d7e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U20 引脚 6 [OUT1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 57.15
+                            },
+                            "uuid": "64155188-7247-4d0e-8304-2c34eab3706e"
+                        },
+                        {
+                            "description": "Symbol K4 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 92.71
+                            },
+                            "uuid": "23f2429b-ebfd-404a-afa1-a4a74c1197b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U20 引脚 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 54.61
+                            },
+                            "uuid": "fc74318f-57f8-4f07-8cfa-a257d0e51413"
+                        },
+                        {
+                            "description": "Symbol #PWR096 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 54.61
+                            },
+                            "uuid": "b56b8001-3a1b-4d0b-8455-ce440291bbfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U20 引脚 1 [OUT2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 57.15
+                            },
+                            "uuid": "b6790339-c8d1-4dae-b7c9-b4f65ec3b89b"
+                        },
+                        {
+                            "description": "Symbol K4 引脚 8 [Passive, Line]",
+                            "pos": {
+                                "x": 137.16,
+                                "y": 92.71
+                            },
+                            "uuid": "0b7a6b60-9db3-4b88-85c6-d2fe7a839402"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/relay_2-4/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/5b9cd742-a814-44b3-b665-478f580bc3ac",
+            "violations": [
+                {
+                    "description": "层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT2_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 74.93
+                            },
+                            "uuid": "a582f1c8-9222-4946-af74-728e755162cb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT1_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 85.09
+                            },
+                            "uuid": "9c553784-df0a-4728-a43d-78ee20516e68"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U12 引脚 5 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 54.61
+                            },
+                            "uuid": "e04198fb-3d33-4438-b4ad-cc3dcb1ef89b"
+                        },
+                        {
+                            "description": "Symbol #PWR069 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 54.61
+                            },
+                            "uuid": "a96fd97b-b166-432e-8609-9e986112d7e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U12 引脚 6 [OUT1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 57.15
+                            },
+                            "uuid": "64155188-7247-4d0e-8304-2c34eab3706e"
+                        },
+                        {
+                            "description": "Symbol K5 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 92.71
+                            },
+                            "uuid": "23f2429b-ebfd-404a-afa1-a4a74c1197b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U12 引脚 3 [IN2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 52.07
+                            },
+                            "uuid": "d61da4c4-fc8e-4c6f-ba1d-c0b322fbe28d"
+                        },
+                        {
+                            "description": "Symbol U12 引脚 4 [IN1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 52.07
+                            },
+                            "uuid": "ea102996-764d-41dd-87aa-5079151c80d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U12 引脚 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 54.61
+                            },
+                            "uuid": "fc74318f-57f8-4f07-8cfa-a257d0e51413"
+                        },
+                        {
+                            "description": "Symbol #PWR070 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 54.61
+                            },
+                            "uuid": "b56b8001-3a1b-4d0b-8455-ce440291bbfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U12 引脚 1 [OUT2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 57.15
+                            },
+                            "uuid": "b6790339-c8d1-4dae-b7c9-b4f65ec3b89b"
+                        },
+                        {
+                            "description": "Symbol K5 引脚 8 [Passive, Line]",
+                            "pos": {
+                                "x": 137.16,
+                                "y": 92.71
+                            },
+                            "uuid": "0b7a6b60-9db3-4b88-85c6-d2fe7a839402"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/relay_2-5/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/f4b1945d-c086-4022-b42d-24473d4868db",
+            "violations": [
+                {
+                    "description": "层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT2_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 74.93
+                            },
+                            "uuid": "a582f1c8-9222-4946-af74-728e755162cb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚",
+                    "items": [
+                        {
+                            "description": "层次标签 'OUT1_2'",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 85.09
+                            },
+                            "uuid": "9c553784-df0a-4728-a43d-78ee20516e68"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "hier_label_mismatch"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U13 引脚 5 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 54.61
+                            },
+                            "uuid": "e04198fb-3d33-4438-b4ad-cc3dcb1ef89b"
+                        },
+                        {
+                            "description": "Symbol #PWR073 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 54.61
+                            },
+                            "uuid": "a96fd97b-b166-432e-8609-9e986112d7e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U13 引脚 6 [OUT1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 57.15
+                            },
+                            "uuid": "64155188-7247-4d0e-8304-2c34eab3706e"
+                        },
+                        {
+                            "description": "Symbol K6 引脚 1 [Passive, Line]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 92.71
+                            },
+                            "uuid": "23f2429b-ebfd-404a-afa1-a4a74c1197b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Unspecified 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U13 引脚 3 [IN2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 52.07
+                            },
+                            "uuid": "d61da4c4-fc8e-4c6f-ba1d-c0b322fbe28d"
+                        },
+                        {
+                            "description": "Symbol U13 引脚 4 [IN1, Unspecified, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 52.07
+                            },
+                            "uuid": "ea102996-764d-41dd-87aa-5079151c80d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Power input 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U13 引脚 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 54.61
+                            },
+                            "uuid": "fc74318f-57f8-4f07-8cfa-a257d0e51413"
+                        },
+                        {
+                            "description": "Symbol #PWR074 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 54.61
+                            },
+                            "uuid": "b56b8001-3a1b-4d0b-8455-ce440291bbfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Unspecified 和 Passive 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U13 引脚 1 [OUT2, Unspecified, Line]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 57.15
+                            },
+                            "uuid": "b6790339-c8d1-4dae-b7c9-b4f65ec3b89b"
+                        },
+                        {
+                            "description": "Symbol K6 引脚 8 [Passive, Line]",
+                            "pos": {
+                                "x": 137.16,
+                                "y": 92.71
+                            },
+                            "uuid": "0b7a6b60-9db3-4b88-85c6-d2fe7a839402"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/IN1_HighFreq/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/f6906744-992e-4a45-a150-ed0c2d00eb53",
+            "violations": [
+                {
+                    "description": "符号 D4 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 D4 [BAV199DW]",
+                            "pos": {
+                                "x": 135.89,
+                                "y": 80.01
+                            },
+                            "uuid": "3283c9cb-835e-4cd9-8656-b450faedca33"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/IN2_LowFreq/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/9bc7ee26-65fc-4cb9-a3c0-8fb5f8a94060",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 78.74
+                            },
+                            "uuid": "7cc91685-24d1-49e1-bd6d-92c9be62973c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "符号 D2 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 D2 [BAV199DW]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 93.98
+                            },
+                            "uuid": "5df8c95c-f084-407a-bc2e-51a3171a3ed9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "符号 D1 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 D1 [BAV199DW]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 93.98
+                            },
+                            "uuid": "44dfe7bc-fe53-4d02-8352-10d486a1ab12"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/Direct/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/bc85060c-12fd-4f03-9d08-e3885a2c1809",
+            "violations": [
+                {
+                    "description": "符号 D3 有未放置的单元 [ B ]",
+                    "items": [
+                        {
+                            "description": "符号 D3 [BAV199DW]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 87.63
+                            },
+                            "uuid": "20ede3e1-7761-4808-991d-1a166aa119e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                }
+            ]
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/a79b485a-b711-4380-8f98-91ad280d0bef/26689bad-166f-44d2-9481-1fbb085ab28e",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 11 [PA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 63.5
+                            },
+                            "uuid": "f8743ddb-e145-42f0-b5a8-1a8f731b047d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 12 [PA1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 66.04
+                            },
+                            "uuid": "eaf753ba-36b0-4db5-b26d-ff41061d9198"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 32 [PA10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 68.58
+                            },
+                            "uuid": "1104a60d-e07e-4ac9-bd5d-fb3e0142416b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 33 [PA11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 71.12
+                            },
+                            "uuid": "8bdbd615-ab97-4a1f-81f4-e2d016aec129"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 34 [PA12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 73.66
+                            },
+                            "uuid": "30488e28-95bd-41e0-bb4a-66d35d03bf4c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 35 [PA13-SYS_SWDIO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 76.2
+                            },
+                            "uuid": "95d7894b-2f0f-4e08-b6a5-91f2fbbbcace"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 36 [PA14-BOOT0-SYS_SWCLK, Input, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 78.74
+                            },
+                            "uuid": "fca15831-87d9-47bd-806f-12608ca5d2dd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 36 [PA14-BOOT0-SYS_SWCLK, Input, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 78.74
+                            },
+                            "uuid": "fca15831-87d9-47bd-806f-12608ca5d2dd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 37 [PA15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 81.28
+                            },
+                            "uuid": "96e4c298-6105-4b02-a50f-5a00a5eea38e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 13 [PA2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 83.82
+                            },
+                            "uuid": "5e5890cb-4fc3-43f9-9872-6cd8ac419db4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 14 [PA3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 86.36
+                            },
+                            "uuid": "97c39fc6-1b8b-497a-b5b7-f07b9a5cc71f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 15 [PA4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 88.9
+                            },
+                            "uuid": "d1212911-68e1-429e-af04-826e0a2589a6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 16 [PA5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 91.44
+                            },
+                            "uuid": "1195714e-fca4-4c9e-80f8-8691e8bd0fd9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 17 [PA6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 93.98
+                            },
+                            "uuid": "3c952025-d547-426b-8d15-e025dc07f63e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 18 [PA7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 96.52
+                            },
+                            "uuid": "9499149a-d4b9-484d-b151-f6c664d7e5ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 28 [PA8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 99.06
+                            },
+                            "uuid": "94625600-fc70-4947-a1e8-1d5863f13687"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 29 [PA9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 101.6
+                            },
+                            "uuid": "8edc1def-b7af-44c7-ac13-695a49956d62"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 1 [PC13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 104.14
+                            },
+                            "uuid": "d5d44266-012e-4640-be48-cea6e08e3a8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 2 [PC14-OSC32_IN, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 106.68
+                            },
+                            "uuid": "762b997f-0495-4f70-988b-a96740a47c08"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 3 [PC15-OSC32_OUT, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 109.22
+                            },
+                            "uuid": "913fdf84-1490-483d-98b4-e2bf19935e29"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 30 [PC6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 111.76
+                            },
+                            "uuid": "1ac51d2a-2d79-4146-b365-16799e0582ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 31 [PC7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 114.3
+                            },
+                            "uuid": "a42f4b76-e2c4-4c41-8b2a-390ea96ca40d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR050 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 90.17,
+                                "y": 39.37
+                            },
+                            "uuid": "6f0df38b-8b32-4f1b-a3a0-cf56b01c84ab"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 19 [PB0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 63.5
+                            },
+                            "uuid": "f0e72498-43a1-45e3-b471-f47d069a637c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 20 [PB1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 66.04
+                            },
+                            "uuid": "3bc2a375-95f3-49b5-8fc9-ebe7537e8e05"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 22 [PB10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 68.58
+                            },
+                            "uuid": "4ef43440-bc17-4c51-ae85-48d1c382a5b4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 23 [PB11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 71.12
+                            },
+                            "uuid": "b916b899-9dc1-4c72-b3bd-733692f6d35f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 24 [PB12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 73.66
+                            },
+                            "uuid": "8ac8a93b-4380-42b7-84a6-af452f249120"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 25 [PB13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 76.2
+                            },
+                            "uuid": "a291c1f3-3652-4c18-9fa9-0316541633dc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 26 [PB14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 78.74
+                            },
+                            "uuid": "1bbc8689-00c4-4fc5-a58a-f162ecb290b7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 27 [PB15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 81.28
+                            },
+                            "uuid": "ced45209-de65-4e52-b222-0a2c339a3239"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 21 [PB2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 83.82
+                            },
+                            "uuid": "e40ac326-0896-4f73-aa0e-b8d15247698f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 42 [PB3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 86.36
+                            },
+                            "uuid": "eeffb228-dc63-4605-8ef3-012fbc7ba64f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 43 [PB4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 88.9
+                            },
+                            "uuid": "bdd99fba-399e-4cb0-bb83-29c45fedef59"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 44 [PB5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 91.44
+                            },
+                            "uuid": "c22d6c44-ec11-4dfb-85af-73e46dd956f2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 45 [PB6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 93.98
+                            },
+                            "uuid": "57449a70-6c04-4436-bb77-a42cdce65257"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 46 [PB7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 96.52
+                            },
+                            "uuid": "bfcad22a-ba3c-4830-a1e4-6fede1093c98"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 47 [PB8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 99.06
+                            },
+                            "uuid": "4c442771-2051-4fdb-b24d-52d5f8ae1dc2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 48 [PB9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 101.6
+                            },
+                            "uuid": "a30c6ca1-296b-48d5-a8de-fd8d7bacea8a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 38 [PD0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 104.14
+                            },
+                            "uuid": "a25d2937-23f3-4348-a2c8-41d7046f6b8e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 39 [PD1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 106.68
+                            },
+                            "uuid": "50016415-cd50-467b-b7d2-3308c3d1edd0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 40 [PD2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 109.22
+                            },
+                            "uuid": "048eae02-2af1-4fa3-9613-eb1d877703e0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 41 [PD3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 111.76
+                            },
+                            "uuid": "00bbbbd5-3169-48cb-9405-43083ea306bb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 8 [PF0-OSC_IN, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 114.3
+                            },
+                            "uuid": "54ce3744-be64-4247-ade6-c32e661bbbbf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 9 [PF1-OSC_OUT, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 116.84
+                            },
+                            "uuid": "aea50f62-0664-4be9-9b0b-de2d9c3c0f1a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 引脚 10 [PF2-NRST, Bidirectional, Line]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 119.38
+                            },
+                            "uuid": "7a23fc4f-3ef5-4124-b6db-5ec33799c678"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        }
+    ],
+    "source": "LNA.kicad_sch"
+}

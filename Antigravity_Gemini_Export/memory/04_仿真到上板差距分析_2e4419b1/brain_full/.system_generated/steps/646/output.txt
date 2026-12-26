@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+=== U601 connected non-GND pins ===
+  pin 1  : (-2.75, +3.55) = /05_MCU_Control/LED_STAT
+  pin 4  : (-1.25, +3.55) = +3V3
+  pin 5  : (-0.75, +3.55) = +3V3
+  pin 6  : (-0.25, +3.55) = +3V3
+  pin 7  : (+0.25, +3.55) = GND
+  pin 10 : (+1.75, +3.55) = /05_MCU_Control/NRST
+  pin 11 : (+2.25, +3.55) = K1_SET
+  pin 12 : (+2.75, +3.55) = K1_RST
+  pin 13 : (+3.55, +2.75) = K2_SET
+  pin 14 : (+3.55, +2.25) = K2_RST
+  pin 15 : (+3.55, +1.75) = BAT_ADC
+  pin 17 : (+3.55, +0.75) = GND
+  pin 35 : (-2.25, -3.55) = /05_MCU_Control/SWDIO
+  pin 36 : (-2.75, -3.55) = /05_MCU_Control/SWCLK

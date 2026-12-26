@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_sch (0 symbols, 10 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\01_Input_Protect.kicad_sch (27 symbols, 65 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\02_FE_Channel.kicad_sch (40 symbols, 94 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\03_Post_3Branch.kicad_sch (77 symbols, 168 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\04_Power_4Rail.kicad_sch (111 symbols, 184 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\05_MCU_Control.kicad_sch (39 symbols, 59 wires)
+Duplicate (path, ref, unit): [(('/c6ed8377-99a3-5428-b89d-c4db0e824b1d/878a9951-ba82-5e5e-b317-f34658c6b375', 'R601', 1), 'Device:R', 'Device:R')]
+Warning: schematic has annotation errors, please use the schematic editor to fix them
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new2_01_Input_Protect.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new2_02_FE_Channel.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new2_03_Post_3Branch.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new2_04_Power_4Rail.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new2_05_MCU_Control.pdf'.
+Done.

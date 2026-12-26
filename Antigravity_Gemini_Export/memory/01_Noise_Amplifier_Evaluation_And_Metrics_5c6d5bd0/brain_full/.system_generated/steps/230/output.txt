@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+
+  Id MainWindowTitle StartTime          Path                                    
+  -- --------------- ---------          ----                                    
+2984                 2026/12/20 0:08:04 C:\Program Files\ADI\LTspice\LTspice.exe
+                                                                                
+
+

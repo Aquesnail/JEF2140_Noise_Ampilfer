@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+BOM: b'V\x00' count u00b5: 17 count u03bc: 0
+'SYMATTR Value 22µF'
+'SYMATTR Value 22µF'
+'SYMATTR Value 220µF'
+'SYMATTR Value 220µF'
+'SYMATTR Value 22µF'
+'SYMATTR Value 22µF'
+'SYMATTR Value 22µF'

@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+C:\Users\GoodUser\.gemini\config\plugins\kicad-toolkit\server\kicad_mcp_server.py
+  L3: Combines headless `kicad-cli` automation with lazy `kipy` IPC API access for KiCad 10.
+  L112:     from kipy import KiCad
+  L114:     return KiCad(timeout_ms=timeout_ms)
+  L119:     from kipy.proto.common.types import DocumentType
+  L122:     docs = kicad.get_open_documents(DocumentType.Value("DOCTYPE_PCB"))
+  L127:     return kicad, kicad.get_board()
+  L398: # Live KiCad 10 IPC API tools (lazy connection via kipy)
+  L403: def kicad_live_status() -> dict[str, Any]:
+  L406:         from kipy.proto.common.types import DocumentType
+  L410:         sch_docs = kicad.get_open_documents(DocumentType.Value("DOCTYPE_SCHEMATIC"))
+  L411:         pcb_docs = kicad.get_open_documents(DocumentType.Value("DOCTYPE_PCB"))
+  L423: def kicad_live_pcb_summary() -> dict[str, Any]:
+  L441: def kicad_live_pcb_footprints(
+  L447:         from kipy.util import to_mm
+  L475: def kicad_live_pcb_nets(filter_name: str = "", limit: int = 200) -> dict[str, Any]:
+  L493: def kicad_live_pcb_move_footprint(
+  L501:         from kipy.geometry import Angle, Vector2
+  L534: def kicad_live_pcb_refill_zones() -> dict[str, Any]:
+  L545: def kicad_live_pcb_save() -> dict[str, Any]:
+  L556: def kicad_live_run_action(action: str) -> dict[str, Any]:

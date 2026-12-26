@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_sch (0 symbols, 10 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\01_Input_Protect.kicad_sch (27 symbols, 65 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\02_FE_Channel.kicad_sch (40 symbols, 95 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\03_Post_3Branch.kicad_sch (77 symbols, 168 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\04_Power_4Rail.kicad_sch (111 symbols, 184 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\05_MCU_Control.kicad_sch (37 symbols, 58 wires)
+Duplicate (path, ref, unit): []
+Traceback (most recent call last):
+  File "<stdin>", line 51, in <module>
+  File "<stdin>", line 21, in chk
+AssertionError: FAIL FE_CH1 C206: got=('Net-(U201B-+)', '-6V_FE_FILT') exp=('/FE_CH1/U_TAIL_INP', '-6V_FE_FILT')

@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+Moved 60 footprints in undoable commit.
+Created groups: ['FE_CH1(0)', 'FE_CH2(0)']
+
+=== FE_CH1: bbox [158.47, 61.91] -> [192.44, 80.58] (33.96 x 18.66 mm) ===
+  Overlaps: 0
+  Tight gaps (<0.25mm): 0
+  Critical net pad-to-pad spans:
+    /FE_CH1/VO_M              :  4.88 x  4.86 mm  (Q202.1, U201.2, C202.1, R204.2)
+    /FE_CH1/VO_P              :  6.03 x  4.86 mm  (Q203.1, U201.3, R205.2)
+    Net-(C201-Pad1)           :  4.02 x  5.70 mm  (Q201.8, R202.1, R203.1, C201.1)
+    Net-(Q201-Pad4)           :  3.03 x  0.09 mm  (Q201.4, R201.2)
+    Net-(Q202-S)              :  7.73 x  2.36 mm  (Q201.2, Q202.2)
+    Net-(Q203-S)              :  2.78 x  0.36 mm  (Q201.6, Q203.2)
+    OUT_CH1                   :  8.05 x  5.82 mm  (U201.1, C202.2, R203.2, C201.2)
+
+=== FE_CH2: bbox [158.47, 87.92] -> [192.44, 106.58] (33.96 x 18.66 mm) ===
+  Overlaps: 0
+  Tight gaps (<0.25mm): 0
+  Critical net pad-to-pad spans:
+    /FE_CH2/VO_M              :  4.88 x  4.86 mm  (Q302.1, U301.2, C302.1, R304.2)
+    /FE_CH2/VO_P              :  6.03 x  4.86 mm  (Q303.1, U301.3, R305.2)
+    Net-(C301-Pad1)           :  4.02 x  5.69 mm  (Q301.8, R302.1, R303.1, C301.1)
+    Net-(Q301-Pad4)           :  3.03 x  0.09 mm  (Q301.4, R301.2)
+    Net-(Q302-S)              :  7.73 x  2.36 mm  (Q301.2, Q302.2)
+    Net-(Q303-S)              :  2.78 x  0.36 mm  (Q301.6, Q303.2)
+    OUT_CH2                   :  8.05 x  5.82 mm  (U301.1, C302.2, R303.2, C301.2)

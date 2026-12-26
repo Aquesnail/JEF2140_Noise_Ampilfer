@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+  backup/pre-reorg-20261219 0d86696 Add HANDOFF_CONTEXT.md and new 3-branch post-stage simulation
+* main                      54c9f82 [ahead 5] sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)
+  sim/v1-supply-change      044b6e8 sim(v1): archive deprecated LTspice, centralize models/ (KF=0.2e-18), version 粗改供电电源
+  sim/v2-no-out4            aa785ca sim(v2): 粗改供电电源_取消同相放大OUT4 (KF=0.2e-18)
+  sim/v3-low-id-high-rd     612a6a1 sim(v3): 粗改供电电源_减小jfet电流，提高Rd (KF=0.04e-18)
+  sim/v4-psrr-measure       25f4147 sim(v4): 粗改供电电源_减小jfet电流，提高Rd_测量PSRR (KF=0.04e-18)
+  sim/v5-3branch            54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)
+---TAG---
+backup-pre-reorg-20261219
+---ARCHIVE TRACKED---
+Simulation/archive/LTspice_deprecated_20261219.zip
+---KF PER BRANCH---
+sim/v1-supply-change -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.2e-18 FC=0.5)
+sim/v2-no-out4 -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.2e-18 FC=0.5)
+sim/v3-low-id-high-rd -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)
+sim/v4-psrr-measure -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)
+sim/v5-3branch -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)
+main -> .model NJFEx140 NJF (BETA=14.24m BETATCE=-0.22 VTO=-975m VTOTC=0.45m LAMBDA=11.9m RD=10 RS=8 N=1 M=0.33 PB=0.705 IS=5.34f CGD=3.5p CGS=9.2p AF=1 KF=0.04e-18 FC=0.5)

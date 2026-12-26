@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+Live footprints: 222
+Shape BoardRectangle layer=47 bbox=(61.50,57.75) size=(80.00x60.00)
+
+=== Connectors & Switches ===
+Traceback (most recent call last):
+  File "<stdin>", line 30, in <module>
+AttributeError: 'FootprintInstance' object has no attribute 'bounding_box'

@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 33
+    print(f'  {n.attrib[" name\]:<28}
+                        ^
+SyntaxError: unterminated string literal (detected at line 33)

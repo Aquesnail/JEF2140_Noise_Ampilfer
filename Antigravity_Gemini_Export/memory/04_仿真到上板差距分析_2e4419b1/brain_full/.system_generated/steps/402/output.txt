@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+Omron_G6KU-2: 	(symbol "Omron_G6KU-2"
+		(extends "Relay_DPDT_Latching_1coil")
+		(property "Reference" "K"
+			(at 16.51 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Omron_G6KU-2"
+			(at 16.51 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Omron_G6K-2P-Y"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(j
+G6K-2F-Y pads: ['11', '12', '14', '21', '22', '24', 'A1', 'A2']
+JFE2140D unit 1_1: [('1', '', '2.54 -5.08 90'), ('2', '', '2.54 5.08 270'), ('4', '', '-5.08 0 0')]
+JFE2140D unit 2_1: [('5', '', '2.54 -5.08 90'), ('6', '', '2.54 5.08 270'), ('8', '', '-5.08 0 0')]
+JFE2140D unit 3_0: [('3', 'VCH', '0 10.16 270'), ('7', 'VCL', '0 -10.16 90')]
+[Connector.kicad_sym:Conn_Coaxial] ext=None pins=[('1', 'In', 'passive', '-5.08 0 0'), ('2', 'Ext', 'passive', '0 -5.08 90')]
+[Connector_Generic.kicad_sym:Conn_01x03] ext=None pins=[('1', 'Pin_1', 'passive', '-5.08 2.54 0'), ('2', 'Pin_2', 'passive', '-5.08 0 0'), ('3', 'Pin_3', 'passive', '-5.08 -2.54 0')]
+[Connector_Generic.kicad_sym:Conn_01x04] ext=None pins=[('1', 'Pin_1', 'passive', '-5.08 2.54 0'), ('2', 'Pin_2', 'passive', '-5.08 0 0'), ('3', 'Pin_3', 'passive', '-5.08 -2.54 0'), ('4', 'Pin_4', 'passive', '-5.08 -5.08 0')]
+[Transistor_FET.kicad_sym:BSS138] ext=Q_NMOS_GSD pins=[]
+[Transistor_FET.kicad_sym:AO3400A] ext=Q_NMOS_GSD pins=[]
+[power.kicad_sym:GND] ext=None pins=[('1', '', 'power_in', '0 0 270')]
+[power.kicad_sym:+3V3] ext=None pins=[('1', '', 'power_in', '0 0 90')]
+[power.kicad_sym:PWR_FLAG] ext=None pins=[('1', '', 'power_out', '0 0 90')]
+STM32G071 total pins=48
+  MCU 11  PA0                    bidirectional @(-33.02 27.94 0)
+  MCU 12  PA1                    bidirectional @(-33.02 25.4 0)
+  MCU 32  PA10                   bidirectional @(-33.02 22.86 0)
+  MCU 33  PA11                   bidirectional @(-33.02 20.32 0)
+  MCU 34  PA12                   bidirectional @(-33.02 17.78 0)
+  MCU 35  PA13-SYS_SWDIO         bidirectional @(-33.02 15.24 0)
+  MCU 36  PA14-BOOT0-SYS_SWCLK   input        @(-33.02 12.7 0)
+  MCU 37  PA15                   bidirectional @(-33.02 10.16 0)
+  MCU 13  PA2                    bidirectional @(-33.02 7.62 0)
+  MCU 14  PA3                    bidirectional @(-33.02 5.08 0)
+  MCU 15  PA4                    bidirectional @(-33.02 2.54 0)
+  MCU 16  PA5                    bidirectional @(-33.02 0 0)
+  MCU 17  PA6                    bidirectional @(-33.02 -2.54 0)
+  MCU 1   PC13                   bidirectional @(-33.02 -12.7 0)
+  MCU 19  PB0                    bidirectional @(22.86 27.94 180)
+  MCU 20  PB1                    bidirectional @(22.86 25.4 180)
+  MCU 22  PB10                   bidirectional @(22.86 22.86 180)
+  MCU 23  PB11                   bidirectional @(22.86 20.32 180)
+  MCU 24  PB12                   bidirectional @(22.86 17.78 180)
+  MCU 25  PB13                   bidirectional @(22.86 15.24 180)
+  MCU 26  PB14                   bidirectional @(22.86 12.7 180)
+  MCU 27  PB15                   bidirectional @(22.86 10.16 180)
+  MCU 21  PB2                    bidirectional @(22.86 7.62 180)
+  MCU 10  PF2-NRST               bidirectional @(22.86 -27.94 180)
+  MCU 6   VDD                    power_in     @(5.08 40.64 270)
+  MCU 7   VSS                    power_in     @(0 -38.1 90)
+FP OK   Capacitor_Tantalum_SMD.pretty/CP_EIA-3216-18_Kemet-A.kicad_mod
+FP OK   Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod
+FP OK   Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod
+FP OK   LED_SMD.pretty/LED_0603_1608Metric.kicad_mod
+Film P7.5: ['C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.0mm_W3.0mm_P7.50mm_FKS3_FKP3.kicad_mod', 'C_Rect_L10.0mm_W3.0mm_P7.50mm_MKS4.kicad_mod', 'C_Rect_L10.0mm_W4.0mm_P7.50mm_FKS3_FKP3.kicad_mod']
+DPDT SW: []
+Tactile 6mm: ['SW_PUSH_6mm.kicad_mod', 'SW_PUSH_6mm_H13mm.kicad_mod', 'SW_PUSH_6mm_H4.3mm.kicad_mod']

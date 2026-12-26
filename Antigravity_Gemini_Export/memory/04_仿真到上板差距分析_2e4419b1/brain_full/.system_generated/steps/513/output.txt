@@ -1,0 +1,29 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\\scratch\\lna_v13_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 1,
+    "error_count": 0,
+    "warning_count": 1,
+    "violations": [
+      {
+        "description": "Unconnected wire endpoint",
+        "items": [
+          {
+            "description": "Horizontal Wire, length 25.40 mm",
+            "pos": {
+              "x": 101.6,
+              "y": 60.96
+            },
+            "uuid": "1ba33cc4-6083-5f2b-a275-dca46552c881"
+          }
+        ],
+        "severity": "warning",
+        "type": "unconnected_wire_endpoint"
+      }
+    ],
+    "truncated": false
+  }
+}

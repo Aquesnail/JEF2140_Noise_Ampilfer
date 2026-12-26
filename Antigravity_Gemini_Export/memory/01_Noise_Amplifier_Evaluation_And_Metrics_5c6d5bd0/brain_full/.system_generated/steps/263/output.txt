@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/run_mmbfj309_mismatch.py', LF will be replaced by CRLF the next time Git touches it
+[main 6994d31] sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+ 2 files changed, 468 insertions(+)
+ create mode 100644 Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/MMBFJ309_MISMATCH_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/run_mmbfj309_mismatch.py
+6994d31 (HEAD -> main, sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file
+54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)

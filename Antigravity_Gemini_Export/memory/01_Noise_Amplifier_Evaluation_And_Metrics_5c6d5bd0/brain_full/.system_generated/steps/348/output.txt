@@ -1,0 +1,20 @@
+Duration: 1m37s
+Command exited with code 0.
+
+Command output:
+  done ac_vin_nom (OK)
+  done m3_nom (OK)
+  done p7_nom (OK)
+  done ac_vin_beta5 (OK)
+  done p7_beta5 (OK)
+  done ac_vin_lam30 (OK)
+  done p7_lam30 (OK)
+  done m3_lam30 (OK)
+  done ac_vin_rc7v (OK)
+  done p7_rc7v (OK)
+  done ac_vin_j309_p1 (OK)
+  done m3_beta5 (OK)
+  done m3_j309_p1 (OK)
+  done m3_opt_p1 (OK)
+  done ac_vin_opt_p1 (OK)
+Updated fig3_psrr_curves.png

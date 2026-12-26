@@ -1,0 +1,18 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1501, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1474, in main
+    build_input(),
+    ~~~~~~~~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 751, in build_input
+    sh.add_passive_2p("Device:R", "R101", "2.2R 1206", 63.5, 76.2, "VIN_RAW", "VIN_LIM",
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      vertical=False, footprint=FP_R1206, k1="local", k2="local", stub=2.54,
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      desc="Anti-surge 1206 thick-film/MELF (Vishay CRCW-HP / ERJ-P)")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: SheetBuilder.add_passive_2p() got an unexpected keyword argument 'desc'

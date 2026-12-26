@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Updated project-local fp-lib-table and lcsc_imported pin types.
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_sch (0 symbols, 10 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\01_Input_Protect.kicad_sch (28 symbols, 47 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\02_FE_Channel.kicad_sch (43 symbols, 79 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\03_Post_3Branch.kicad_sch (92 symbols, 134 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\04_Power_4Rail.kicad_sch (138 symbols, 168 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\05_MCU_Control.kicad_sch (43 symbols, 54 wires)
+Duplicate (path, ref, unit): []

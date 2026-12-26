@@ -1,0 +1,1 @@
+Applied 1 edit (1 replacement) in c:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\README.md (+27/-24 lines).

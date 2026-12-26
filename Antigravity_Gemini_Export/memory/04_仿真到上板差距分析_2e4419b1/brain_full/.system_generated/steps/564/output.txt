@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+=== LNA_v13 Sheet 01_Input_Protect components ===
+  C101    220pF C0G DNP
+  C102    2.2uF 63V CL23B
+  C103    2.2uF 63V CL23B
+  C104    100nF C0G
+  C105    10nF C0G
+  D101    S1M
+  D102    S1M
+  D103    LBAV199LT1G
+  J101    VIN_SMA
+  K101    G6KU-2F-Y DC3
+  K102    G6KU-2F-Y DC3
+  R101    2.2R 1206
+  R102    50R DNP
+  R103    100R
+  R104    1K
+  R105    220K MELF
+  R106    4.7R MELF
+  R107    10M
+  SW101   RESET_1K
+
+=== LNA_Test input sheets summary (symbols & labels) ===
+-- LNA.kicad_sch: sheets=[('MCU', 'MCU.kicad_sch'), ('Bias', 'Bias.kicad_sch'), ('relay_2-4', 'relay_2-2.kicad_sch'), ('GainNet', 'GainNet.kicad_sch'), ('IN2_LowFreq', 'IN2_LowFreq.kicad_sch'), ('Power', 'Power.kicad_sch'), ('Direct', 'Direct.kicad_sch'), ('Composite_AMP1', 'Composite_AMP.kicad_sch'), ('relay_2-3', 'relay_2-2.kicad_sch'), ('Composite_AMP', 'Composite_AMP.kicad_sch'), ('Sallen-Key_Filter', 'Filter.kicad_sch'), ('relay_2-5', 'relay_2-2.kicad_sch'), ('IN1_HighFreq', 'IN1_HighFreq.kicad_sch')], hlabels=[]
+   parts: [('J', 'Conn_Coaxial'), ('J4', 'Conn_Coaxial'), ('J5', 'Conn_Coaxial')]
+-- Input_Net.kicad_sch: sheets=[], hlabels=[]
+   parts: [('J', 'Conn_Coaxial'), ('C', 'C'), ('C', 'C_Polarized_US'), ('D', 'D_TVS'), ('D', 'D_TVS_Filled'), ('R', 'R_US'), ('K', 'G6K-2'), ('C1', '100uF'), ('J3', 'Conn_Coaxial'), ('J1', 'Conn_Coaxial'), ('C32', '39n'), ('D5', '3V3'), ('D2', '3V3'), ('D3', '3V3'), ('K2', 'G6K-2'), ('R34', '1Meg MELF'), ('D4', '3V3'), ('J2', 'Conn_Coaxial'), ('R35', '10Meg THT'), ('R27', '10R MELF')]
+-- Direct.kicad_sch: sheets=[], hlabels=['OUT_Direct']
+   parts: [('J', 'Conn_Coaxial'), ('D', 'BAV199DW'), ('D3', 'BAV199DW'), ('J3', 'Conn_Coaxial')]
+-- IN1_HighFreq.kicad_sch: sheets=[], hlabels=['OUT_HighFreq']
+   parts: [('J', 'Conn_Coaxial'), ('C', 'C'), ('C', 'C_Polarized_US'), ('R', 'R_US'), ('D', 'BAV199DW'), ('R53', '10R'), ('J2', 'Conn_Coaxial'), ('D4', 'BAV199DW'), ('R63', '10R'), ('R27', '10R MELF'), ('C60', '39n'), ('C61', '220uF'), ('R35', '10Meg THT')]
+-- IN2_LowFreq.kicad_sch: sheets=[], hlabels=['OUT_LowFreq']
+   parts: [('J', 'Conn_Coaxial'), ('C', 'C'), ('C', 'C_Polarized_US'), ('R', 'R_US'), ('D', 'BAV199DW'), ('D1', 'BAV199DW'), ('D2', 'BAV199DW'), ('C62', '47uF'), ('R67', '10R'), ('R39', '10R MELF'), ('C58', '220uF'), ('R34', '2.5K'), ('R65', '100R'), ('J1', 'Conn_Coaxial'), ('R64', '100R'), ('R66', '10R')]

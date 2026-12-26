@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   HANDOFF_CONTEXT.md
+	modified:   Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+	modified:   Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+	modified:   Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+	modified:   Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+	modified:   Simulation/No_Virtual_GND/README.md
+	modified:   Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	Simulation/No_Virtual_GND/docs/V13_Freeze_Report.md
+	Simulation/No_Virtual_GND/tests/signoff_v13/
+
+no changes added to commit (use "git add" and/or "git commit -a")

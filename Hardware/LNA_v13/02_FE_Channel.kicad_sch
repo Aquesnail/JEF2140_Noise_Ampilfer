@@ -11,6 +11,183 @@
 		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
 	)
 	(lib_symbols
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Amplifier_Operational:OPA1612AxD"
 			(pin_names
 				(offset 0.127)
@@ -2194,12 +2371,6 @@
 		(uuid "232c0752-2ee9-4338-a0bf-5f26301048e4")
 	)
 	(junction
-		(at 91.44 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5efcaa37-c0f8-4f17-9a66-4c9400ad68b3")
-	)
-	(junction
 		(at 71.12 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2240,6 +2411,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88f28202-3866-5836-af39-f1be73699882")
+	)
+	(junction
+		(at 118.11 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b4e2a10-5c31-4d88-a712-400000000001")
+	)
+	(junction
+		(at 118.11 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b4e2a10-5c31-4d88-a712-400000000002")
 	)
 	(junction
 		(at 157.48 53.34)
@@ -2286,16 +2469,6 @@
 			(type default)
 		)
 		(uuid "019cfd39-01da-5b85-97b5-a55e835df59c")
-	)
-	(wire
-		(pts
-			(xy 91.44 114.3) (xy 91.44 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0330f12a-efda-5c54-a6ca-5e26c560b0e4")
 	)
 	(wire
 		(pts
@@ -2439,7 +2612,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 147.32) (xy 157.48 160.02)
+			(xy 157.48 147.32) (xy 157.48 170.18)
 		)
 		(stroke
 			(width 0)
@@ -2476,16 +2649,6 @@
 			(type default)
 		)
 		(uuid "331b6947-42af-51d2-b06f-4152ea33fa95")
-	)
-	(wire
-		(pts
-			(xy 76.2 129.54) (xy 91.44 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34596644-a696-510d-acf9-bc270da5db62")
 	)
 	(wire
 		(pts
@@ -2559,16 +2722,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 160.02) (xy 157.48 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "453d092d-c5d0-52c4-8b67-0e5354696e02")
-	)
-	(wire
-		(pts
 			(xy 71.12 158.75) (xy 71.12 152.4)
 		)
 		(stroke
@@ -2586,58 +2739,6 @@
 			(type default)
 		)
 		(uuid "517024e1-ecf6-5f01-9076-b14a597fe7b5")
-	)
-	(wire
-		(pts
-			(xy 157.48 190.5) (xy 140.97 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4e2a10-5c31-4d88-a712-300000000001")
-	)
-	(wire
-		(pts
-			(xy 133.35 190.5) (xy 91.44 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4e2a10-5c31-4d88-a712-300000000002")
-	)
-	(wire
-		(pts
-			(xy 118.11 175.26) (xy 118.11 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4e2a10-5c31-4d88-a712-300000000003")
-	)
-	(wire
-		(pts
-			(xy 118.11 186.69) (xy 118.11 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4e2a10-5c31-4d88-a712-300000000004")
-	)
-	(junction
-		(at 118.11 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b4e2a10-5c31-4d88-a712-400000000001")
-	)
-	(junction
-		(at 118.11 190.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b4e2a10-5c31-4d88-a712-400000000002")
 	)
 	(wire
 		(pts
@@ -2901,6 +3002,46 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 190.5) (xy 140.97 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000001")
+	)
+	(wire
+		(pts
+			(xy 133.35 190.5) (xy 91.44 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000002")
+	)
+	(wire
+		(pts
+			(xy 118.11 175.26) (xy 118.11 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000003")
+	)
+	(wire
+		(pts
+			(xy 118.11 186.69) (xy 118.11 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e2a10-5c31-4d88-a712-300000000004")
+	)
+	(wire
+		(pts
 			(xy 40.64 220.98) (xy 55.88 220.98)
 		)
 		(stroke
@@ -2948,16 +3089,6 @@
 			(type default)
 		)
 		(uuid "a83170c4-8ba1-5b4a-93a5-59ec4b11e10f")
-	)
-	(wire
-		(pts
-			(xy 91.44 121.92) (xy 91.44 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab266155-3edf-55a0-a72d-abbdb4c5df73")
 	)
 	(wire
 		(pts
@@ -3816,7 +3947,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 71.12 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -3890,7 +4021,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF C0G"
+		(property "Value" "100nF 25V X7R"
 			(at 340.36 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3901,7 +4032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 337.82 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -4069,174 +4200,6 @@
 				)
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
 					(reference "Q204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 137.16 190.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b4e2a10-5c31-4d88-a712-100000000213")
-		(property "Reference" "R213"
-			(at 137.16 187.452 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1K"
-			(at 137.16 193.548 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tail servo local HF feedback isolator (pairs with C213 47pF, PM >= 80 deg across BC847 corners)"
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b4e2a10-5c31-4d88-a712-100000010213")
-		)
-		(pin "2"
-			(uuid "9b4e2a10-5c31-4d88-a712-100000020213")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
-					(reference "R313")
-					(unit 1)
-				)
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
-					(reference "R213")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 118.11 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b4e2a10-5c31-4d88-a712-200000000213")
-		(property "Reference" "C213"
-			(at 120.904 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47pF C0G"
-			(at 120.904 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 118.11 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tail servo local HF feedback cap (pairs with R213 1K, PM >= 80 deg across BC847 corners)"
-			(at 118.11 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b4e2a10-5c31-4d88-a712-200000010213")
-		)
-		(pin "2"
-			(uuid "9b4e2a10-5c31-4d88-a712-200000020213")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
-					(reference "C313")
-					(unit 1)
-				)
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
-					(reference "C213")
 					(unit 1)
 				)
 			)
@@ -4556,7 +4519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4807,7 +4770,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 71.12 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -4993,7 +4956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 132.08 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5040,102 +5003,6 @@
 				)
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
 					(reference "R209")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 91.44 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b6c97ee-67b3-427d-8daa-447712a4dc26")
-		(property "Reference" "C567"
-			(at 93.98 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF 25V X7R"
-			(at 93.98 119.634 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 91.44 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3x // damping tant"
-			(at 91.44 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 91.44 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "636d51df-b274-456a-8df9-7a6c97c730b2")
-		)
-		(pin "2"
-			(uuid "949991c9-3bb3-4c76-a848-4090bb3d8bf2")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
-					(reference "C368")
-					(unit 1)
-				)
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
-					(reference "C567")
 					(unit 1)
 				)
 			)
@@ -5910,6 +5777,174 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 137.16 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b4e2a10-5c31-4d88-a712-100000000213")
+		(property "Reference" "R213"
+			(at 137.16 187.452 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 137.16 193.548 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tail servo local HF feedback isolator (pairs with C213 47pF, PM >= 80 deg across BC847 corners)"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b4e2a10-5c31-4d88-a712-100000010213")
+		)
+		(pin "2"
+			(uuid "9b4e2a10-5c31-4d88-a712-100000020213")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "R313")
+					(unit 1)
+				)
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "R213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 118.11 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b4e2a10-5c31-4d88-a712-200000000213")
+		(property "Reference" "C213"
+			(at 120.904 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47pF C0G"
+			(at 120.904 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tail servo local HF feedback cap (pairs with R213 1K, PM >= 80 deg across BC847 corners)"
+			(at 118.11 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b4e2a10-5c31-4d88-a712-200000010213")
+		)
+		(pin "2"
+			(uuid "9b4e2a10-5c31-4d88-a712-200000020213")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "C313")
+					(unit 1)
+				)
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "C213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 337.82 144.78 0)
 		(unit 1)
@@ -6021,7 +6056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 231.14 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6106,7 +6141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6180,7 +6215,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF C0G"
+		(property "Value" "100nF 25V X7R"
 			(at 340.36 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +6226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 337.82 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6636,7 +6671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 81.28 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6945,7 +6980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 76.2 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -6955,7 +6990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e954ed7a-5b85-481c-bbdc-773580d8d724")
-		(property "Reference" "C563"
+		(property "Reference" "C207"
 			(at 78.74 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6966,7 +7001,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 25V X7R"
+		(property "Value" "22uF 10V Tant"
 			(at 78.74 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6977,7 +7012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
 			(at 76.2 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6999,7 +7034,7 @@
 				)
 			)
 		)
-		(property "Description" "3x // damping tant"
+		(property "Description" "VG cascode gate bypass tantalum 22uF 10V (EIA 3216-16/18 Case A, zero piezo microphonics)"
 			(at 76.2 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7030,11 +7065,11 @@
 		(instances
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
-					(reference "C366")
+					(reference "C307")
 					(unit 1)
 				)
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/e814c001-1075-56f1-8849-f8adcc4f811a"
-					(reference "C563")
+					(reference "C207")
 					(unit 1)
 				)
 			)

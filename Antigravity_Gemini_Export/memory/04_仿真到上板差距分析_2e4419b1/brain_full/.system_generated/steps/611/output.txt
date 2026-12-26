@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+=== LNA_v13.kicad_pcb: 1336832 bytes, 218 footprints, 0 Edge.Cuts shapes ===
+  Cu layers: ['(0 "F.Cu" signal)', '(2 "B.Cu" signal)', '(25 "Edge.Cuts" user)']
+=== LNA_Test/LNA.kicad_pcb: 2038 bytes, 0 footprints, 0 Edge.Cuts shapes ===
+  Cu layers: ['(0 "F.Cu" signal)', '(2 "B.Cu" signal)', '(25 "Edge.Cuts" user)']
+
+kipy in default python: False

@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+rm 'Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/__pycache__/run_mmbfj309_mismatch.cpython-314.pyc'
+[main 586c827] sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+ Date: Sun Dec 20 01:53:57 2026 +0800
+ 8 files changed, 333 insertions(+), 224 deletions(-)
+586c827 (HEAD -> main, sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file
+54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)

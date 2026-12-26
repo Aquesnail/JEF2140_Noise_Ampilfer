@@ -1,0 +1,7 @@
+Duration: 31s
+Command exited with code 0.
+
+Command output:
+step1_fe rc=0
+step2_full rc=0
+SUCCESS! v6_full.txt generated!

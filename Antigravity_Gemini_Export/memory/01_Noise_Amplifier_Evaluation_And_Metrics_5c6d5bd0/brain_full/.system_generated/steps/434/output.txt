@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+ M HANDOFF_CONTEXT.md
+ M Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+ M Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+ M Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+ M Simulation/No_Virtual_GND/README.md
+?? Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/__pycache__/
+warning: in the working copy of 'Simulation/No_Virtual_GND/README.md', LF will be replaced by CRLF the next time Git touches it
+[sim/v6-rd1k5-opa1612buf eddd686] sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+ 8 files changed, 331 insertions(+), 224 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/__pycache__/run_mmbfj309_mismatch.cpython-314.pyc
+Your branch is ahead of 'origin/main' by 7 commits.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+Updating 6994d31..eddd686
+Fast-forward
+ HANDOFF_CONTEXT.md                                 |  16 +-
+ .../No_Virtual_GND/3V_VGND_3Branch_bias_named.txt  | 297 +++++++++++++--------
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 28416 -> 31160 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     |  54 ++--
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  54 ++--
+ .../New_3Branch_with_7V_RC_Filter.cir              |  52 ++--
+ Simulation/No_Virtual_GND/README.md                |  82 +++---
+ .../run_mmbfj309_mismatch.cpython-314.pyc          | Bin 0 -> 20851 bytes
+ 8 files changed, 331 insertions(+), 224 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/tests/mmbfj309_mismatch/__pycache__/run_mmbfj309_mismatch.cpython-314.pyc
+eddd686 (HEAD -> main, sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file
+54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)
+25f4147 (sim/v4-psrr-measure) sim(v4): 粗改供电电源_减小jfet电流，提高Rd_测量PSRR (KF=0.04e-18)
+612a6a1 (sim/v3-low-id-high-rd) sim(v3): 粗改供电电源_减小jfet电流，提高Rd (KF=0.04e-18)

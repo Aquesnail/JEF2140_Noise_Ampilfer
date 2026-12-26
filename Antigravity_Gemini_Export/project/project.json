@@ -1,0 +1,19 @@
+{
+  "id": "c0733059-2338-47e7-bc9f-1c9f910a1fbe",
+  "name": "JEF2140_Noise_Ampilfer",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///c%3A/Projects/JEF2140_Noise_Ampilfer",
+          "defaultBranch": "main"
+        }
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

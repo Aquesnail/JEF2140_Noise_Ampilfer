@@ -1,0 +1,5 @@
+{
+  "connected": false,
+  "error": "KiCad returned error: no handler available for request of type kiapi.common.commands.GetOpenDocuments",
+  "hint": "Ensure KiCad 10 is open with a schematic/PCB window active, and 'Preferences -> Scripting -> Enable IPC API' is checked."
+}

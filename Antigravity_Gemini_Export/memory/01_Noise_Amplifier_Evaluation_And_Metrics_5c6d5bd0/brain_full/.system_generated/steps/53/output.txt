@@ -1,0 +1,26 @@
+Duration: 2m24s
+Command exited with code 1.
+
+Command output:
+Running 00_Nominal (7V_RC=False)...
+  Av@1k=58.39dB | PSRR+ [10Hz/1k/100k/1M/10M] = 115.5/108.0/68.8/48.9/31.6 | PSRR- = 141.4/123.3/83.3/63.3/40.6
+Running 01_JFE_2mV_2pct (7V_RC=False)...
+  Av@1k=58.39dB | PSRR+ [10Hz/1k/100k/1M/10M] = 83.3/109.7/68.8/48.9/31.6 | PSRR- = 82.2/93.5/82.7/63.1/40.5
+Running 02_JFE_5mV_5pct (7V_RC=False)...
+  Av@1k=58.39dB | PSRR+ [10Hz/1k/100k/1M/10M] = 75.6/112.7/68.8/48.9/31.7 | PSRR- = 74.4/85.7/81.0/62.8/40.3
+Running 03_JFE_10mV_10pct (7V_RC=False)...
+  Av@1k=58.39dB | PSRR+ [10Hz/1k/100k/1M/10M] = 69.9/118.2/68.8/48.9/31.7 | PSRR- = 68.7/80.0/78.0/62.3/40.1
+Running 04_JFE_20mV_20pct (7V_RC=False)...
+  Av@1k=58.39dB | PSRR+ [10Hz/1k/100k/1M/10M] = 64.5/110.5/68.9/48.9/31.8 | PSRR- = 63.2/74.6/73.8/61.4/39.7
+Running 05_JFE_VTO_20mV_only (7V_RC=False)...
+  ERROR rc=1 for _sweep_runner.cir
+  ERROR rc=1 for _sweep_runner.cir
+  ERROR rc=1 for _sweep_runner.cir
+Traceback (most recent call last):
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\新方案_PSRR_JFET失配扫描\run_psrr_mismatch_sweep.py", line 229, in <module>
+    main()
+    ~~~~^^
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\新方案_PSRR_JFET失配扫描\run_psrr_mismatch_sweep.py", line 178, in main
+    psrr_p = {lbl: db20(av[lbl]) - db20(ap[lbl]) for lbl in FREQ_LABELS}
+                        ~~^^^^^
+TypeError: 'NoneType' object is not subscriptable

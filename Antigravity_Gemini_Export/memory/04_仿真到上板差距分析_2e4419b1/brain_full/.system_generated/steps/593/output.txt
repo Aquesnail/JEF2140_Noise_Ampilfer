@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_sch (0 symbols, 10 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\01_Input_Protect.kicad_sch (34 symbols, 75 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\02_FE_Channel.kicad_sch (40 symbols, 95 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\03_Post_3Branch.kicad_sch (77 symbols, 168 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\04_Power_4Rail.kicad_sch (111 symbols, 184 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\05_MCU_Control.kicad_sch (37 symbols, 58 wires)
+Updated C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_pro (root UUID=c6ed8377-99a3-5428-b89d-c4db0e824b1d)
+Duplicate (path, ref, unit): []
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\check_01_input_v2.pdf'.
+Done.

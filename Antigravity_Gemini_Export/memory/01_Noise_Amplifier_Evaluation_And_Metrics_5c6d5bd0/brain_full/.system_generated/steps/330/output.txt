@@ -1,0 +1,30 @@
+Duration: 3m36s
+Command exited with code 0.
+
+Command output:
+Running 20 LTspice sweeps for smooth report curves...
+  done ac_vin_nom (OK)
+  done ns_10m (OK)
+  done ns_opt (OK)
+  done p7_nom (OK)
+  done m3_nom (OK)
+  done ac_vin_beta5 (OK)
+  done p7_beta5 (OK)
+  done m3_beta5 (OK)
+  done ac_vin_lam30 (OK)
+  done p7_lam30 (OK)
+  done m3_lam30 (OK)
+  done ac_vin_rc7v (OK)
+  done ns_100k (OK)
+  done ns_1m (OK)
+  done ac_vin_opt (OK)
+  done p7_rc7v (OK)
+  done ac_vin_j309_p1 (OK)
+  done ac_vin_opt_p1 (OK)
+  done m3_j309_p1 (OK)
+  done m3_opt_p1 (OK)
+Saved fig1_freq_response_noise.png
+Saved fig2_noise_breakdown_stacked.png
+Saved fig3_psrr_curves.png
+Saved fig4_mmbfj309_headroom_and_peaking.png
+ALL 4 CHARTS GENERATED!

@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+V1 +10V 0 10V
+C3 N011 -3V 22碌F
+V2 VIN 0 AC 1
+V3 7V 0 7V
+V4 -3V 0 -3V
+
+

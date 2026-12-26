@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Committed sim/v1-supply-change: 044b6e8
+Committed sim/v2-no-out4: aa785ca
+Committed sim/v3-low-id-high-rd: 612a6a1
+Committed sim/v4-psrr-measure: 25f4147
+Committed sim/v5-3branch: 54c9f82
+Fast-forwarded main to: 54c9f82

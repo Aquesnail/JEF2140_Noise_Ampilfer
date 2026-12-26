@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Switched to a new branch 'sim/v6-rd1k5-opa1612buf'

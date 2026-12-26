@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+=== UNIQUE FOOTPRINT_LINK_ISSUES ===
+   28x Footprint 'C_0402_1005Metric' not found in library 'Capacitor_SMD'
+   22x Footprint 'C_1206_3216Metric' not found in library 'Capacitor_SMD'
+   41x Footprint 'R_0603_1608Metric' not found in library 'Resistor_SMD'
+    1x Footprint 'R_1206_3216Metric' not found in library 'Resistor_SMD'
+
+=== C:\Users\GoodUser\AppData\Roaming\kicad\10.0\fp-lib-table (642 bytes) ===
+  (lib (name "Resistor_SMD") (type "KiCad") (uri "D:/3phase_inverter/Hardware/G474VC_Core/libs/kiacd_libs/Resistors_SMD.pretty-master") (options "") (descr ""))
+  (lib (name "Capacitor_SMD") (type "KiCad") (uri "D:/3phase_inverter/Hardware/G474VC_Core/libs/kiacd_libs/Capacitors_SMD.pretty-master") (options "") (descr ""))
+
+=== C:\Program Files\KiCad\10.0\share\kicad\template\fp-lib-table (25233 bytes) ===
+  (lib (name "Capacitor_SMD") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_SMD.pretty") (options "") (descr "Capacitor, surface mount"))
+  (lib (name "Capacitor_THT") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_THT.pretty") (options "") (descr "Capacitor, through hole"))
+  (lib (name "Capacitor_Tantalum_SMD") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_Tantalum_SMD.pretty") (options "") (descr "Tantalum Capacitor, surface mount"))
+  (lib (name "Inductor_SMD") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Inductor_SMD.pretty") (options "") (descr "Inductor footprints, surface mount"))
+  (lib (name "Inductor_SMD_Wurth") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Inductor_SMD_Wurth.pretty") (options "") (descr "Würth Elektronik inductor footprints, surface mount"))
+  (lib (name "Resistor_SMD") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Resistor_SMD.pretty") (options "") (descr "Resistor footprints, surface mount (SMD)"))
+
+NON-NUMERIC REFS: ['C51_10n', 'C51_100n', 'C51_T1', 'C51_T2', 'C51_T3', 'C52_10n', 'C52_100n', 'C52_T1', 'C52_T2', 'C52_T3', 'C53_10n', 'C53_100n', 'C53_T1', 'C53_T2', 'C53_T3', 'C54_10n', 'C54_100n', 'C54_T1', 'C54_T2', 'C54_T3', 'C55_10n', 'C55_100n', 'C55_T1', 'C55_T2', 'C55_T3']

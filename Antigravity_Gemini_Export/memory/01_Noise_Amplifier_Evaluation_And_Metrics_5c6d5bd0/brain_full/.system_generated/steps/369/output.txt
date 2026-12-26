@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 94
+    print(f'  NOISE {node:<8}: 1Hz={vals.get(" n_1\,-1):.3f}
+                                             ^
+SyntaxError: unterminated string literal (detected at line 94)

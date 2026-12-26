@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== Relay:Omron_G6KU-2 ===
+  PinInfo(number='11', name='11', etype='passive', x=0.0, y=-7.62, unit=1)
+  PinInfo(number='12', name='12', etype='passive', x=-2.54, y=7.62, unit=1)
+  PinInfo(number='14', name='14', etype='passive', x=2.54, y=7.62, unit=1)
+  PinInfo(number='21', name='21', etype='passive', x=10.16, y=-7.62, unit=1)
+  PinInfo(number='22', name='22', etype='passive', x=7.62, y=7.62, unit=1)
+  PinInfo(number='24', name='24', etype='passive', x=12.7, y=7.62, unit=1)
+  PinInfo(number='A1', name='A1', etype='passive', x=-10.16, y=7.62, unit=1)
+  PinInfo(number='A2', name='A2', etype='passive', x=-10.16, y=-7.62, unit=1)
+=== Connector:Conn_Coaxial ===
+  PinInfo(number='1', name='In', etype='passive', x=-5.08, y=0.0, unit=1)
+  PinInfo(number='2', name='Ext', etype='passive', x=0.0, y=-5.08, unit=1)
+=== lcsc_imported:LBAV199LT1G ===
+  PinInfo(number='1', name='1', etype='passive', x=-5.08, y=-10.16, unit=1)
+  PinInfo(number='2', name='2', etype='passive', x=5.08, y=-10.16, unit=1)
+  PinInfo(number='3', name='3', etype='passive', x=0.0, y=10.16, unit=1)

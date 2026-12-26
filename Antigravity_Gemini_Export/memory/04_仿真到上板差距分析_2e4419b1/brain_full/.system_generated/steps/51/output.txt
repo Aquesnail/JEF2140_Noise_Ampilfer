@@ -1,0 +1,12 @@
+The search for ""OPA843" datasheet "Absolute Maximum Ratings" "Differential input voltage" OR "Input current"" returned the following summary:
+According to the Texas Instruments **OPA843** datasheet, the relevant values listed under the **Absolute Maximum Ratings** table are:
+
+* **Differential Input Voltage:** **$\pm 1.2\text{ V}$** [2.21]
+* **Input Voltage Range:** **$\pm V_S$** *(or within the power supply rails)* [2.24]
+
+*(Note: While a specific maximum discrete "Input Current" limit is not explicitly called out as an independent row in the Absolute Maximum Ratings table, the datasheet notes under its ESD/input protection section that the internal input protection diodes can typically support **$30\text{ mA}$ of continuous current** when input voltages exceed the supply rails)[1].*
+
+Sources:
+[1] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5S_Xkqy8367zfiPszj_0Y5mnohbKAmi3WC0cJyMhe9-c9HwNvMvoD4OUmoK0IfI3sFGALXyF9DSUbkKMc9ER-D_wWuQgEk2ATB33Hk3xYYrYudx2HXh8=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

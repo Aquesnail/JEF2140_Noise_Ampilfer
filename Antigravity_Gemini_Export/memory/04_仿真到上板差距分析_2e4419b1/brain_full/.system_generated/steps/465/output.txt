@@ -1,0 +1,137 @@
+Command exited with code 0.
+
+Command output:
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\old_Composite_AMP.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\old_Bias.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new_02_FE_Channel.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new_01_Input_Protect.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new_03_Post_3Branch.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new_04_Power_4Rail.pdf'.
+Done.
+---FILES IN LNA_v13---
+
+---CHECK AUTO-REPAIR CAUSES---
+kicad_pro sheets/project refs:
+  "filename": "LNA.kicad_pro",
+  "filename": "LNA.kicad_sch",
+  "name": "LNA",
+  "uuid": "a79b485a-b711-4380-8f98-91ad280d0bef"
+  "sheets": [
+  "a79b485a-b711-4380-8f98-91ad280d0bef",
+  "LNA"
+lib_sym JFE2140D: old=(symbol "Transistor_FET:JFE2140D" | new=(symbol "Transistor_FET:JFE2140D"
+lib_sym OPA1612AxD: old=(symbol "Amplifier_Operational:OPA1612AxD" | new=(symbol "Amplifier_Operational:OPA1612AxD"
+lib_sym MMBFJ309: old=None | new=(symbol "lcsc_imported:MMBFJ309LT1G"
+
+old root tail:
+		(pin "OUT_HighFreq" input
+			(at 91.44 40.64 0)
+			(uuid "c8d39569-43e1-4d96-a3a2-94652139b727")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "LNA"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
+
+new root tail:
+	(wire (pts (xy 127 71.12) (xy 121.92 71.12)) (stroke (width 0) (type default)) (uuid "37d3b6cc-1ff1-5dc0-9d94-65e93e537d55"))
+	(wire (pts (xy 127 81.28) (xy 121.92 81.28)) (stroke (width 0) (type default)) (uuid "26e19653-b567-53d1-ac73-915d3dd62e17"))
+	(wire (pts (xy 127 91.44) (xy 121.92 91.44)) (stroke (width 0) (type default)) (uuid "acf30f34-1127-5633-9a46-3965ff6a0f2e"))
+	(wire (pts (xy 127 101.6) (xy 121.92 101.6)) (stroke (width 0) (type default)) (uuid "95c79a9f-4a91-5139-b679-cd64cf979396"))
+	(wire (pts (xy 198.12 86.36) (xy 203.2 86.36)) (stroke (width 0) (type default)) (uuid "764028a5-37ad-5783-aa22-733c9c7597e7"))
+	(wire (pts (xy 127 142.24) (xy 121.92 142.24)) (stroke (width 0) (type default)) (uuid "36d7b5fd-65bd-56bd-82f5-8eedfc8cd767"))
+	(wire (pts (xy 127 152.4) (xy 121.92 152.4)) (stroke (width 0) (type default)) (uuid "04b47dfb-1556-5b09-91f5-8c612a3d3fd4"))
+	(wire (pts (xy 127 162.56) (xy 121.92 162.56)) (stroke (width 0) (type default)) (uuid "1422ad2f-3cb3-5769-8550-1c66086fd00a"))
+	(wire (pts (xy 127 172.72) (xy 121.92 172.72)) (stroke (width 0) (type default)) (uuid "b9422503-62fe-5f35-93cc-3837c10ef085"))
+	(wire (pts (xy 198.12 157.48) (xy 203.2 157.48)) (stroke (width 0) (type default)) (uuid "bbf76e18-a3c0-5c38-8645-c50863c65933"))
+	(global_label "VIN_INT" (shape input) (at 121.92 71.12 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5a1b04a9-bf93-5b8c-b45c-46e0de3fadac")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "6V_JFET" (shape input) (at 121.92 81.28 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5ae3824e-ea05-5eec-8b39-949d72c5e0be")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "6V_FE_FILT" (shape input) (at 121.92 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2c63aa07-7be9-5b29-81eb-06d8588df19b")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "-6V_FE_FILT" (shape input) (at 121.92 101.6 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7fcd07bb-fcb5-5ea3-981d-049e3175e4e0")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "OUT_CH1" (shape output) (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2c90b14d-8edc-52dd-bea8-fb4e93bfd1bc")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "VIN_INT" (shape input) (at 121.92 142.24 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7da072b1-d1e6-53c6-b019-09c42ee21a0f")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "6V_JFET" (shape input) (at 121.92 152.4 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e09200c7-a324-581e-b04f-c88c833198cd")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "6V_FE_FILT" (shape input) (at 121.92 162.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3196e088-b223-519f-bf21-7f71c4fac93e")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "-6V_FE_FILT" (shape input) (at 121.92 172.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6024d816-2b06-59a4-a002-3fc426f50d11")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(global_label "OUT_CH2" (shape output) (at 203.2 157.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6d6c3249-2d56-5615-9f70-00dfd20a1a60")		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))	)
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+	(embedded_fonts no)
+)
+Name                                                   Length LastWriteTime         
+----                                                   ------ -------------         
+01_Input_Protect.kicad_sch                              70688 12/21/2026 12:42:07 AM
+02_FE_Channel.kicad_sch                                101926 12/21/2026 12:42:07 AM
+03_Post_3Branch.kicad_sch                              144020 12/21/2026 12:42:07 AM
+04_Power_4Rail.kicad_sch                               213119 12/21/2026 12:42:07 AM
+05_MCU_Control.kicad_sch                               115713 12/21/2026 12:42:07 AM
+fp-lib-table                                              485 12/21/2026 12:42:06 AM
+LNA_v13.kicad_pcb                                        2129 12/19/2026 10:16:24 AM
+LNA_v13.kicad_prl                                        2294 12/21/2026 12:40:20 AM
+LNA_v13.kicad_pro                                       18676 12/19/2026 10:16:24 AM
+LNA_v13.kicad_sch                                       11458 12/21/2026 12:42:07 AM
+sym-lib-table                                             505 12/21/2026 12:40:10 AM
+~LNA_v13.kicad_pro.lck                                     52 12/21/2026 12:49:32 AM
+.gitignore                                                 90 12/21/2026 12:49:45 AM
+01_Input_Protect.kicad_sch                              84766 12/21/2026 12:49:45 AM
+02_FE_Channel.kicad_sch                                128140 12/21/2026 12:49:45 AM
+03_Post_3Branch.kicad_sch                              198867 12/21/2026 12:49:45 AM
+04_Power_4Rail.kicad_sch                               296015 12/21/2026 12:49:45 AM
+05_MCU_Control.kicad_sch                               138129 12/21/2026 12:49:45 AM
+LNA_v13.kicad_sch                                       14836 12/21/2026 12:49:45 AM
+README.txt                                                569 12/21/2026 12:49:45 AM
+C113632.step                                          3277159 12/19/2026 10:16:24 AM
+C113632.wrl                                            450890 12/19/2026 10:16:24 AM
+C124619.step                                          1790237 12/19/2026 10:16:24 AM
+C124619.wrl                                            119009 12/19/2026 10:16:24 AM
+C12740.step                                           2773949 12/19/2026 10:16:24 AM
+C12740.wrl                                             310328 12/19/2026 10:16:24 AM
+C2832094.step                                         3113093 12/19/2026 10:16:24 AM
+C2832094.wrl                                           218099 12/19/2026 10:16:24 AM
+C3014317.step                                         2737344 12/19/2026 10:16:24 AM
+C3014317.wrl                                           168294 12/19/2026 10:16:24 AM
+C53330308.step                                        1647147 12/19/2026 10:16:24 AM
+C53330308.wrl                                           66866 12/19/2026 10:16:24 AM
+C54560861.step                                        1451218 12/19/2026 10:16:24 AM
+C54560861.wrl                                           41104 12/19/2026 10:16:24 AM
+C54560862.step                                        1451218 12/19/2026 10:16:24 AM
+C54560862.wrl                                           41104 12/19/2026 10:16:24 AM
+C58012.step                                           2773949 12/19/2026 10:16:24 AM
+C58012.wrl                                             310328 12/19/2026 10:16:24 AM
+C113632_SOT-23-6_L2_9-W1_6-P0_95-LS2_8-BR.kicad_mod      1866 12/19/2026 10:16:24 AM
+C124619_RES-ADJ-SMD_3313J-1.kicad_mod                    1987 12/19/2026 10:16:24 AM
+C12740_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR.kicad_mod       1776 12/19/2026 10:16:24 AM
+C2832094_VQFN-24_L4_0-W4_0-P0_50-BL-EP2_5.kicad_mod      4055 12/19/2026 10:16:24 AM
+C3014317_UFQFPN-48_L7_0-W7_0-P0_50-BL-EP5_6.kicad_mod    6175 12/19/2026 10:16:24 AM
+C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL.kicad_mod    1810 12/19/2026 10:16:24 AM
+C54560861_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR.kicad_mod    4608 12/19/2026 10:16:24 AM
+C54560862_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR.kicad_mod    4608 12/19/2026 10:16:24 AM
+C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR.kicad_mod       1777 12/19/2026 10:16:24 AM
+lcsc_imported.kicad_sym                                 31409 12/21/2026 12:42:06 AM
+lna_mcu.kicad_sym                                       30172 12/19/2026 10:16:24 AM
+lna_v13_parts.kicad_sym                                  4732 12/21/2026 12:40:10 AM
+
+

@@ -1,0 +1,8 @@
+Duration: 48s
+Command exited with code 0.
+
+Command output:
+--- Testing BETA +5% only ---
+  DONE 06b_JFE_BETA_5pct_only     | Av@1k=58.39dB | PSRR+[10/1k/100k/1M/10M]=75.6/112.7/68.8/48.9/31.7 | PSRR-=74.4/85.7/81.0/62.8/40.3
+--- Testing BETA +2% only ---
+  DONE 06c_JFE_BETA_2pct_only     | Av@1k=58.39dB | PSRR+[10/1k/100k/1M/10M]=83.3/109.7/68.8/48.9/31.6 | PSRR-=82.2/93.5/82.7/63.1/40.5

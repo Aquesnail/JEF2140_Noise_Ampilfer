@@ -1,0 +1,77 @@
+Command exited with code 0.
+
+Command output:
+=== LNA_v13.kicad_pro tail ===
+664:         "name": "LNA_v13",
+665:         "uuid": "a79b485a-b711-4380-8f98-91ad280d0bef"
+666:       }
+667:     ],
+668:     "used_designators": "#PWR1-115,BT1-6,C1-78,D1-7,J1-6,K1-7,L1,Q1-13,R1-85,TP1,TP1_Gain2,U1-24",
+669:     "variants": []
+670:   },
+671:   "sheets": [
+672:     [
+673:       "a79b485a-b711-4380-8f98-91ad280d0bef",
+674:       "LNA_v13"
+675:     ],
+676:     [
+677:       "1e1f70c8-7c95-5952-9ecd-2f99adf75f43",
+678:       "01_Input_Protect"
+679:     ],
+680:     [
+681:       "daf0b634-32f4-5cb1-8f68-2437e87d71f8",
+682:       "04_Power_4Rail"
+683:     ],
+684:     [
+685:       "e814c001-1075-56f1-8849-f8adcc4f811a",
+686:       "FE_CH1"
+687:     ],
+688:     [
+689:       "35e584bb-2bcd-598d-90e4-86f32a1f01b4",
+690:       "FE_CH2"
+691:     ],
+692:     [
+693:       "878a9951-ba82-5e5e-b317-f34658c6b375",
+694:       "05_MCU_Control"
+695:     ],
+696:     [
+697:       "14db8441-baf7-5d76-a31c-7510c31bfb63",
+698:       "03_Post_3Branch"
+699:     ]
+700:   ],
+701:   "text_variables": {},
+702:   "tuning_profiles": {
+703:     "meta": {
+704:       "version": 0
+705:     },
+706:     "tuning_profiles_impedance_geometric": []
+707:   }
+708: }
+
+=== Lock files ===
+
+=== Running KiCad processes ===
+INFO: No tasks are running which match the specified criteria.
+INFO: No tasks are running which match the specified criteria.
+
+=== gen_lna_v13_sch.py UUID & sheet setup ===
+L21: # Root UUID matches LNA_v13.kicad_pro ("c6ed8377-99a3-5428-b89d-c4db0e824b1d")
+L586:                 "\t\t(instances",
+L625:             lines.append("\t\t(instances")
+L720: # Hierarchy UUIDs (root matches LNA_v13.kicad_pro!)
+L721: U_ROOT = uid("sheet_root")
+L729: P_ROOT = f"/{U_ROOT}"
+L730: P_IN = f"/{U_ROOT}/{U_IN}"
+L731: P_CH1 = f"/{U_ROOT}/{U_CH1}"
+L732: P_CH2 = f"/{U_ROOT}/{U_CH2}"
+L733: P_POST = f"/{U_ROOT}/{U_POST}"
+L734: P_PWR = f"/{U_ROOT}/{U_PWR}"
+L735: P_MCU = f"/{U_ROOT}/{U_MCU}"
+L809:     sh = SheetBuilder("LNA_v13.kicad_sch", "JFE2140 LNA v13 - Top Level", P_ROOT, is_root=True, paper="A3")
+L873:     sh = SheetBuilder("01_Input_Protect.kicad_sch", "01 - Input Protection, DC-Block & Clamping", P_IN, paper="A3")
+L1056: def build_fe_channel() -> SheetBuilder:
+L1057:     sh = SheetBuilder("02_FE_Channel.kicad_sch", "02 - Composite JFET Front-End Channel (x2)", P_CH1,
+L1343:     sh = SheetBuilder("03_Post_3Branch.kicad_sch", "03 - Summing Bus & 3-Branch Post-Stage (100k / 1M / 10M)", P_POST, paper="A3")
+L1573:     sh = SheetBuilder("04_Power_4Rail.kicad_sch", "04 - 2S+2S Power, 4x LDO & 4-Rail Damped Ferrite Beads", P_PWR, paper="A3")
+L1774:     sh = SheetBuilder("05_MCU_Control.kicad_sch", "05 - STM32G071 Control, SWD & Latching Relay Drivers", P_MCU, paper="A3")
+L1887:         build_fe_channel(),

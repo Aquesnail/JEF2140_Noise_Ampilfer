@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+ M HANDOFF_CONTEXT.md
+ M Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+ M Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+ M Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+ M Simulation/No_Virtual_GND/README.md
+[sim/v9-signoff 8849169] sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+ 7 files changed, 275 insertions(+), 256 deletions(-)
+Your branch is ahead of 'origin/main' by 10 commits.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+Updating 71d9106..8849169
+Fast-forward
+ HANDOFF_CONTEXT.md                                 |  34 +-
+ .../No_Virtual_GND/3V_VGND_3Branch_bias_named.txt  | 328 ++++-----
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 37054 -> 40308 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     |  39 +-
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  39 +-
+ .../New_3Branch_with_7V_RC_Filter.cir              |  36 +-
+ Simulation/No_Virtual_GND/README.md                |  55 +-
+ .../tests/signoff_v8/SIGNOFF_V8_RESULTS.md         | 140 ++++
+ .../tests/signoff_v8/run_signoff_v8.py             | 761 +++++++++++++++++++++
+ 9 files changed, 1176 insertions(+), 256 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v8/SIGNOFF_V8_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/signoff_v8/run_signoff_v8.py
+8849169 (HEAD -> main, tag: sim-v9-signoff, sim/v9-signoff) sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+841d10f sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)
+71d9106 (tag: sim-v8-baseline, sim/v8-input-ac-coupling) sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca (sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs

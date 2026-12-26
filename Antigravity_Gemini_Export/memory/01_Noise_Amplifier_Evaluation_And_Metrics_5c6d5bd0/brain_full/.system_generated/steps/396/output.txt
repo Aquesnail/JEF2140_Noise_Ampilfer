@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+Source Step = 89.1039%
+Source Step = 90.5921%
+Starting source stepping with srcstepmethod=1
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 63.6364%
+Source Step = 93.9394%
+Source Step = 96.9815%
+Source stepping failed
+
+Pseudo Transient failed in finding the operating point at 27.6705 s.
+
+Simulation Failed: Trouble releasing nodesets
+
+Total elapsed time: 29.143 seconds.
+
+Files loaded:
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\save_v6_op.net
+C:\Users\GoodUser\AppData\Local\LTspice\lib\cmp\standard.jft
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\seed_named.txt
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\BCM847.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\jfex140.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\OPA161x.LIB
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\OPA843_LT2410.lib
+

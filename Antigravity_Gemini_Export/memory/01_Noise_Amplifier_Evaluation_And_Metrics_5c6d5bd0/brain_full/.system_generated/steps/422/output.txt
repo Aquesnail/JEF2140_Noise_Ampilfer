@@ -1,0 +1,20 @@
+Command exited with code 1.
+
+Command output:
+Wrote 3V_VGND_3Branch_bias_named.txt (876/896 nodes)
+=== v6 ASC->NET AC rc=0 ===
+
+Total elapsed time: 1.845 seconds.
+gain_100k: mag(V(OUT_100K))=(70.0056726538dB,0掳) at 1000
+gain_1m: mag(V(OUT_1M))=(70.0068597786dB,0掳) at 1000
+gain_10m: mag(V(OUT_10M))=(58.390005718dB,0掳) at 1000
+out_10m : The term 'out_10m' is not recognized as the name of a cmdlet, function, script file, or operable program. Che
+ck the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:121 char:33
++         res.append(f'{db(dv[\"v(out_10m)\"][iv]) - db(dp[\"v(out_10m) ...
++                                 ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (out_10m:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+

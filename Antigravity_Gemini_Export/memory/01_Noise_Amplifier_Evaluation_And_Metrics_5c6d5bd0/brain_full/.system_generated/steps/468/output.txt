@@ -1,0 +1,214 @@
+Command exited with code 0.
+
+Command output:
+=== 1. LNA_Test SHEETS SUMMARY ===
+  /                         (  2 comps)
+  /Bias/                    ( 28 comps)
+  /Composite_AMP/           ( 31 comps)
+  /Composite_AMP1/          ( 31 comps)
+  /Direct/                  (  2 comps)
+  /GainNet/                 ( 17 comps)
+  /GainNet/relay_2-4/       (  3 comps)
+  /IN1_HighFreq/            (  8 comps)
+  /IN2_LowFreq/             ( 11 comps)
+  /MCU/                     (  1 comps)
+  /Power/                   ( 57 comps)
+  /Sallen-Key_Filter/       ( 18 comps)
+  /relay_2-3/               (  3 comps)
+  /relay_2-4/               (  3 comps)
+  /relay_2-5/               (  3 comps)
+
+=== 2. COMPOSITE_AMP (Front-end) vs v6 Simulation ===
+  C10    10uF                   fp=Capacitor_SMD:C_0603
+  C11    10uF                   fp=Capacitor_SMD:C_0603
+  C12    10uF                   fp=Capacitor_SMD:C_0603
+  C13    10uF                   fp=Capacitor_SMD:C_0603
+  C3     10uF                   fp=Capacitor_SMD:C_0603
+  C32    100nF C0G              fp=Capacitor_SMD:C_1206
+  C41    470uF                  fp=
+  C44    100nF C0G              fp=Capacitor_SMD:C_1206
+  C5     6pF                    fp=Capacitor_SMD:C_0402_NoSilk
+  C6     0pF                    fp=Capacitor_SMD:C_0402_NoSilk
+  C7     0pF                    fp=Capacitor_SMD:C_0402_NoSilk
+  Q1     BC847BS                fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+  Q3     JFE2140D               fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  Q6     MMBFJ309               fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+  Q7     BC847                  fp=Package_TO_SOT_SMD:SOT-23
+  Q8     MMBFJ309               fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+  R10    2.2K L                 fp=Resistor_SMD:R_0603
+  R11    6.5K L                 fp=Resistor_SMD:R_0603
+  R12    820R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R13    220R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R14    820R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R15    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R16    390R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R17    390R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R19    220R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R20    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R22    3.5K L                 fp=Resistor_SMD:R_0603
+  R41    30R L                  fp=Resistor_SMD:R_0603
+  R43    470R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R9     7.8K L                 fp=Resistor_SMD:R_0603
+  U2     OPA1612AxD             fp=
+
+=== 3. GAINNET + SALLEN-KEY_FILTER + BIAS ===
+--- /GainNet/ ---
+  C31    10uF                   fp=Capacitor_SMD:C_0603
+  C40    0pF                    fp=Capacitor_SMD:C_0402_NoSilk
+  C42    1.5pF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C46    470uF                  fp=
+  C47    100nF C0G              fp=Capacitor_SMD:C_1206
+  R44    2.2K                   fp=Resistor_SMD:R_0603
+  R45    3313J-1-102E           fp=lcsc_footprints:C124619_RES-ADJ-SMD_3313J-1
+  R47    9.1K                   fp=Resistor_SMD:R_0603
+  R48    3313J-1-102E           fp=lcsc_footprints:C124619_RES-ADJ-SMD_3313J-1
+  R49    3313J-1-201E           fp=lcsc_footprints:C124619_RES-ADJ-SMD_3313J-1
+  R50    220R                   fp=Resistor_SMD:R_0603
+  R51    220R                   fp=Resistor_SMD:R_0603
+  R62    470R MELF              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  TP1_Gain1 TestPoint              fp=TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+  TP1_Gain2 TestPoint              fp=TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm
+  U5     OPA843xD               fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  U7     OPA843xD               fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+--- /Sallen-Key_Filter/ ---
+  C48    120pF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C49    1200pF                 fp=Capacitor_SMD:C_0402_NoSilk
+  C50    100pF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C51    1000pF                 fp=Capacitor_SMD:C_0402_NoSilk
+  C52    150pF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C53    1500pF                 fp=Capacitor_SMD:C_0402_NoSilk
+  C54    22pF                   fp=Capacitor_SMD:C_0402_NoSilk
+  C55    220F                   fp=Capacitor_SMD:C_0402_NoSilk
+  R54    1.68K                  fp=Resistor_SMD:R_0603
+  R55    1.68K                  fp=Resistor_SMD:R_0603
+  R56    1.24K                  fp=Resistor_SMD:R_0603
+  R57    1.24K                  fp=Resistor_SMD:R_0603
+  R58    4.02K                  fp=Resistor_SMD:R_0603
+  R59    4.02K                  fp=Resistor_SMD:R_0603
+  R60    2.15K                  fp=Resistor_SMD:R_0603
+  R61    2.15K                  fp=Resistor_SMD:R_0603
+  U8     OPA1612AxD             fp=
+  U9     OPA1612AxD             fp=
+--- /Bias/ ---
+  C2     10nF                   fp=Capacitor_SMD:C_0402_NoSilk
+  C22    470uF                  fp=Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W
+  C23    10uF                   fp=Capacitor_SMD:C_0603
+  C24    1uF                    fp=Capacitor_SMD:C_0603
+  C25    470uF                  fp=Capacitor_Tantalum_SMD:CP_EIA-7343-15_Kemet-W
+  C26    1uF                    fp=Capacitor_SMD:C_0603
+  C27    10uF                   fp=Capacitor_SMD:C_0603
+  C28    10nF                   fp=Capacitor_SMD:C_0402_NoSilk
+  C29    100nF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C30    4.7uF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C37    4.7uF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C4     100nF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C8     4.7uF                  fp=Capacitor_SMD:C_0402_NoSilk
+  C9     4.7uF                  fp=Capacitor_SMD:C_0402_NoSilk
+  R21    2K                     fp=Resistor_SMD:R_0603
+  R3     7K L                   fp=Resistor_SMD:R_0603
+  R36    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R37    100R                   fp=Resistor_SMD:R_0603
+  R38    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R4     3K L                   fp=Resistor_SMD:R_0603
+  R5     100R                   fp=Resistor_SMD:R_0603
+  R6     2K                     fp=Resistor_SMD:R_0603
+  R68    300R                   fp=Resistor_SMD:R_0603
+  R69    300R                   fp=Resistor_SMD:R_0603
+  R7     5K L                   fp=Resistor_SMD:R_0603
+  R8     5K L                   fp=Resistor_SMD:R_0603
+  U1     NE5532                 fp=
+  U4     OPA1612AxD             fp=
+
+=== 4. INPUT STAGES (IN1_HighFreq / IN2_LowFreq / Direct) ===
+--- /IN1_HighFreq/ ---
+  C60    39n                    fp=Capacitor_THT:C_Disc_D9.0mm_W5.0mm_P10.00mm
+  C61    220uF                  fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+  D4     BAV199DW               fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+  J2     Conn_Coaxial           fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+  R27    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R35    10Meg THT              fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R53    10R                    fp=Resistor_SMD:R_0603
+  R63    10R                    fp=Resistor_SMD:R_0603
+--- /IN2_LowFreq/ ---
+  C58    220uF                  fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+  C62    47uF                   fp=Capacitor_THT:C_Disc_D9.0mm_W5.0mm_P10.00mm
+  D1     BAV199DW               fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+  D2     BAV199DW               fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+  J1     Conn_Coaxial           fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+  R34    2.5K                   fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R39    10R MELF               fp=Resistor_SMD:R_MiniMELF_MMA-0204
+  R64    100R                   fp=Resistor_SMD:R_0603
+  R65    100R                   fp=Resistor_SMD:R_0603
+  R66    10R                    fp=Resistor_SMD:R_0603
+  R67    10R                    fp=Resistor_SMD:R_0603
+--- /Direct/ ---
+  D3     BAV199DW               fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+  J3     Conn_Coaxial           fp=
+
+=== 5. POWER SHEET ACTIVE/KEY PARTS ===
+  BT1    Battery_Cell               fp=
+  BT2    Battery_Cell               fp=
+  BT3    Battery_Cell               fp=
+  BT4    Battery_Cell               fp=
+  BT5    Battery_Cell               fp=
+  BT6    Battery_Cell               fp=
+  D6     LED                        fp=
+  L1     3.3uH                      fp=Inductor_SMD:L_APV_APH0630
+  Q13    AO3400A                    fp=Package_TO_SOT_SMD:SOT-23
+  Q5     AO3400A                    fp=Package_TO_SOT_SMD:SOT-23
+  Q9     AO3400A                    fp=Package_TO_SOT_SMD:SOT-23
+  U11    HR73L33V                   fp=lcsc_footprints:C54560861_SOT-89-3_L4_5-W2_4-
+  U14    HR73L50V                   fp=lcsc_footprints:C54560862_SOT-89-3_L4_5-W2_4-
+  U15    INA226                     fp=Package_SO:TSSOP-10_3x3mm_P0.5mm
+  U16    IP2326                     fp=lcsc_footprints:C2832094_VQFN-24_L4_0-W4_0-P0
+  U17    HY2213-BB3A                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+  U18    LT3042xMSE                 fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+  U19    LT3042xMSE                 fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+  U21    HY2213-BB3A                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+  U22    HY2213-BB3A                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+
+=== 6. MCU (U23 STM32G071) CONNECTED PINS ===
+  +3.3V                        U23.4(VBAT_4) -> ['U11.3']
+  GND                          U23.7(VSS_7) -> ['BT2.2', 'BT6.2', 'C10.1', 'C11.1', 'C12.1']
+Total connected U23 pins: 2 / 48
+
+=== 7. TOP ERC ERRORS IN LNA_Test (DETAILS) ===
+  Sheet / (3 errors):
+    types: {'label_dangling': 3}
+    - label_dangling : Label not connected
+    - label_dangling : Label not connected
+    - label_dangling : Label not connected
+  Sheet /Power/ (38 errors):
+    types: {'pin_not_connected': 25, 'pin_not_driven': 6, 'power_pin_not_driven': 1, 'hier_label_mismatch': 6}
+    - pin_not_connected : Pin not connected
+    - pin_not_driven : Input pin not driven by any Output pins
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected
+  Sheet /Bias/ (2 errors):
+    types: {'power_pin_not_driven': 1, 'missing_power_pin': 1}
+    - power_pin_not_driven : Input Power pin not driven by any Output Power pins
+    - missing_power_pin : 符号 U1 在未放置的单元 [ C ] 中存在输入电源引脚
+  Sheet /relay_2-3/ (3 errors):
+    types: {'power_pin_not_driven': 1, 'hier_label_mismatch': 2}
+    - power_pin_not_driven : Input Power pin not driven by any Output Power pins
+    - hier_label_mismatch : 层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚
+    - hier_label_mismatch : 层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚
+  Sheet /relay_2-4/ (2 errors):
+    types: {'hier_label_mismatch': 2}
+    - hier_label_mismatch : 层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚
+    - hier_label_mismatch : 层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚
+  Sheet /relay_2-5/ (2 errors):
+    types: {'hier_label_mismatch': 2}
+    - hier_label_mismatch : 层次标签 OUT2_2 在父图纸内没有匹配的图纸引脚
+    - hier_label_mismatch : 层次标签 OUT1_2 在父图纸内没有匹配的图纸引脚
+  Sheet /IN2_LowFreq/ (1 errors):
+    types: {'power_pin_not_driven': 1}
+    - power_pin_not_driven : Input Power pin not driven by any Output Power pins
+  Sheet /MCU/ (46 errors):
+    types: {'pin_not_connected': 44, 'pin_not_driven': 1, 'power_pin_not_driven': 1}
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected
+    - pin_not_connected : Pin not connected

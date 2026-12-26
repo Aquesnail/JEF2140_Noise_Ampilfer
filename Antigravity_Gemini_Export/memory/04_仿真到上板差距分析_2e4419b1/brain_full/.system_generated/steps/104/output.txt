@@ -1,0 +1,27 @@
+Duration: 4m40s
+Command exited with code 0.
+
+Command output:
+=== 1. P0-3: R_in_b3 (330R vs 470R) + anti-parallel BAV99 ===
+  OL 330R 100m: max|Vid(OPA843)|=0.8630 V | max|I(R_in_b3)|=7.04 mA
+  OL 330R 1   : max|Vid(OPA843)|=0.8693 V | max|I(R_in_b3)|=7.05 mA
+  FS 330R: OUT_10M=[-1.4346,+1.4702]V THD=0.000000% | f_hi=11.719MHz (10M=-1.499dB) | en(100k/10M)=1.2786/1.2969
+  OL 470R 100m: max|Vid(OPA843)|=0.8491 V | max|I(R_in_b3)|=4.98 mA
+  OL 470R 1   : max|Vid(OPA843)|=0.8553 V | max|I(R_in_b3)|=4.98 mA
+  FS 470R: OUT_10M=[-1.4360,+1.4684]V THD=0.000000% | f_hi=11.655MHz (10M=-1.550dB) | en(100k/10M)=1.2795/1.2980
+
+=== 2. P0-4: Active In-Loop Filtering (OUT_100K & OUT_1M) ===
+  B1 Cf=120pF, Clp=5.6nF: f_hi=102.48 kHz
+  B1 Cf=120pF, Clp=6.2nF: f_hi=97.90 kHz
+  B1 OOB 2mV_500kHz : B1_AMP=[-1.788,+1.785]V | OUT_100K DC=-69.66mV p2p=1174.6mV
+  B1 OOB 5mV_1MHz   : B1_AMP=[-2.306,+2.303]V | OUT_100K DC=+34.70mV p2p=790.2mV
+  B2 Cf_a=82pF, Cf_b=100pF, Clp=470pF: f_hi=0.937 MHz
+  B2 Cf_a=82pF, Cf_b=100pF, Clp=560pF: f_hi=0.884 MHz
+  B2 OOB 5mV_5MHz: B2a=[-0.678,+0.675]V | B2b=[-0.975,+0.979]V | OUT_1M DC=+16.81mV
+
+=== 3. P0-5: Symmetric Damped Ferrite Bead on +-6V_FE ===
+  DC: 6V_FE_FILT=5.99365V (drop 6.35mV) | -6V_FE_FILT=-5.99391V (drop 6.09mV)
+  DC: 6V_JFET=5.86029V | VO1-=3.3172V | N016=-1.4801V
+  Rail pos transfer: max=-0.0011dB @ 0.0kHz | 100k=-9.2dB 1M=-28.3dB 10M=-58.0dB
+  Rail neg transfer: max=-0.0006dB @ 0.0kHz | 100k=-9.1dB 1M=-28.1dB 10M=-58.0dB
+  OL 1Vpk bounce: +6V_FE_FILT=[5.9828,5.9946]V (p2p=11.74mV) | -6V_FE_FILT=[-5.9949,-5.9828]V (p2p=12.08mV)

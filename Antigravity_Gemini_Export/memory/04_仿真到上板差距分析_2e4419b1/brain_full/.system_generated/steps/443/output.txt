@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "output_csv": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\\scratch\\lna_v13_bom.csv",
+  "stderr": ""
+}

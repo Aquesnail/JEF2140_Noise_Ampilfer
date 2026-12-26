@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+Live PCB footprints: 218
+Has Direct parts? {'J102': False, 'R108': False, 'D104': False, 'R109': False}
+Current live bbox: x=[62.9, 157.4], y=[66.3, 156.1]
+venv python: C:\Users\GoodUser\.gemini\config\plugins\kicad-toolkit\.venv\Scripts\python.exe
+venv python: C:\Users\GoodUser\.gemini\config\plugins\kicad-toolkit\.venv\Scripts\pythonw.exe
+venv python: C:\Users\GoodUser\.gemini\config\plugins\kicad-toolkit\.venv\Lib\site-packages\pythonwin\Pythonwin.exe
+venv python: C:\Users\GoodUser\.gemini\config\plugins\kicad-toolkit\.venv\Lib\site-packages\win32\pythonservice.exe

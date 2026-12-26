@@ -1,0 +1,5 @@
+{
+  "summary": "JFE2140 三路分级后级超低噪声前置放大器完整仿真评估报告，包含四组实跑 LTspice 曲线图：幅频与噪声谱、分频段噪声贡献与 VSUM 串扰拆解、JFE2140/MMBFJ309 失配下的 PSRR+ / PSRR- 曲线、以及 MMBFJ309 饱和裕量、10 MHz 峰化根因与 Rd=1.5kΩ + VG=0.88V 优化方案。",
+  "updatedAt": "2026-12-19T17:26:21.608816500Z",
+  "userFacing": true
+}

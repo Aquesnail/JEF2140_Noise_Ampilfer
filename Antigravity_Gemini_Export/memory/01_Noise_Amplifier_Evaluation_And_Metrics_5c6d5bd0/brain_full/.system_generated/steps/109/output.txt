@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== 粗改供电电源/3V_VGND__JFET_CASCODE_BJT.asc ===
+  SYMBOLS: ['BCM847DS', 'JFEx140', 'OPA161x', 'OPA843', 'cap', 'njf', 'res', 'voltage']
+   TEXT -968 -984 Left 2 !.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+   TEXT -968 -896 Left 2 ;.savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s
+=== 粗改供电电源_减小jfet电流，提高Rd/3V_VGND__JFET_CASCODE_BJT.asc ===
+  SYMBOLS: ['BCM847DS', 'JFEx140', 'OPA161x', 'OPA843', 'cap', 'njf', 'res', 'voltage']
+   TEXT -968 -984 Left 2 !.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+   TEXT -968 -896 Left 2 ;.savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s
+=== 粗改供电电源_减小jfet电流，提高Rd_测量PSRR/3V_VGND__JFET_CASCODE_BJT.asc ===
+  SYMBOLS: ['BCM847DS', 'JFEx140', 'OPA161x', 'cap', 'njf', 'res', 'voltage']
+   TEXT -968 -984 Left 2 !.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+   TEXT -968 -896 Left 2 ;.savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s
+=== 粗改供电电源_取消同相放大OUT4/3V_VGND__JFET_CASCODE_BJT.asc ===
+  SYMBOLS: ['BCM847DS', 'JFEx140', 'OPA161x', 'OPA843', 'cap', 'njf', 'res', 'voltage']
+   TEXT -968 -984 Left 2 !.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+   TEXT -968 -896 Left 2 ;.savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s

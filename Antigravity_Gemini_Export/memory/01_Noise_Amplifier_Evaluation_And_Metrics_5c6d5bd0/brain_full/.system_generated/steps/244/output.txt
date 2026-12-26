@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+?? Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+[main 20fd58f] sim(v5): add 3-branch ASC schematic and named-only OP bias file
+ 2 files changed, 118 insertions(+)
+ create mode 100644 Simulation/No_Virtual_GND/3V_VGND_3Branch_bias_named.txt
+ create mode 100644 Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+20fd58f (HEAD -> main, sim/v5-3branch) sim(v5): add 3-branch ASC schematic and named-only OP bias file
+54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)
+25f4147 (sim/v4-psrr-measure) sim(v4): 粗改供电电源_减小jfet电流，提高Rd_测量PSRR (KF=0.04e-18)
+612a6a1 (sim/v3-low-id-high-rd) sim(v3): 粗改供电电源_减小jfet电流，提高Rd (KF=0.04e-18)

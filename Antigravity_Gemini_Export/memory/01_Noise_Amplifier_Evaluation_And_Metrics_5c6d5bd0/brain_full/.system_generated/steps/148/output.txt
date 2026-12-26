@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Simulation/No_Virtual_GND/粗改供电电源/3V_VGND__JFET_CASCODE_BJT.asc
+Simulation/No_Virtual_GND/粗改供电电源_减小jfet电流，提高Rd/3V_VGND__JFET_CASCODE_BJT.asc
+Simulation/No_Virtual_GND/粗改供电电源_减小jfet电流，提高Rd/Draft1.asc
+Simulation/No_Virtual_GND/粗改供电电源_减小jfet电流，提高Rd_测量PSRR/3V_VGND__JFET_CASCODE_BJT.asc
+Simulation/No_Virtual_GND/粗改供电电源_减小jfet电流，提高Rd_测量PSRR/Draft1.asc
+Simulation/No_Virtual_GND/粗改供电电源_取消同相放大OUT4/3V_VGND__JFET_CASCODE_BJT.asc

@@ -1,0 +1,77 @@
+Command exited with code 0.
+
+Command output:
+d8af4bd (HEAD -> main, tag: sim-v13-signoff) sim(v13): freeze 5 P0 fixes + 2 P1 polish upgrades and P1 envelope suite
+0abb17c (tag: sim-v12-signoff, origin/main, origin/HEAD) docs(v12): close all P0 checks (high-gm/open-input/secondary-loops/Direct PTC) and update cross-PC handoff
+a2b9467 docs(v12): add post-stage IC split comments, common-GND power spec, and detailed P1 hardware/BOM guide
+d93da09 docs(v12): sync README/HANDOFF to v12 and add P0/P1/P2 open-issues tracker
+b1aef32 sim(v12): 2x2.2uF CL23B, Rbias=220K, R_iso_in=4.7R, R_in_post=470R + self-contained signoff
+8264b2a (tag: sim-v11-signoff) docs(v11): add V11_Freeze_Report and finalize v11 signoff docs
+eaec285 sim(v11): integrate 2.2R+S1M+BAV199 input clamp, remove C10/C16, retune C2/C14 to 3.9pF
+1489f03 (tag: sim-v10-dual-rail) sim(v10): switch to dual-domain +-6.0V FE / +-5.0V Post, Rd=1.3K, GND-bypassed VG, realistic ESR
+83a36ea v9: document C2/C10/C14/C16 Miller compensation and C5/C6/C12/C13 parasitic caps in sim files
+b9373d4 docs(handoff): update HANDOFF_CONTEXT.md for cross-PC v9 handoff and ignore *.net
+8849169 (tag: sim-v9-signoff, origin/sim/v9-signoff, sim/v9-signoff) sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+841d10f sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)
+71d9106 (tag: sim-v8-baseline, origin/sim/v8-input-ac-coupling, sim/v8-input-ac-coupling) sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca (origin/sim/v7-real-loads, sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 (origin/sim/v6-rd1k5-opa1612buf, sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (origin/sim/v5-3branch, sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+20fd58f sim(v5): add 3-branch ASC schematic and named-only OP bias file
+54c9f82 sim(v5): 新方案 三路分级后级 100k/1M/10M + 噪声拆解 + PSRR失配扫描 (shared models/)
+25f4147 (origin/sim/v4-psrr-measure, sim/v4-psrr-measure) sim(v4): 粗改供电电源_减小jfet电流，提高Rd_测量PSRR (KF=0.04e-18)
+612a6a1 (origin/sim/v3-low-id-high-rd, sim/v3-low-id-high-rd) sim(v3): 粗改供电电源_减小jfet电流，提高Rd (KF=0.04e-18)
+aa785ca (origin/sim/v2-no-out4, sim/v2-no-out4) sim(v2): 粗改供电电源_取消同相放大OUT4 (KF=0.2e-18)
+044b6e8 (origin/sim/v1-supply-change, sim/v1-supply-change) sim(v1): archive deprecated LTspice, centralize models/ (KF=0.2e-18), version 粗改供电电源
+0d86696 (tag: backup-pre-reorg-20261219, origin/backup/pre-reorg-20261219, backup/pre-reorg-20261219) Add HANDOFF_CONTEXT.md and new 3-branch post-stage simulation
+ef4fb8e 衡量PSRR
+af2abc5 终于想起来推了
+---DOCS & TESTS---
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\fig1_freq_response_noise.png
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\fig2_noise_breakdown_stacked.png
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\fig3_psrr_curves.png
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\fig4_mmbfj309_headroom_and_peaking.png
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\LNA_Evaluation_Report.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\V11_Freeze_Report.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\V12_Freeze_Report.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\V13_Freeze_Report.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\audit_v12
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\comp_v11
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_ac_coupling
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_clamp_v11
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\mmbfj309_mismatch
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p0_stability_direct
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\rail_pm6_pm5
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v12
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v8
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\audit_v12\AUDIT_V12_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\audit_v12\run_audit_v12.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\comp_v11\COMP_V11_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\comp_v11\run_comp_v11.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_ac_coupling\INPUT_AC_COUPLING_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_ac_coupling\run_input_ac_coupling.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_clamp_v11\INPUT_CLAMP_V11_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\input_clamp_v11\run_input_clamp_v11.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\mmbfj309_mismatch\MMBFJ309_MISMATCH_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\mmbfj309_mismatch\run_mmbfj309_mismatch.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p0_stability_direct\P0_CHECKS_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p0_stability_direct\run_p0_checks.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13\P1_ENVELOPE_V13_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\p1_envelope_v13\run_p1_envelope_v13.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\PSRR_JFET_Mismatch_WorstCase.cir
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\PSRR_MISMATCH_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\psrr_jfet_mismatch\run_psrr_mismatch_sweep.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\rail_pm6_pm5\New_3Branch_pm6_pm5.cir
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\rail_pm6_pm5\pm6_pm5_bias.txt
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\rail_pm6_pm5\RAIL_PM6_PM5_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\rail_pm6_pm5\run_rail_pm6_pm5.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v12\run_signoff_v12.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v12\SIGNOFF_V12_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\SIGNOFF_V13_RESULTS.md
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v8\__pycache__
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v8\run_signoff_v8.py
+C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v8\SIGNOFF_V8_RESULTS.md

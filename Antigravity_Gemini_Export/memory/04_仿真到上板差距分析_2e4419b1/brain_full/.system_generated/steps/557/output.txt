@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+1. a79b485a occurrences: []
+2. pro top_level_sheets[0].uuid=c6ed8377-99a3-5428-b89d-c4db0e824b1d, sheets[0][0]=c6ed8377-99a3-5428-b89d-c4db0e824b1d, used_designators=''
+3. sch file UUIDs: {'01_Input_Protect.kicad_sch': '47c36c72-e169-52fa-bfd3-515d0278e3a3', '02_FE_Channel.kicad_sch': '61613193-2d0f-5f31-bf5b-3bec624030d3', '03_Post_3Branch.kicad_sch': 'da0f03ee-0713-5d21-83b1-78843e951820', '04_Power_4Rail.kicad_sch': '5fa19dc1-ef58-53d6-b219-075c20afb240', '05_MCU_Control.kicad_sch': '38cf7c2e-129c-5cc7-870f-25b625ad8337', 'LNA_v13.kicad_sch': 'c6ed8377-99a3-5428-b89d-c4db0e824b1d'}
+4. sheet block UUIDs: ['1e1f70c8-7c95-5952-9ecd-2f99adf75f43', 'e814c001-1075-56f1-8849-f8adcc4f811a', '35e584bb-2bcd-598d-90e4-86f32a1f01b4', '14db8441-baf7-5d76-a31c-7510c31bfb63', 'daf0b634-32f4-5cb1-8f68-2437e87d71f8', '878a9951-ba82-5e5e-b317-f34658c6b375']
+   collisions (subsheet file UUID vs sheet block UUID): set()
+5. 02_FE_Channel.kicad_sch symbol count: 40
+   02_FE_Channel instance issues: []
+6. kicad-cli netlist rc=0
+7. netlist components=218, unique_refs=218, dups=[]
+   CH1 (2xx) count=30: ['C201', 'C202', 'C203', 'C204', 'C205', 'C206', 'C207', 'C208'] ... ['R210', 'R211', 'R212', 'U201']
+   CH2 (3xx) count=30: ['C301', 'C302', 'C303', 'C304', 'C305', 'C306', 'C307', 'C308'] ... ['R310', 'R311', 'R312', 'U301']
+ALL CHECKS PASSED

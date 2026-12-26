@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+
+=== AC: direct_15p_50R ===
+  v(out_100k) : 1k=70.00dB | BW=[3.3Hz, 0.10MHz] | 10M= 7.10dB (-62.91) | peak=-0.00dB
+  v(out_1m)   : 1k=70.01dB | BW=[5.2Hz, 1.00MHz] | 10M=43.74dB (-26.26) | peak=+0.00dB
+  v(out_10m)  : 1k=52.37dB | BW=[3.3Hz, 13.08MHz] | 10M=52.30dB (-0.07) | peak=+0.15dB
+
+=== AC: coax_115p_50R ===
+  v(out_100k) : 1k=70.00dB | BW=[3.3Hz, 0.10MHz] | 10M= 7.01dB (-62.99) | peak=-0.00dB
+  v(out_1m)   : 1k=70.01dB | BW=[5.2Hz, 0.93MHz] | 10M=42.92dB (-27.09) | peak=+0.00dB
+  v(out_10m)  : 1k=52.37dB | BW=[3.3Hz, 13.08MHz] | 10M=52.30dB (-0.07) | peak=+0.15dB
+
+=== AC: coax_115p_comp820p ===
+  v(out_100k) : 1k=70.00dB | BW=[3.3Hz, 0.10MHz] | 10M= 7.01dB (-62.99) | peak=-0.00dB
+  v(out_1m)   : 1k=70.01dB | BW=[5.2Hz, 1.08MHz] | 10M=44.47dB (-25.54) | peak=+0.00dB
+  v(out_10m)  : 1k=52.37dB | BW=[3.3Hz, 13.08MHz] | 10M=52.30dB (-0.07) | peak=+0.15dB
+
+=== AC: unterm_10m_115p ===
+  v(out_100k) : 1k=70.00dB | BW=[3.3Hz, 0.10MHz] | 10M= 7.10dB (-62.91) | peak=-0.00dB
+  v(out_1m)   : 1k=70.01dB | BW=[5.2Hz, 1.00MHz] | 10M=43.74dB (-26.26) | peak=+0.00dB
+  v(out_10m)  : 1k=58.39dB | BW=[3.3Hz, 13.08MHz] | 10M=58.40dB (+0.01) | peak=+0.23dB
+
+=== DC OFFSET & 50-OHM LOAD CURRENT ===
+  DC_coupled_50R        : V(AMP)=+0.0418V | V(OUT_10M)=+0.0209V | I_load=+0.418mA | P_50=0.009mW | V(100K)=-0.001V | V(1M)=-0.002V
+  AC_coupled_100uF_50R  : V(AMP)=+0.0418V | V(OUT_10M)=+0.0000V | I_load=+0.000mA | P_50=0.000mW | V(100K)=-0.001V | V(1M)=-0.002V
+
+=== NOISE (coax_115p_50R) ===
+  OUT_100K: 1Hz=2.001 | 10Hz=1.316 | 100k=1.218 | 1M=1.218 | 10M=1.233 | out=2695.1 nV/rtHz
+  OUT_1M  : 1Hz=2.002 | 10Hz=1.316 | 100k=1.218 | 1M=1.218 | 10M=1.233 | out=2577.4 nV/rtHz
+  OUT_10M : 1Hz=4.492 | 10Hz=1.417 | 100k=1.219 | 1M=1.219 | 10M=1.234 | out=508.6 nV/rtHz (-112.9 dBm/Hz)
+
+=== STEP RESPONSE LOGS ===
+--- coax_115p_50R ---
+  Total elapsed time: 2.771 seconds.
+  v10m_fin: V(OUT_10M)=0.0625283928892 at 2.4e-06
+  v10m_pk: MAX(V(OUT_10M))=0.0664600431919 FROM 5e-07 TO 2.4e-06
+  v1m_fin: V(OUT_1M)=0.314965172386 at 2.4e-06
+  v1m_pk: MAX(V(OUT_1M))=0.315047759229 FROM 5e-07 TO 2.4e-06
+  v100k_pk: MAX(V(OUT_100K))=0.206413665938 FROM 5e-07 TO 2.4e-06
+--- unterm_10m_115p ---

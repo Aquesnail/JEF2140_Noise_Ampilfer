@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+Switch:SW_Push [PinInfo(number='1', name='1', etype='passive', x=-5.08, y=0.0, unit=0), PinInfo(number='2', name='2', etype='passive', x=5.08, y=0.0, unit=0)]
+Device:LED [PinInfo(number='1', name='K', etype='passive', x=-3.81, y=0.0, unit=1), PinInfo(number='2', name='A', etype='passive', x=3.81, y=0.0, unit=1)]
+C102 [('1', '/01_Input_Protect/VIN_PRE'), ('2', 'GND')]
+R105 [('1', 'GND'), ('2', 'GND')]
+D101 [('1', 'unconnected-(D101-K-Pad1)'), ('2', 'unconnected-(D101-A-Pad2)')]
+D102 [('1', 'unconnected-(D102-K-Pad1)'), ('2', 'unconnected-(D102-A-Pad2)')]
+R106 [('1', 'GND'), ('2', '/01_Input_Protect/VIN_AC_ISO')]

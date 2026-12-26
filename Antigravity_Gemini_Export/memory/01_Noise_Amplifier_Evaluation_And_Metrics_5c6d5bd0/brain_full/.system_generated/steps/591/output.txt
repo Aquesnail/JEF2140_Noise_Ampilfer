@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+ M HANDOFF_CONTEXT.md
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc
+ M Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.cir
+ M Simulation/No_Virtual_GND/New_3Branch_Noise_Breakdown.cir
+ M Simulation/No_Virtual_GND/New_3Branch_with_7V_RC_Filter.cir
+ M Simulation/No_Virtual_GND/README.md
+?? Simulation/No_Virtual_GND/tests/input_ac_coupling/
+warning: in the working copy of 'Simulation/No_Virtual_GND/tests/input_ac_coupling/run_input_ac_coupling.py', LF will be replaced by CRLF the next time Git touches it
+[sim/v8-input-ac-coupling 71d9106] sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+ 8 files changed, 587 insertions(+), 23 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/input_ac_coupling/run_input_ac_coupling.py
+Your branch is ahead of 'origin/main' by 9 commits.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+Updating 7d79eca..71d9106
+Fast-forward
+ HANDOFF_CONTEXT.md                                 |  25 +-
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.asc     | Bin 31466 -> 37054 bytes
+ .../No_Virtual_GND/New_3Branch_100k_1M_10M.cir     |  27 +-
+ .../No_Virtual_GND/New_3Branch_Noise_Breakdown.cir |  27 +-
+ .../New_3Branch_with_7V_RC_Filter.cir              |  25 +-
+ Simulation/No_Virtual_GND/README.md                |  25 +-
+ .../input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md |  63 ++++
+ .../input_ac_coupling/run_input_ac_coupling.py     | 418 +++++++++++++++++++++
+ 8 files changed, 587 insertions(+), 23 deletions(-)
+ create mode 100644 Simulation/No_Virtual_GND/tests/input_ac_coupling/INPUT_AC_COUPLING_RESULTS.md
+ create mode 100644 Simulation/No_Virtual_GND/tests/input_ac_coupling/run_input_ac_coupling.py
+71d9106 (HEAD -> main, sim/v8-input-ac-coupling) sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca (sim/v7-real-loads) sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 (sim/v6-rd1k5-opa1612buf) sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 (sim/v5-3branch) sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)

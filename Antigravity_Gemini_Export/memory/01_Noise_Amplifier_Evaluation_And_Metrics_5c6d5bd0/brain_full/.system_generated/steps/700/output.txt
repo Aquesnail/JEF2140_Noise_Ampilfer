@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\build_v9.py", line 279, in <module>
+    update_cir_v9(NVG / "New_3Branch_100k_1M_10M.cir", is_psrr_tb=False)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\build_v9.py", line 68, in update_cir_v9
+    assert joined.count("100nF Rser=20m Lser=1nH") == 4, f"Cg_B*c 100nF count bad in {cir_path.name}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Cg_B*c 100nF count bad in New_3Branch_100k_1M_10M.cir

@@ -1,0 +1,35 @@
+The search for ""CL23B" Faratronic polyester dielectric absorption OR insulation resistance temperature" returned the following summary:
+For the **Faratronic CL23B** series (Product Type **C24**, Box-type Metallized Polyester Film Capacitor, Stacked Version)[1], the technical specifications regarding **Insulation Resistance (IR)** and its testing parameters from the manufacturer datasheet are outlined below:
+
+### 1. Insulation Resistance (IR) Specifications
+Insulation resistance is measured at **20°C** with a charging time of **1 minute**[1]:
+
+* **For Rated Voltage ($U_R$) > 100V** (Tested at **100V DC**)[1]:
+  * $\ge 30,000 \text{ M}\Omega$ for $C_R \le 0.33\mu\text{F}$[1]
+  * $\ge 10,000\text{ s}$ (Time constant $\text{IR} \times C_R$) for $C_R > 0.33\mu\text{F}$[1]
+
+* **For Rated Voltage ($U_R$) $\le$ 100V** (Tested at **10V DC**)[1]:
+  * $\ge 15,000 \text{ M}\Omega$ for $C_R \le 0.33\mu\text{F}$[1]
+  * $\ge 5,000\text{ s}$ for $C_R > 0.33\mu\text{F}$ *(Note: some lower-voltage sub-tiers specify tiered time constants like $\ge 1,000\text{s}$ for higher capacitances)*[2][1].
+
+---
+
+### 2. Temperature Characteristics & Operating Range
+* **Operating Temperature Range:** $-55^\circ\text{C}$ to $+105^\circ\text{C}$ (or up to $+125^\circ\text{C}$ depending on the specific sub-pattern/version year)[2][1].
+* **Rated Temperature:** $+85^\circ\text{C}$[1]
+* **Temperature Derating:** For operational temperatures between **$+85^\circ\text{C}$ and $+105^\circ\text{C}$**, the DC rated voltage ($U_R$) must be decreased by a factor of **1.25% per $^\circ\text{C}$**[1].
+
+---
+
+### A Note on Dielectric Absorption (DA)
+Faratronic's standard commercial datasheets for the polyester (PET) CL23B series typically do **not** explicitly list a Dielectric Absorption (DA) percentage value. 
+
+* **General Material Behavior:** Because CL23B uses a **polyester (PET)** dielectric, it exhibits moderate dielectric absorption compared to polypropylene (PP) film capacitors (which have very low DA)[3]. 
+* For general-purpose applications like bypassing, blocking, coupling, decoupling, and standard timing circuits[1], standard polyester DA values typically hover around **0.5% to 1.0%**, making them less ideal for ultra-precision sample-and-hold circuits or high-speed integrators, but entirely acceptable for standard decoupling and logic timing.
+
+Sources:
+[1] [taydaelectronics.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWSzxFiEyH9umo0pvuyhlTiV8ct4UCeSAXckGA-PwQs1ATx5ukhX1mhCeiXHkVCVGOSjnhTuFbAUDv20I619X4UibwQ5wi_bC_jXx6MHiz0AAs8ERbhU6rFtktfUoWyb3YpXNEjCm1PIn1zA==)
+[2] [lcsc.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBMRK04Xmm8cHE3kJaJP34sFYoy7iXeDoHwKtsWt5nkWd74QGbXdfkxlG718jLyHcSIwsb0r1PSCd_ldeLBGDXR4ii8gTUSrKHBQphdwcL0i5nVRgQxaMc3T5_7rTgddeD2D0hEcr28uF2OYzUcaJeCZBMoexUf2BL1Rqpk7acT0BSDPxNQzUdV42MqMGGxo0P571KYjZw)
+[3] [faratronic.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrTFzBftfZnyVBoQwYXJQVLtk89yPm6EXhnSmyv2R3xgcoL6pTk4ZDMPBgbkFHml2f5YO9PSxZH7RYR9Mmwpr6rrl7mgeJlCRjs8xfCPto0_x_uRija8ntLHjM-FYDj12Xyi3sjXCMBofmEcOOpquPIqWrGBayGR-YgvkNKq_3BV6LZy8_UEaB)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

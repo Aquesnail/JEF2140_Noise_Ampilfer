@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+C:\Users\GoodUser\AppData\Local\Programs\ADI\LTspice\LTspice.exe : False
+C:\Program Files\ADI\LTspice\LTspice.exe : True
+C:\Program Files\LTC\LTspiceXVII\XVIIx64.exe : False
+PSRR_FREQS = [100.0, 1e3, 10e3, 100e3, 1e6, 10e6]
+NOISE_FREQS = [1.0, 10.0, 100.0, 1e3, 100e3, 1e6, 10e6]
+def find_ltspice() -> str:
+        Path(r"C:\Program Files\ADI\LTspice\LTspice.exe"),
+        Path(os.environ.get("LOCALAPPDATA", "")) / "Programs/ADI/LTspice/LTspice.exe",
+    raise FileNotFoundError("LTspice.exe not found in standard install paths")
+LTSPICE = find_ltspice()
+def run_ltspice(tag, netlist, mode="mag", want_log=False):

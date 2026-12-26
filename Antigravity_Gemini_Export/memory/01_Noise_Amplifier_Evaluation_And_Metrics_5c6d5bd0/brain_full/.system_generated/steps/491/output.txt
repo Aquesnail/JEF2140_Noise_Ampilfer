@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+out_100k : The term 'out_100k' is not recognized as the name of a cmdlet, function, script file, or operable program. C
+heck the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:45 char:163
++ ... {i_load*i_load*50*1e3:.3f}mW | V(100K)={vals.get(\"v(out_100k)\",0):+ ...
++                                                          ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (out_100k:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

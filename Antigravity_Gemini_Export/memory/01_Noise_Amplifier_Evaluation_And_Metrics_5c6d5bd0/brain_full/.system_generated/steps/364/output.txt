@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+rc= 0
+  v(out_100k)     | 1k=70.01dB | 1M=47.87dB (-22.14) | 10M= 8.74dB (-61.27) | peak=-0.00dB | BW=[3.3Hz, 0.10MHz]
+  v(out_1m)       | 1k=70.01dB | 1M=67.40dB (-2.61) | 10M=46.33dB (-23.67) | peak=+0.00dB | BW=[5.2Hz, 1.12MHz]
+  v(b2b_out)      | 1k=70.01dB | 1M=70.04dB (+0.03) | 10M=65.61dB (-4.40) | peak=+0.50dB | BW=[5.2Hz, 9.26MHz]
+  v(out_10m_g1)   | 1k=31.95dB | 1M=31.94dB (-0.01) | 10M=33.93dB (+1.99) | peak=+1.99dB | BW=[nanHz, 14.68MHz]
+  v(out_10m_g2)   | 1k=37.97dB | 1M=37.97dB (+0.01) | 10M=40.88dB (+2.91) | peak=+2.97dB | BW=[nanHz, 15.85MHz]
+  v(out_10m_g3)   | 1k=41.49dB | 1M=41.50dB (+0.01) | 10M=45.10dB (+3.61) | peak=+3.72dB | BW=[nanHz, 15.85MHz]
+  v(out_10m_g4)   | 1k=43.99dB | 1M=44.01dB (+0.02) | 10M=47.97dB (+3.99) | peak=+4.06dB | BW=[nanHz, 15.25MHz]

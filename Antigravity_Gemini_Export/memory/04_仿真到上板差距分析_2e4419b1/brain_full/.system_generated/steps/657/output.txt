@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+Diode:US1M [PinInfo(number='1', name='K', etype='passive', x=-3.81, y=0.0, unit=1), PinInfo(number='2', name='A', etype='passive', x=3.81, y=0.0, unit=1)]
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+AttributeError: module 'gen_lna_v13_sch' has no attribute 'rot_pt'

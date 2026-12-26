@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\tests\signoff_v13\run_signoff_v13.py", line 729
+    md.extend([
+              ^
+SyntaxError: '[' was never closed

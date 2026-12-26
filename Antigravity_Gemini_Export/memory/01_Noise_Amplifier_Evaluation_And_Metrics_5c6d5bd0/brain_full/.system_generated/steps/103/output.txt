@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+=== TOP LEVEL SIZES ===
+  LTspice                    126 files     1.00 MB
+  No_Virtual_GND             151 files     4.07 MB
+  TINA-TI                      1 files     0.02 MB
+
+=== No_Virtual_GND SUBFOLDERS ===
+  新方案_PSRR_JFET失配扫描  (3 files, 21.2 KB)
+    non-lib: ['PSRR_JFET_Mismatch_WorstCase.cir', 'PSRR_MISMATCH_RESULTS.md', 'run_psrr_mismatch_sweep.py']
+  新方案_三路分级后级_100k_1M_10M  (34 files, 3595.9 KB)
+    non-lib: ['3V_VGND_JFET_FILTER_BJT.txt', 'BC847.txt', 'New_3Branch_100k_1M_10M.cir', 'New_3Branch_Noise_Breakdown.cir', 'New_3Branch_Noise_Breakdown.log', 'New_3Branch_Noise_Breakdown.op.raw', 'New_3Branch_Noise_Breakdown.raw', 'New_3Branch_with_7V_RC_Filter.cir', 'opa2822.txt', 'README.md']
+  粗改供电电源  (28 files, 138.8 KB)
+    non-lib: ['3V_VGND__JFET_CASCODE_BJT.asc', '3V_VGND_JFET_FILTER_BJT.txt', 'BC847.txt', 'opa2822.txt']
+  粗改供电电源_减小jfet电流，提高Rd  (29 files, 139.7 KB)
+    non-lib: ['3V_VGND__JFET_CASCODE_BJT.asc', '3V_VGND_JFET_FILTER_BJT.txt', 'BC847.txt', 'Draft1.asc', 'opa2822.txt']
+  粗改供电电源_减小jfet电流，提高Rd_测量PSRR  (29 files, 135.3 KB)
+    non-lib: ['3V_VGND__JFET_CASCODE_BJT.asc', '3V_VGND_JFET_FILTER_BJT.txt', 'BC847.txt', 'Draft1.asc', 'opa2822.txt']
+  粗改供电电源_取消同相放大OUT4  (28 files, 135.9 KB)
+    non-lib: ['3V_VGND__JFET_CASCODE_BJT.asc', '3V_VGND_JFET_FILTER_BJT.txt', 'BC847.txt', 'opa2822.txt']
+
+=== MODEL HASH COMPARISON (No_Virtual_GND) ===
+  DIFF: 3v_vgnd_jfet_filter_bjt.txt
+    d91c13ce9d40    12392B  新方案_三路分级后级_100k_1M_10M/3V_VGND_JFET_FILTER_BJT.txt
+    daea6a507bee    12371B  粗改供电电源/3V_VGND_JFET_FILTER_BJT.txt
+    d91c13ce9d40    12392B  粗改供电电源_减小jfet电流，提高Rd/3V_VGND_JFET_FILTER_BJT.txt
+    d91c13ce9d40    12392B  粗改供电电源_减小jfet电流，提高Rd_测量PSRR/3V_VGND_JFET_FILTER_BJT.txt
+    daea6a507bee    12371B  粗改供电电源_取消同相放大OUT4/3V_VGND_JFET_FILTER_BJT.txt
+  DIFF: jfex140.lib
+    f1c5081419b6     2543B  新方案_三路分级后级_100k_1M_10M/jfex140.lib
+    db010c1ce3d5     2542B  粗改供电电源/jfex140.lib
+    f1c5081419b6     2543B  粗改供电电源_减小jfet电流，提高Rd/jfex140.lib
+    f1c5081419b6     2543B  粗改供电电源_减小jfet电流，提高Rd_测量PSRR/jfex140.lib
+    db010c1ce3d5     2542B  粗改供电电源_取消同相放大OUT4/jfex140.lib
+Total files with differing hashes: 2 (out of 27 unique filenames)

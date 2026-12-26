@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+---TAGS---
+---REMOTES---
+origin	git@github.com:Aquesnail/JEF2140_Noise_Ampilfer.git (fetch)
+origin	git@github.com:Aquesnail/JEF2140_Noise_Ampilfer.git (push)

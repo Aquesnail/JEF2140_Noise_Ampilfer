@@ -1,0 +1,13 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\.gemini\\antigravity\\brain\\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\\scratch\\lna_v13_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 0,
+    "error_count": 0,
+    "warning_count": 0,
+    "violations": [],
+    "truncated": false
+  }
+}

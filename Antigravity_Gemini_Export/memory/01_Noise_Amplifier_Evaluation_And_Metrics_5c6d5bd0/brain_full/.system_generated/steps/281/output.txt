@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+_tmp_VG_1p25V_01_VtoM1p0V_vin.cir
+_tmp_VG_1p25V_05_VtoP1p0V_vin.cir
+_tmp_VG_1p25V_11_Ext_hiVto_vin.cir
+_tmp_VG_1p25V_12_Ext_loVto_vin.cir

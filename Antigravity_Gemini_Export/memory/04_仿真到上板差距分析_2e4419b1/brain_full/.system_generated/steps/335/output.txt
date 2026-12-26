@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in c:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\docs\V13_Freeze_Report.md (+6/-1 lines).

@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+=== 粗改供电电源/3V_VGND__JFET_CASCODE_BJT.asc (utf-8, 30136B) ===
+  SYMBOLS: []
+=== 粗改供电电源_减小jfet电流，提高Rd/3V_VGND__JFET_CASCODE_BJT.asc (utf-8, 30094B) ===
+  SYMBOLS: []
+=== 粗改供电电源_减小jfet电流，提高Rd/Draft1.asc (utf-8, 970B) ===
+   SYMBOL pmos 256 160 M270
+   SYMBOL cap 288 144 R0
+   SYMBOL res 224 224 R0
+   SYMBOL voltage -96 128 R0
+   SYMBOL res 64 128 R0
+   SYMBOL res 448 144 R0
+  SYMBOLS: ['cap', 'pmos', 'res', 'voltage']
+=== 粗改供电电源_减小jfet电流，提高Rd_测量PSRR/3V_VGND__JFET_CASCODE_BJT.asc (utf-8, 25560B) ===
+  SYMBOLS: []
+=== 粗改供电电源_减小jfet电流，提高Rd_测量PSRR/Draft1.asc (utf-8, 970B) ===
+   SYMBOL pmos 256 160 M270
+   SYMBOL cap 288 144 R0
+   SYMBOL res 224 224 R0
+   SYMBOL voltage -96 128 R0
+   SYMBOL res 64 128 R0
+   SYMBOL res 448 144 R0
+  SYMBOLS: ['cap', 'pmos', 'res', 'voltage']
+=== 粗改供电电源_取消同相放大OUT4/3V_VGND__JFET_CASCODE_BJT.asc (utf-8, 27172B) ===
+  SYMBOLS: []

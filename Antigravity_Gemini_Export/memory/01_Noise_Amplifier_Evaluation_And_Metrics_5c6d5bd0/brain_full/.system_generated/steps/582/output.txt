@@ -1,0 +1,39 @@
+Duration: 18s
+Command exited with code 0.
+
+Command output:
+=== 1a. v8 ASC->NET AC (unterminated) rc=0 ===
+  Total elapsed time: 1.856 seconds.
+  gain_100k: mag(V(OUT_100K))=(70.0056620037dB,0°) at 1000
+  gain_1m: mag(V(OUT_1M))=(70.0068491284dB,0°) at 1000
+  gain_10m: mag(V(OUT_10M))=(58.3899950678dB,0°) at 1000
+  NET: R_pre VIN_PRE VIN 100R
+  NET: R_run_sw VIN_PRE VIN 0.05
+  NET: Cin1a VIN_AC VIN_PRE 2.2µF Rser=25m Lser=6nH
+  NET: Cin1b VIN_AC VIN_PRE 2.2µF Rser=25m Lser=6nH
+  NET: Cin1c VIN_AC VIN_PRE 2.2µF Rser=25m Lser=6nH
+  NET: Cin1d VIN_AC VIN_PRE 2.2µF Rser=25m Lser=6nH
+  NET: Rbias_ac VIN_AC 0 1Meg
+  NET: R_relay VIN_INT VIN_AC 0.1
+  NET: C_relay VIN_INT 0 2pF
+  NET: R_bleed VIN_INT 0 10Meg
+  NET: X§D_prot 0 0 VIN_INT BAV199 ;§pnba P1_A1)P2_K2)P3_COM
+
+=== 1b. v8 ASC->NET AC (REAL LOADS: 1M//115pF, 50R) rc=0 ===
+  v(out_100k) : 10k=69.96dB | BW=[3.29Hz, 0.10MHz] | 10M=-62.94dB | pk[100k-20M]=-3.24dB
+  v(out_1m)   : 10k=70.01dB | BW=[5.21Hz, 0.93MHz] | 10M=-27.09dB | pk[100k-20M]=-0.06dB
+  v(out_10m)  : 10k=52.37dB | BW=[3.29Hz, 13.08MHz] | 10M=-0.07dB | pk[100k-20M]=+0.16dB
+
+=== 2. v8 .cir NOISE (nV/rtHz, REAL LOADS) ===
+  OUT_100K (Rs= 0R): 1=3.135 | 10=1.339 | 100=1.230 | 1k=1.220 | 100k=1.219 | 1M=1.220 | 10M=1.238
+  OUT_1M   (Rs= 0R): 1=3.135 | 10=1.339 | 100=1.230 | 1k=1.220 | 100k=1.219 | 1M=1.219 | 10M=1.238
+  OUT_10M  (Rs= 0R): 1=5.100 | 10=1.438 | 100=1.241 | 1k=1.222 | 100k=1.220 | 1M=1.220 | 10M=1.239
+  OUT_100K (Rs=50R): 1=3.264 | 10=1.619 | 100=1.530 | 1k=1.523 | 100k=1.522 | 1M=1.522 | 10M=1.540
+  OUT_10M  (Rs=50R): 1=5.181 | 10=1.702 | 100=1.539 | 1k=1.524 | 100k=1.522 | 1M=1.522 | 10M=1.541
+
+=== 3. v8 +12V HOT-PLUG PRECHARGE SURGE (R_pre=100R, R_src=0.5R) ===
+  v_pk   = 1.021 V
+  i_pk   = 109.623 mA
+  v_1m   = 0.957 V
+  v_5m   = 0.756 V
+  v_10m  = 0.676 V

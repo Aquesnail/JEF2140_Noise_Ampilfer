@@ -1,0 +1,46 @@
+Command exited with code 0.
+
+Command output:
+=== POWER RAILS IN LNA_Test ===
+  +3.3V      ( 2 comps): ['U11', 'U23']
+  +5V        (10 comps): ['C56', 'C57', 'C59', 'C66', 'U10', 'U12', 'U13', 'U14', 'U15', 'U20']
+  +10V       (26 comps): ['D3', 'Q3', 'Q4', 'R11', 'R12', 'R14', 'R23', 'R25', 'R29', 'R3', 'R31', 'R41', 'R42', 'R53', 'R65']
+  +12V       ( 6 comps): ['BT3', 'R75', 'U11', 'U14', 'U18', 'U19']
+  3V_BIAS    (12 comps): ['C2', 'C23', 'C4', 'C8', 'C9', 'J3', 'R15', 'R32', 'R34', 'R35', 'R36', 'R5']
+  5V_BIAS    (15 comps): ['C27', 'C28', 'C29', 'C30', 'C31', 'C37', 'C50', 'C51', 'C54', 'C55', 'K4', 'R37', 'R38', 'R49', 'R62']
+  GND        (84 comps): ['BT2', 'BT6', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17', 'C18', 'C2', 'C22', 'C23', 'C25']
+/* USER CODE BEGIN Header */
+/**
+  ******************************************************************************
+  * @file           : main.c
+  * @brief          : Main program body
+  ******************************************************************************
+  * @attention
+  *
+  * Copyright (c) 2026 STMicroelectronics.
+  * All rights reserved.
+  *
+  * This software is licensed under terms that can be found in the LICENSE file
+  * in the root directory of this software component.
+  * If no LICENSE file comes with this software, it is provided AS-IS.
+  *
+  ******************************************************************************
+  */
+/* USER CODE END Header */
+/* Includes ------------------------------------------------------------------*/
+#include "main.h"
+#include "gpio.h"
+
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
+
+/* USER CODE END Includes */
+
+/* Private typedef -----------------------------------------------------------*/
+/* USER CODE BEGIN PTD */
+
+/* USER CODE END PTD */
+
+/* Private define ------------------------------------------------------------*/
+/* USER CODE BEGIN PD */
+

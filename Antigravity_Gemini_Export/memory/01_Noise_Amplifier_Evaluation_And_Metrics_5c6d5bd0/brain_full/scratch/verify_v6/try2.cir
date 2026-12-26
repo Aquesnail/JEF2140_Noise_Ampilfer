@@ -1,0 +1,188 @@
+* JFE2140 Composite Front-End (v6: Rd=1.5K, VG=0.88V) + 3-Branch Post-Stage (2x OPA1612 + 1x OPA843)
+V1 +10V 0 10V
+X§U2 N011 N013 N015 7V -3V JFEx140
+X§U3 N012 N014 N015 7V -3V JFEx140
+R6 7V VO1- 1.5K
+R7 7V VO1+ 1.5K
+X§U4 N015 N019 N017 BCM847DS
+R8 N019 N018 10R
+R9 N017 -3V 560R
+R10 7V N016 7.8K
+R11 N016 -3V 2.2K
+C3 N016 -3V 22uF
+R12 N013 VIN 10R
+V2 VIN 0 AC 1
+C5 VO1- 0 3pF
+C6 VO1+ 0 3pF
+X§U5 VO1+ VO1- 7V -3V OUT1 OPA161x
+C2 VO1- OUT1 6pF
+R1 N014 0 10R
+R2 OUT1 N014 390R
+C§1pF OUT1 N014 10pF
+X§U1 N016 N017 7V -3V N018 OPA161x
+C10 VO1+ OUT1 2pF
+X§U6 N025 N027 N029 7V -3V JFEx140
+X§U7 N026 N028 N029 7V -3V JFEx140
+R14 7V VO2- 1.5K
+R17 7V VO2+ 1.5K
+X§U11 N029 N033 N031 BCM847DS
+R18 N033 N032 10R
+R19 N031 -3V 560R
+R20 7V N030 7.8K
+R21 N030 -3V 2.2K
+C11 N030 -3V 22µF
+R22 N027 VIN 10R
+C12 VO2- 0 3pF
+C13 VO2+ 0 3pF
+X§U14 VO2+ VO2- 7V -3V OUT2 OPA161x
+C14 VO2- OUT2 6pF
+R23 N028 0 10R
+R24 OUT2 N028 390R
+C56 OUT2 N028 10pF
+X§U15 N030 N031 7V -3V N032 OPA161x
+C16 VO2+ OUT2 2pF
+JF1 VO1- N010 N011 MMBFJ309
+JF2 VO1+ N010 N012 MMBFJ309
+JF3 VO2- N024 N025 MMBFJ309
+JF4 VO2+ N024 N026 MMBFJ309
+R39 N010 -3V 3.92K
+C24 N010 -3V 15µF
+R40 7V N010 6.19K
+R3 N024 -3V 3.92K
+C1 N024 -3V 15µF
+R4 7V N024 6.19K
+V3 7V 0 7V
+V4 -3V 0 -3V
+.model NJF NJF
+.model PJF PJF
+* removed hardcoded user-specific standard.jft path (MMBFJ309 is defined inline)
+* .ac dec 100 10m 100Meg
+* .tran 0 100s 0 startup
+* .op
+* .op
+* .model RELAY SW(Ron=10m Roff=100Meg Vt=0.5)
+* .noise V(OUT5) V2 dec 100 0.1 100MEG
+* .ac dec 100 10m 100Meg
+* .tran 0 100s 0
+* .op
+* .ac dec 600 10m 100Meg
+* .save V(VIN) V(VGND) V(OUT1) V(OUT2) V(OUT3)
+* .options solver=norm numdgt=15
+* .meas AC gain_1k FIND mag(V(OUT3)/V(VIN,VGND)) AT=1k
+* .meas AC gain_10meg FIND mag(V(OUT3)/V(VIN,VGND)) AT=10Meg
+* .savebias 3V_VGND_JFET_FILTER_BJT.txt internal time = 50s
+.model MMBFJ309 NJF(Beta=4.682m Betatce=-0.5 Rd=1 Rs=1 Lambda=14.5m Vto=-2.075
++ Vtotc=-2.5m Is=193.9f Isr=1.881p N=1 Nr=2 Xti=3 Alpha=7.533u
++ Vk=74.1 Cgd=6.2p M=0.3622 Pb=0.5 Fc=0.5 Cgs=6.2p Kf=3.19e-18 Af=1)
+* PULSE(0 10 5ms 1ms 1ms 100 1000)
+* .options method=gear
+* .tran 0 2ms 0
+* PULSE(0 0.001 10us 1ns 1ns 50us 100us)
+* .nodeset V(VGND)=3 V(VGND_5V)=5\n.nodeset V(OUT3)=5 V(N001)=5\n.nodeset V(OUT4)=5 V(N003)=5 V(N002)=5
+* .noise V(OUT4) V2 dec 100 1 100Meg
+* 偏置电流有点大，这里R48,R53一定一定一定要比较严格的匹配，要不然中点误差会很大
+* 这里用普通铝电解就够了,记得加陶瓷，铝电解ESL大且电解液中电荷移动有时间
+* 为了降低两路之间失配的影响，都进行了隔直处理
+.lib BCM847.lib
+.lib jfex140.lib
+.lib OPA161x.LIB
+.lib OPA843_LT2410.lib
+* ============================================================================
+* NEW 3-BRANCH POST-STAGE (v6: Rd=1.5K, VG=0.88V, B2 2x OPA1612, B3 Buffered)
+* Post-stage ICs: 2x OPA1612 (U_B1+U_BUF, U_B2a+U_B2b) + 1x OPA843 (U_B3)
+* ============================================================================
+
+* --- Dual-Channel AC-Coupled Summing/Averaging Bus (VSUM = 0.5*(OUT1+OUT2) = 40*VIN) ---
+Csum1 OUT1 OUT1_AC 220uF Lser=20nH
+Csum1c OUT1 OUT1_AC 100nF Lser=1nH
+Rsum1 OUT1_AC VSUM 220R
+
+Csum2 OUT2 OUT2_AC 220uF Lser=20nH
+Csum2c OUT2 OUT2_AC 100nF Lser=1nH
+Rsum2 OUT2_AC VSUM 220R
+
+Rsum_gnd VSUM 0 10K
+
+* --- Branch 1: OPA1612 #1A, 80 V/V (Total ~3200 V/V = 70.0 dB) + RC LPF (100 kHz) ---
+X§U_B1 VSUM B1_FB 7V -3V B1_AMP OPA161x
+Rf_B1 B1_AMP B1_FB 7.9K
+Rg_B1 B1_FB B1_CG 100R
+Cg_B1 B1_CG 0 470uF Rser=0.004 Lser=25nH
+Cg_B1c B1_CG 0 100nF Lser=1nH
+Rlp_B1 B1_AMP OUT_100K 160R
+Clp_B1 OUT_100K 0 10nF
+
+* --- Branch 2: OPA1612 #2A + #2B Cascade, 10x * 8x = 80 V/V (Total 70.0 dB) + 1 MHz LPF ---
+X§U_B2a VSUM B2a_FB 7V -3V B2a_OUT OPA161x
+Rf_B2a B2a_OUT B2a_FB 900R
+Rg_B2a B2a_FB B2a_CG 100R
+Cg_B2a B2a_CG 0 470uF Rser=0.004 Lser=25nH
+Cg_B2ac B2a_CG 0 100nF Lser=1nH
+
+X§U_B2b B2a_OUT B2b_FB 7V -3V B2b_OUT OPA161x
+Rf_B2b B2b_OUT B2b_FB 700R
+Rg_B2b B2b_FB B2b_CG 100R
+Cg_B2b B2b_CG 0 470uF Rser=0.004 Lser=25nH
+Cg_B2bc B2b_CG 0 100nF Lser=1nH
+
+Rlp_B2 B2b_OUT OUT_1M 160R
+Clp_B2 OUT_1M 0 1nF
+
+* --- Branch 3: OPA1612 #1B Unity-Gain Buffer (isolates VSUM) + OPA843 21 V/V (Wideband) ---
+X§U_BUF VSUM BUF_OUT 7V -3V BUF_OUT OPA161x
+X§U_B3 BUF_OUT B3_FB 7V -3V OUT_10M OPA843
+Rf_B3 OUT_10M B3_FB 2K
+Rg_B3 B3_FB B3_CG 100R
+Cg_B3 B3_CG 0 470uF Rser=0.004 Lser=25nH
+Cg_B3c B3_CG 0 100nF Lser=1nH
+
+.options solver=alt noopiter srcsteps=0 gmin=1e-10
+.loadbias 3V_VGND_JFET_FILTER_BJT.txt
+.op
+.savebias v6_from_cir.txt internal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.end

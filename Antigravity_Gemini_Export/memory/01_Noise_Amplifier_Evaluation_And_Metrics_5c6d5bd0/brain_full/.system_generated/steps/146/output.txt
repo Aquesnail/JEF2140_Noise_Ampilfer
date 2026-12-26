@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+=== .asy in Simulation/models (main) ===
+BAV199.asy
+BC847.asy
+BCM847DS.asy
+JFE150.asy
+JFEx140.asy
+OPA161x.asy
+OPA2822.asy
+OPA843.asy
+OPA855.asy
+OPAx202.asy
+OPAx211A.asy
+TPH2501_simplify.asy
+=== .asc in Simulation/No_Virtual_GND per branch ===
+[backup/pre-reorg-20261219]: 
+[sim/v1-supply-change]: Simulation/No_Virtual_GND/3V_VGND__JFET_CASCODE_BJT.asc
+[sim/v2-no-out4]: Simulation/No_Virtual_GND/3V_VGND__JFET_CASCODE_BJT.asc
+[sim/v3-low-id-high-rd]: Simulation/No_Virtual_GND/3V_VGND__JFET_CASCODE_BJT.asc, Simulation/No_Virtual_GND/Draft1.asc
+[sim/v4-psrr-measure]: Simulation/No_Virtual_GND/3V_VGND__JFET_CASCODE_BJT.asc, Simulation/No_Virtual_GND/Draft1.asc
+[sim/v5-3branch]: 
+[main]: 
+=== Original 新方案 folder files (in backup) ===
+"Simulation/No_Virtual_GND/\346\226\260\346\226\271\346\241\210_\344\270\211\350\267\257\345\210\206\347\272\247\345\220\216\347\272\247_100k_1M_10M/New_3Branch_100k_1M_10M.cir"
+"Simulation/No_Virtual_GND/\346\226\260\346\226\271\346\241\210_\344\270\211\350\267\257\345\210\206\347\272\247\345\220\216\347\272\247_100k_1M_10M/New_3Branch_with_7V_RC_Filter.cir"

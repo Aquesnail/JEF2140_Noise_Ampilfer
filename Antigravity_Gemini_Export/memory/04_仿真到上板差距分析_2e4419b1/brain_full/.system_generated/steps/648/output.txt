@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+SW101 : [('1', 'unconnected-(SW101-Pad1)'), ('1', 'unconnected-(SW101-Pad1)'), ('2', 'unconnected-(SW101-Pad2)'), ('2', 'unconnected-(SW101-Pad2)')]
+R104  : [('1', 'GND'), ('2', 'GND')]
+SW601 : [('1', 'unconnected-(SW601-Pad1)'), ('1', 'unconnected-(SW601-Pad1)'), ('2', 'unconnected-(SW601-Pad2)'), ('2', 'unconnected-(SW601-Pad2)')]
+R602  : [('1', '+3V3'), ('2', 'GND')]
+D601  : [('1', 'GND'), ('2', 'Net-(D601-A)')]
+R603  : [('1', '/05_MCU_Control/LED_STAT'), ('2', 'Net-(D601-A)')]

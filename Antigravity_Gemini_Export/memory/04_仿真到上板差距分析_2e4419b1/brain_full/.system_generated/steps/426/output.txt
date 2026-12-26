@@ -1,0 +1,29 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1486, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1462, in main
+    build_power(),
+    ~~~~~~~~~~~^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1318, in build_power
+    add_ldo_block(218.44, 15.24, "+6.0V_FE (TPS7A4901 C16430) -> +6V_FE_FILT",
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  "lna_v13_parts:TPS7A4901DGNR", "U501", LC_TPS7A49, "+2S_SW", "6V_FE", "6V_FE_FILT",
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  "40.2K 1%", "10K 1%", False,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  {"cnr": "C505", "cin": "C506", "cout": "C507", "r1": "R501", "r2": "R502", "cff": "C508", "fb": "FB501", "bk": "51"})
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 1279, in add_ldo_block
+    ul = sh.add(lib_id, uref, lib_id.split(":")[1], bx + 48.26, by + 35.56,
+                footprint=FP_HVSSOP8, lcsc=lcsc, ref_offset=(0, -13.97), val_offset=(0, -11.43))
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 318, in add
+    _, _, dprops = LIBS.get(lib_id)
+                   ~~~~~~~~^^^^^^^^
+  File "C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py", line 137, in get
+    raw = copy.deepcopy(syms[sym_name])
+                        ~~~~^^^^^^^^^^
+KeyError: 'TPS7A4901DGNR'

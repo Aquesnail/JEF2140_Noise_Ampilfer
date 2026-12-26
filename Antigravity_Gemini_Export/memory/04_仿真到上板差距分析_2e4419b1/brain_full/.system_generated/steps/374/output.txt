@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+- MMBFJ309LT1G
+    Value: MMBFJ309LT1G
+    Footprint: lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR
+    LCSC: C58012
+    Manufacturer: onsemi(安森美)
+    Description: MMBFJ309LT1G
+    Datasheet: https://www.lcsc.com/datasheet/lcsc_datasheet_1810301520_onsemi-MMBFJ309LT1G_C58012.pdf
+- MMBFJ309LT1G_1_1
+- 3313J-1-201E
+    Value: 3313J-1-201E
+    Footprint: lcsc_footprints:C124619_RES-ADJ-SMD_3313J-1
+    LCSC: C124619
+    Manufacturer: BOURNS
+    Description: 3313J-1-201E
+    Datasheet: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOURNS-3313J-1-201E_C124619.pdf
+- 3313J-1-201E_1_1
+- 116B
+    Value: 116B
+    Footprint: lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL
+    LCSC: C53330308
+    Manufacturer: Lingyang Micro(凌扬微)
+    Description: 116B
+- 116B_1_1
+- IP2326
+    Value: IP2326
+    Footprint: lcsc_footprints:C2832094_VQFN-24_L4_0-W4_0-P0_50-BL-EP2_5
+    LCSC: C2832094
+    Manufacturer: INJOINIC(英集芯)
+    Description: IP2326
+    Datasheet: https://www.lcsc.com/datasheet/lcsc_datasheet_2304062030_INJOINIC-IP2326_C2832094.pdf
+- IP2326_1_1
+- HY2213-BB3A
+    Value: HY2213-BB3A
+    Footprint: lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0_95-LS2_8-BR
+    LCSC: C113632
+    Manufacturer: HYCON(宏康)
+    Description: HY2213-BB3A
+    Datasheet: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_HYCON-Tech-HY2213-BB3A_C113632.pdf
+- HY2213-BB3A_1_1
+- HR73L33V
+    Value: HR73L33V
+    Footprint: lcsc_footprints:C54560861_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR
+    LCSC: C54560861
+    Manufacturer: R+O(宏嘉诚)
+    Description: HR73L33V
+- HR73L33V_1_1
+- HR73L50V
+    Value: HR73L50V
+    Footprint: lcsc_footprints:C54560862_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR
+    LCSC: C54560862
+    Manufacturer: R+O(宏嘉诚)
+    Description: HR73L50V
+- HR73L50V_1_1
+- LBAV199LT1G
+    Value: LBAV199LT1G
+    Footprint: lcsc_footprints:C12740_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR
+    LCSC: C12740
+    Manufacturer: LRC(乐山无线电)
+    Description: LBAV199LT1G
+    Datasheet: https://www.lcsc.com/datasheet/lcsc_datasheet_1811021215_LRC-LBAV199LT1G_C12740.pdf
+- LBAV199LT1G_1_1

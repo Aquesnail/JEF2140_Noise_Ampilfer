@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+sim/v7-real-loads
+  File "<string>", line 9
+    print(f'  {c.attrib[" ref\]:<6}
+                        ^
+SyntaxError: unterminated string literal (detected at line 9)

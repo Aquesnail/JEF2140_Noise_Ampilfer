@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+
+SYMATTR Value 22µF
+SYMATTR Value 22µF
+SYMATTR Value 15µF
+SYMATTR Value 15µF
+SYMATTR Value 220µF
+SYMATTR Value 220µF
+SYMATTR Value 470µF
+SYMATTR Value 470µF
+SYMATTR Value 470µF
+SYMATTR Value 470µF
+SYMATTR Value 2.2µF
+SYMATTR Value 2.2µF
+SYMATTR Value 22µF
+SYMATTR Value 1.2µH
+SYMATTR Value 22µF
+SYMATTR Value 1.2µH
+SYMATTR Value 22µF
+
+

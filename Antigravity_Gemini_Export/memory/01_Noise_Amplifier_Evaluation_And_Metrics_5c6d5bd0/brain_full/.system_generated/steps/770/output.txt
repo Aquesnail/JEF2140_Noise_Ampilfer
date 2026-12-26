@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+## main...origin/main
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+---REMOTE REFS---
+0d86696cb77024cda5b0bff710f7ab9598ad784e	refs/heads/backup/pre-reorg-20261219
+8849169ca13b58e40257bdf045d5cf2d08ca27aa	refs/heads/main
+044b6e8c2d774776d4787a7a249a56ae8e541e07	refs/heads/sim/v1-supply-change
+aa785ca781f5bc405ac56397aaf67948b5644b07	refs/heads/sim/v2-no-out4
+612a6a132a8364d54808c6777a12b71d509005b4	refs/heads/sim/v3-low-id-high-rd
+25f4147a41a98464126a6b6b0cb4eeb906004fe2	refs/heads/sim/v4-psrr-measure
+6994d317ae8b2cc4b24b14365099beddab138b4d	refs/heads/sim/v5-3branch
+586c8270a3fed700afa6035772f811aacac98d62	refs/heads/sim/v6-rd1k5-opa1612buf
+7d79eca23fcb7e6507f69a1ac192f17f6f2c6151	refs/heads/sim/v7-real-loads
+71d9106926ce65c3310057439f715092971ccfa8	refs/heads/sim/v8-input-ac-coupling
+8849169ca13b58e40257bdf045d5cf2d08ca27aa	refs/heads/sim/v9-signoff
+0d86696cb77024cda5b0bff710f7ab9598ad784e	refs/tags/backup-pre-reorg-20261219
+0d4ca2e137f89ca02521b2a020cf4aeecf0c826e	refs/tags/sim-v8-baseline
+71d9106926ce65c3310057439f715092971ccfa8	refs/tags/sim-v8-baseline^{}
+282badf3d72db0cb754a0ebae89431c3ebac7700	refs/tags/sim-v9-signoff
+8849169ca13b58e40257bdf045d5cf2d08ca27aa	refs/tags/sim-v9-signoff^{}

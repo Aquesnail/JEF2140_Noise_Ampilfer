@@ -1,0 +1,26 @@
+Duration: 14s
+Command exited with code 0.
+
+Command output:
+Wrote pm6_pm5_bias_named.txt: kept 933/953 nodes
+Verify New_3Branch_100k_1M_10M.cir: rc=0 ok=True
+   out1_1k: mag(V(OUT1))=(32.0408958869dB,0°) at 1000
+   vsum_1k: mag(V(VSUM))=(31.9458512254dB,0°) at 1000
+   out_100k_1k: mag(V(OUT_100K))=(70.00157277dB,0°) at 1000
+   out_100k_100k: mag(V(OUT_100K))=(67.1564591455dB,0°) at 100000
+   out_1m_1k: mag(V(OUT_1M))=(69.999514021dB,0°) at 1000
+   out_10m_1k: mag(V(OUT_10M))=(52.3623702476dB,0°) at 1000
+Verify New_3Branch_Noise_Breakdown.cir: rc=0 ok=True
+Verify New_3Branch_with_7V_RC_Filter.cir: rc=0 ok=True
+   psrr_100k_100: mag(V(OUT_100K))=(-58.2312071958dB,0°) at 100
+   psrr_100k_1k: mag(V(OUT_100K))=(-43.6351074207dB,0°) at 1000
+   psrr_100k_10k: mag(V(OUT_100K))=(-27.7415335368dB,0°) at 10000
+   psrr_100k_100k: mag(V(OUT_100K))=(-18.9896836971dB,0°) at 100000
+   psrr_100k_1m: mag(V(OUT_100K))=(-47.0303603902dB,0°) at 1000000
+   psrr_100k_10m: mag(V(OUT_100K))=(-94.1754032981dB,0°) at 10000000
+   psrr_10m_100: mag(V(OUT_10M))=(-75.8707100954dB,0°) at 100
+   psrr_10m_1k: mag(V(OUT_10M))=(-61.2743099432dB,0°) at 1000
+   psrr_10m_10k: mag(V(OUT_10M))=(-45.3473019175dB,0°) at 10000
+   psrr_10m_100k: mag(V(OUT_10M))=(-33.7836670301dB,0°) at 100000
+   psrr_10m_1m: mag(V(OUT_10M))=(-32.8164420891dB,0°) at 1000000
+   psrr_10m_10m: mag(V(OUT_10M))=(-42.5999364396dB,0°) at 10000000

@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+
+IgnoreCase LineNumber Line                                                                                             
+---------- ---------- ----                                                                                             
+      True        250 SYMATTR InstName C2                                                                              
+      True        259 SYMATTR InstName C55                                                                             
+      True        307 SYMATTR InstName C14                                                                             
+      True        316 SYMATTR InstName C56                                                                             
+      True        336 SYMATTR InstName C24                                                                             
+      True        363 TEXT -968 -392 Left 2 !.model S1M D(Is=90p Rs=40m N=1.4 Cjo=30p TT=5u)                           
+      True        364 TEXT 496 16 Left 2 ;=== Simulation Directives (v12: ±6.0V FE + ±5.0V Post, 2x2.2uF, Rbias=220K...
+      True        366 TEXT 496 96 Left 2 !.loadbias pm6_pm5_bias_named.txt                                             
+      True        373 TEXT -240 624 Left 2 ;C2(3.9pF): 密勒补偿(v11: 移除C10后重调，与C55=10pF协同，Tian PM=48.99deg)\n画板须保留NP0/C0...
+      True        375 TEXT -240 1792 Left 2 ;C14(3.9pF): 通道2密勒补偿(v11: 移除C16后重调，同C2/C55)                                
+      True        447 SYMATTR InstName R_in_b1                                                                         
+      True        509 SYMATTR InstName R_in_b2                                                                         
+      True        605 TEXT 1280 1264 Left 2 ;--- Branch 3: OUT_10M (Independent OPA1611 U_BUF -> OPA843 21x, 50R Out...
+      True        612 SYMATTR InstName R_in_buf                                                                        
+      True        628 SYMBOL OPA843 2112 1488 R0                                                                       
+      True        670 SYMATTR InstName Rser_10M                                                                        
+      True        674 TEXT -2928 928 Left 2 ;=== Input DC-Blocking (2x 2.2uF CL23B 63V) + 2.2R + S1M + 4.7R + BAV199...
+      True        708 SYMATTR InstName Cin1a                                                                           
+      True        716 SYMATTR InstName Cin1b                                                                           
+      True        742 SYMATTR Value S1M                                                                                
+      True        746 SYMATTR Value S1M                                                                                
+      True        750 SYMATTR InstName Rbias_ac                                                                        
+      True        763 SYMATTR InstName R_iso_in                                                                        
+      True        780 SYMBOL BAV199 -1616 1216 R0                                                                      
+      True        836 SYMATTR InstName Rload_10M                                                                       
+
+

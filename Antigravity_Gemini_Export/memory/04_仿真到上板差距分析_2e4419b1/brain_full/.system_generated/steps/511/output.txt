@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+Patched gen_lna_v13_sch.py cleanly!
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\LNA_v13.kicad_sch (0 symbols, 10 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\01_Input_Protect.kicad_sch (27 symbols, 65 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\02_FE_Channel.kicad_sch (40 symbols, 95 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\03_Post_3Branch.kicad_sch (77 symbols, 168 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\04_Power_4Rail.kicad_sch (111 symbols, 184 wires)
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Hardware\LNA_v13\05_MCU_Control.kicad_sch (37 symbols, 58 wires)
+Duplicate (path, ref, unit): []
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new3_02_FE_Channel.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new3_03_Post_3Branch.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new3_04_Power_4Rail.pdf'.
+Done.
+Plotted to 'C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\new3_05_MCU_Control.pdf'.
+Done.

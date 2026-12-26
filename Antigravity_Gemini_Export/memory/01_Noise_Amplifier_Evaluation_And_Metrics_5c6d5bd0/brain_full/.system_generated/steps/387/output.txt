@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+Updated New_3Branch_100k_1M_10M.cir
+Updated New_3Branch_with_7V_RC_Filter.cir
+Updated New_3Branch_Noise_Breakdown.cir
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\New_3Branch_100k_1M_10M.asc (661 lines, utf-16-le)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\v6_asc_preview_poststage.png (1543x1285)

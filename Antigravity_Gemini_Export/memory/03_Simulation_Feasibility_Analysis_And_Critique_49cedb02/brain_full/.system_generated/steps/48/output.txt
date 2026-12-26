@@ -1,0 +1,223 @@
+Command exited with code 0.
+
+Command output:
+== lna_test.xml : 218 comps
+BT1	Battery_Cell	Battery_Cell	/Power/
+BT2	Battery_Cell	Battery_Cell	/Power/
+BT3	Battery_Cell	Battery_Cell	/Power/
+BT4	Battery_Cell	Battery_Cell	/Power/
+BT5	Battery_Cell	Battery_Cell	/Power/
+BT6	Battery_Cell	Battery_Cell	/Power/
+C10	10uF	C	/Composite_AMP/
+C11	10uF	C	/Composite_AMP/
+C12	10uF	C	/Composite_AMP/
+C13	10uF	C	/Composite_AMP/
+C14	10uF	C	/Composite_AMP1/
+C15	10uF	C	/Composite_AMP1/
+C16	10uF	C	/Composite_AMP1/
+C17	10uF	C	/Composite_AMP1/
+C18	10uF	C	/Composite_AMP1/
+C19	0pF	C	/Composite_AMP1/
+C2	10nF	C	/Bias/
+C20	6pF	C	/Composite_AMP1/
+C21	0pF	C	/Composite_AMP1/
+C22	470uF	C_Polarized_US	/Bias/
+C23	10uF	C	/Bias/
+C24	1uF	C	/Bias/
+C25	470uF	C_Polarized_US	/Bias/
+C26	1uF	C	/Bias/
+C27	10uF	C	/Bias/
+C28	10nF	C	/Bias/
+C29	100nF	C	/Bias/
+C3	10uF	C	/Composite_AMP/
+C30	4.7uF	C	/Bias/
+C31	10uF	C	/GainNet/
+C32	100nF C0G	C	/Composite_AMP/
+C34	100nF C0G	C	/Composite_AMP1/
+C35	4.7uF	C	/Power/
+C36	4.7uF	C	/Power/
+C37	4.7uF	C	/Bias/
+C38	4.7uF	C	/Power/
+C39	4.7uF	C	/Power/
+C4	100nF	C	/Bias/
+C40	0pF	C	/GainNet/
+C41	470uF	C_US	/Composite_AMP/
+C42	1.5pF	C	/GainNet/
+C43	470uF	C_US	/Composite_AMP1/
+C44	100nF C0G	C	/Composite_AMP/
+C45	100nF C0G	C	/Composite_AMP1/
+C46	470uF	C_US	/GainNet/
+C47	100nF C0G	C	/GainNet/
+C48	120pF	C	/Sallen-Key_Filter/
+C49	1200pF	C	/Sallen-Key_Filter/
+C5	6pF	C	/Composite_AMP/
+C50	100pF	C	/Sallen-Key_Filter/
+C51	1000pF	C	/Sallen-Key_Filter/
+C52	150pF	C	/Sallen-Key_Filter/
+C53	1500pF	C	/Sallen-Key_Filter/
+C54	22pF	C	/Sallen-Key_Filter/
+C55	220F	C	/Sallen-Key_Filter/
+C56	1uF	C	/relay_2-3/
+C57	1uF	C	/relay_2-4/
+C58	220uF	C_Polarized_US	/IN2_LowFreq/
+C59	1uF	C	/relay_2-5/
+C6	0pF	C	/Composite_AMP/
+C60	39n	C	/IN1_HighFreq/
+C61	220uF	C_Polarized_US	/IN1_HighFreq/
+C62	47uF	C	/IN2_LowFreq/
+C63	100nF	C	/Power/
+C64	1uF	C	/Power/
+C65	1uF	C	/Power/
+C66	1uF	C	/GainNet/relay_2-4/
+C67	1uF	C	/Power/
+C68	100nF	C	/Power/
+C69	10uF	C	/Power/
+C7	0pF	C	/Composite_AMP/
+C70	10uF	C	/Power/
+C71	10uF	C	/Power/
+C72	10uF	C	/Power/
+C73	100nF	C	/Power/
+C74	1uF	C	/Power/
+C75	22uF	C	/Power/
+C76	22uF	C	/Power/
+C77	22uF	C	/Power/
+C8	4.7uF	C	/Bias/
+C9	4.7uF	C	/Bias/
+D1	BAV199DW	BAV199DW	/IN2_LowFreq/
+D2	BAV199DW	BAV199DW	/IN2_LowFreq/
+D3	BAV199DW	BAV199DW	/Direct/
+D4	BAV199DW	BAV199DW	/IN1_HighFreq/
+D6	LED	LED	/Power/
+J1	Conn_Coaxial	Conn_Coaxial	/IN2_LowFreq/
+J2	Conn_Coaxial	Conn_Coaxial	/IN1_HighFreq/
+J3	Conn_Coaxial	Conn_Coaxial	/Direct/
+J4	Conn_Coaxial	Conn_Coaxial	/
+J5	Conn_Coaxial	Conn_Coaxial	/
+K3	G6KU-2	G6K-2	/relay_2-3/
+K4	G6KU-2	G6K-2	/GainNet/relay_2-4/
+K5	G6KU-2	G6K-2	/relay_2-4/
+K6	G6KU-2	G6K-2	/relay_2-5/
+L1	3.3uH	L	/Power/
+Q1	BC847BS	BC847BS	/Composite_AMP/
+Q10	MMBFJ309	NJFET	/Composite_AMP1/
+Q11	BC847	BC847	/Composite_AMP1/
+Q12	MMBFJ309	NJFET	/Composite_AMP1/
+Q13	AO3400A	AO3400A	/Power/
+Q2	BC847BS	BC847BS	/Composite_AMP1/
+Q3	JFE2140D	JFE2140D	/Composite_AMP/
+Q4	JFE2140D	JFE2140D	/Composite_AMP1/
+Q5	AO3400A	AO3400A	/Power/
+Q6	MMBFJ309	NJFET	/Composite_AMP/
+Q7	BC847	BC847	/Composite_AMP/
+Q8	MMBFJ309	NJFET	/Composite_AMP/
+Q9	AO3400A	AO3400A	/Power/
+R1	100R	R_US	/Power/
+R10	2.2K L	R_US	/Composite_AMP/
+R11	6.5K L	R_US	/Composite_AMP/
+R12	820R MELF	R_US	/Composite_AMP/
+R13	220R MELF	R_US	/Composite_AMP/
+R14	820R MELF	R_US	/Composite_AMP/
+R15	10R MELF	R_US	/Composite_AMP/
+R16	390R MELF	R_US	/Composite_AMP/
+R17	390R MELF	R_US	/Composite_AMP/
+R18	390R MELF	R_US	/Composite_AMP1/
+R19	220R MELF	R_US	/Composite_AMP/
+R2	100R	R_US	/Power/
+R20	10R MELF	R_US	/Composite_AMP/
+R21	2K	R_US	/Bias/
+R22	3.5K L	R_US	/Composite_AMP/
+R23	7.8K L	R_US	/Composite_AMP1/
+R24	2.2K L	R_US	/Composite_AMP1/
+R25	6.5K L	R_US	/Composite_AMP1/
+R26	3.5K L	R_US	/Composite_AMP1/
+R27	10R MELF	R_US	/IN1_HighFreq/
+R28	10R MELF	R_US	/Composite_AMP1/
+R29	820R MELF	R_US	/Composite_AMP1/
+R3	7K L	R_US	/Bias/
+R30	220R MELF	R_US	/Composite_AMP1/
+R31	820R MELF	R_US	/Composite_AMP1/
+R32	10R MELF	R_US	/Composite_AMP1/
+R33	390R MELF	R_US	/Composite_AMP1/
+R34	2.5K	R_US	/IN2_LowFreq/
+R35	10Meg THT	R_US	/IN1_HighFreq/
+R36	10R MELF	R_US	/Bias/
+R37	100R	R_US	/Bias/
+R38	10R MELF	R_US	/Bias/
+R39	10R MELF	R_US	/IN2_LowFreq/
+R4	3K L	R_US	/Bias/
+R40	220R MELF	R_US	/Composite_AMP1/
+R41	30R L	R_US	/Composite_AMP/
+R42	30R L	R_US	/Composite_AMP1/
+R43	470R MELF	R_US	/Composite_AMP/
+R44	2.2K	R_US	/GainNet/
+R45	3313J-1-102E	3313J-1-201E	/GainNet/
+R46	120K	R_US	/Power/
+R47	9.1K	R_US	/GainNet/
+R48	3313J-1-102E	3313J-1-201E	/GainNet/
+R49	3313J-1-201E	3313J-1-201E	/GainNet/
+R5	100R	R_US	/Bias/
+R50	220R	R_US	/GainNet/
+R51	220R	R_US	/GainNet/
+R52	470R MELF	R_US	/Composite_AMP1/
+R53	10R	R_US	/IN1_HighFreq/
+R54	1.68K	R_US	/Sallen-Key_Filter/
+R55	1.68K	R_US	/Sallen-Key_Filter/
+R56	1.24K	R_US	/Sallen-Key_Filter/
+R57	1.24K	R_US	/Sallen-Key_Filter/
+R58	4.02K	R_US	/Sallen-Key_Filter/
+R59	4.02K	R_US	/Sallen-Key_Filter/
+R6	2K	R_US	/Bias/
+R60	2.15K	R_US	/Sallen-Key_Filter/
+R61	2.15K	R_US	/Sallen-Key_Filter/
+R62	470R MELF	R_US	/GainNet/
+R63	10R	R_US	/IN1_HighFreq/
+R64	100R	R_US	/IN2_LowFreq/
+R65	100R	R_US	/IN2_LowFreq/
+R66	10R	R_US	/IN2_LowFreq/
+R67	10R	R_US	/IN2_LowFreq/
+R68	300R	R_US	/Bias/
+R69	300R	R_US	/Bias/
+R7	5K L	R_US	/Bias/
+R70	50mR	R	/Power/
+R71	50mR	R	/Power/
+R72	50K 0.1%	R_US	/Power/
+R73	750K	R_US	/Power/
+R74	10R	R_US	/Power/
+R75	5mR	R_Shunt	/Power/
+R76	24.9K	R_US	/Power/
+R77	1K	R_US	/Power/
+R78	91K	R_US	/Power/
+R79	10R	R_US	/Power/
+R8	5K L	R_US	/Bias/
+R80	100R	R_US	/Power/
+R81	1K	R_US	/Power/
+R82	0.5R	R_US	/Power/
+R83	100R	R_US	/Power/
+R84	100R	R_US	/Power/
+R85	100R	R_US	/Power/
+R9	7.8K L	R_US	/Composite_AMP/
+TP1_Gain1	TestPoint	TestPoint	/GainNet/
+TP1_Gain2	TestPoint	TestPoint	/GainNet/
+U1	NE5532	NE5532	/Bias/
+U10	116B	116B	/relay_2-3/
+U11	HR73L33V	HR73L33V	/Power/
+U12	116B	116B	/relay_2-4/
+U13	116B	116B	/relay_2-5/
+U14	HR73L50V	HR73L50V	/Power/
+U15	INA226	INA226	/Power/
+U16	IP2326	IP2326	/Power/
+U17	HY2213-BB3A	HY2213-BB3A	/Power/
+U18	LT3042xMSE	LT3042xMSE	/Power/
+U19	LT3042xMSE	LT3042xMSE	/Power/
+U2	OPA1612AxD	OPA1612AxD	/Composite_AMP/
+U20	116B	116B	/GainNet/relay_2-4/
+U21	HY2213-BB3A	HY2213-BB3A	/Power/
+U22	HY2213-BB3A	HY2213-BB3A	/Power/
+U23	STM32G071C8Ux_Software	STM32G071C8Ux_Software	/MCU/
+U3	OPA1612AxD	OPA1612AxD	/Composite_AMP1/
+U4	OPA1612AxD	OPA1612AxD	/Bias/
+U5	OPA843xD	OPA843xD	/GainNet/
+U7	OPA843xD	OPA843xD	/GainNet/
+U8	OPA1612AxD	OPA1612AxD	/Sallen-Key_Filter/
+U9	OPA1612AxD	OPA1612AxD	/Sallen-Key_Filter/
+

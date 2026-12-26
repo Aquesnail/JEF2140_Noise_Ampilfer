@@ -1,0 +1,59 @@
+The search for ""TPS7A3001" DGN MSOP-8 pin configuration Vref datasheet TI" returned the following summary:
+The pin configuration and reference voltage specifications for the Texas Instruments **TPS7A3001** (Negative, High-Voltage, Ultralow-Noise LDO Regulator) in the **DGN (MSOP-8 PowerPAD™)** package are detailed below[1][2]:
+
+### 1. Pin Configuration (DGN Package - Top View)
+The MSOP-8 PowerPAD package has an exposed thermal pad on the bottom. The standard pinout is arranged as follows:
+
+```text
+       (Top View)
+       ----------
+  OUT | 1    8 | IN
+   FB | 2    7 | DNC
+   NC | 3    6 | NR/SS
+  GND | 4    5 | EN
+       ----------
+     (Exposed Pad 
+      on Bottom)
+```
+
+### 2. Pin Descriptions
+
+| Pin No. | Pin Name | I/O | Description |
+| :--- | :--- | :--- | :--- |
+| **1** | **OUT** | O | Regulated negative output voltage[3]. Bypass with a ceramic capacitor ($\ge 2.2\,\mu\text{F}$) to GND[1]. |
+| **2** | **FB** | I | Feedback pin. Connects to an external resistor divider network to set the adjustable output voltage[2][4]. |
+| **3** | **NC** | — | Not internally connected. Can be left open or tied to GND[2]. |
+| **4** | **GND** | — | Ground[2]. |
+| **5** | **EN** | I | Enable pin (CMOS logic-level compatible). Pull high/low relative to thresholds to turn the regulator on or off. Can be tied to IN if unused[1][2]. |
+| **6** | **NR/SS** | — | Noise Reduction / Soft-Start pin. Connect an external capacitor here to filter internal bandgap noise and program the soft-start time[2]. |
+| **7** | **DNC** | — | **Do Not Connect.** Do not route this pin to any electrical net, including GND or IN[2]. |
+| **8** | **IN** | I | Input supply rail (negative voltage, up to $-36\,\text{V}$)[1][2]. |
+| **Pad** | **PowerPAD** | — | Exposed thermal pad on the bottom. Should be soldered to a copper ground plane on the PCB for optimal thermal performance. Electrically connected to GND or left floating (check specific board layout guidelines). |
+
+---
+
+### 3. Reference Voltage ($V_{\text{ref}}$ / $V_{\text{FB}}$)
+
+* **Nominal Feedback Reference Voltage ($V_{\text{FB}}$):** **$-1.18\,\text{V}$** (typical)[5]
+* **Output Voltage Range:** Adjustable from **$-1.18\,\text{V}$ to $-33\,\text{V}$**[6]
+
+#### Setting the Output Voltage:
+Because the TPS7A3001 is an adjustable regulator, the output voltage ($V_{\text{OUT}}$) is set using two external resistors ($R_1$ connected from `OUT` to `FB`, and $R_2$ connected from `FB` to `GND`) based on the following formula[4][7]:
+
+$$V_{\text{OUT}} = V_{\text{FB}} \times \left(1 + \frac{R_1}{R_2}\right)$$ 
+
+*(Or rearranged to solve for $R_1$)*:
+$$R_1 = R_2 \times \left(\frac{V_{\text{OUT}}}{V_{\text{FB}}} - 1\right)$$
+
+* **Design Note:** To ensure loop stability under no-load conditions, the resistor divider network ($R_1 + R_2$) must draw a quiescent current equal to or greater than **$5\,\mu\text{A}$** from the output[4].
+
+Sources:
+[1] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgA7GHMgzkI3fXfMAjSgXrAu5YkjSu00K5qPcdzaArdRPqIUb9ceNCpN2Uec6JrGQwBBOjTRj8K--BMPaBzpPwKinI-AP4wxDBlJtgGTekpzJRc8VjQlkCgYv2JCc=)
+[2] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK78LZHz-lXdj3txqys4G-0rJa8B3WU9357NK7_2SJFDJbppWUjdS1zCiRo9Q7_VRHUtbrOv-2MxqNEXoiETYpmPO47zHukiBMBThR3dDfiq8E0n7IlUtk)
+[3] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9lt5UqlMNLNe5EIydt5NnjByLVshBGpetxwvXZEmGdyX7f7KTr9fATEkTD7SNq8zMZGJl0xFR5Clbjq8hL-sapSiy8n65MX_Td3phyaopwepTMCCQe0-vWjDZgA==)
+[4] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK78LZHz-lXdj3txqys4G-0rJa8B3WU9357NK7_2SJFDJbppWUjdS1zCiRo9Q7_VRHUtbrOv-2MxqNEXoiETYpmPO47zHukiBMBThR3dDfiq8E0n7IlUtk)
+[5] [radioaktiv.ru](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG_kwl7rGAD6I8mIlRNrTj-HYGVO_Q6YS4EVGbacYrCQDqYDRHTVAy5pw2OBNdVpDmYPxUVHoQo-DZ3yLGOGIPKTJEghQtSDBmNiIIWdSep6-52YvTtJpy6Y-jwQ==)
+[6] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsIpUKl5vkdJN4bOhL40u6oze_WqKlbWiS0noeNuFhgv7D3VRY8RVN_475332QCziyeBHU1iJsikILsPBOR3XlRTXu6qX83LE1VuoD3nhB9l3U8f6_XGsKPQQ8IR1C8XO7V3A1pji5rSLiWLFzZdkzVEnGBXU68a9KbYo9Ak0uaxSJAFn0-JAQ)
+[7] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYBwfgq7PQUgjmMRAjQ0YuQPqyWu30a4Rwu_07WcTPjSxL59y2GOYjOaFcWdIQW-Z1XROTQtXDjP5ytRkwxyhroxiPRtXHYdIQDmZvsJLnbFaFFwb664E=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

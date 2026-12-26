@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Components with ALL pads on same net (SHORTED!) ===
+  SHORTED R104   (1K              ): all pads -> GND
+  SHORTED R105   (220K MELF       ): all pads -> GND
+
+=== 2. Unexpected unconnected pins (excluding U601 unused GPIO, U501-504 NC/DNC, SW501 unused throws, K101 NC) ===
+  UNCONN  D101   (S1M             ): [('1', 'unconnected-(D101-K-Pad1)'), ('2', 'unconnected-(D101-A-Pad2)')]
+  UNCONN  D102   (S1M             ): [('1', 'unconnected-(D102-K-Pad1)'), ('2', 'unconnected-(D102-A-Pad2)')]
+  UNCONN  K101   (G6KU-2F-Y DC3   ): [('12', 'unconnected-(K101-Pad12)'), ('22', 'unconnected-(K101-Pad22)')]
+  UNCONN  SW101  (RESET_1K        ): [('1', 'unconnected-(SW101-Pad1)'), ('2', 'unconnected-(SW101-Pad2)')]
+  UNCONN  SW501  (PWR_DPDT        ): [('3', 'unconnected-(SW501A-C-Pad3)'), ('6', 'unconnected-(SW501B-C-Pad6)')]
+  UNCONN  SW601  (MODE_BTN        ): [('1', 'unconnected-(SW601-Pad1)'), ('2', 'unconnected-(SW601-Pad2)')]
+  UNCONN  U404   (OPA843xD        ): [('1', 'unconnected-(U404-NC-Pad1)'), ('5', 'unconnected-(U404-NC-Pad5)'), ('8', 'unconnected-(U404-NC-Pad8)')]
+  UNCONN  U501   (TPS7A4901DGNR   ): [('3', 'unconnected-(U501-NC-Pad3)'), ('7', 'unconnected-(U501-DNC-Pad7)')]
+  UNCONN  U502   (TPS7A3001DGNR   ): [('3', 'unconnected-(U502-NC-Pad3)'), ('7', 'unconnected-(U502-DNC-Pad7)')]
+  UNCONN  U503   (TPS7A4901DGNR   ): [('3', 'unconnected-(U503-NC-Pad3)'), ('7', 'unconnected-(U503-DNC-Pad7)')]
+  UNCONN  U504   (TPS7A3001DGNR   ): [('3', 'unconnected-(U504-NC-Pad3)'), ('7', 'unconnected-(U504-DNC-Pad7)')]

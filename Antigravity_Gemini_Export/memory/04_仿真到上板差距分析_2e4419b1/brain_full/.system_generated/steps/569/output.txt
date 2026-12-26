@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+=== LBAV199LT1G ===
+(pin passive line
+        (at -5.08 -10.16 90)
+        (length 5.08001016002032)
+        (name "1"
+(pin passive line
+        (at 5.08 -10.16 90)
+        (length 5.08001016002032)
+        (name "2"

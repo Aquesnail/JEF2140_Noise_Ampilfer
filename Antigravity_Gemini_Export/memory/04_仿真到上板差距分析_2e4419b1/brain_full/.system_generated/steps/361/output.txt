@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+
+---LCSC SYMBOLS---
+---LCSC FOOTPRINTS---
+---KICAD INSTALL---
+Name                                                 
+----                                                 
+Hardware                                             
+Simulation                                           
+Software                                             
+.gitignore                                           
+clean-ignored.bat                                    
+HANDOFF_CONTEXT.md                                   
+LNA                                                  
+LNA_Test                                             
+archive                                              
+models                                               
+No_Virtual_GND                                       
+TINA-TI                                              
+cmake                                                
+Core                                                 
+Drivers                                              
+.mxproject                                           
+CMakeLists.txt                                       
+CMakePresets.json                                    
+Software.ioc                                         
+startup_stm32g071xx.s                                
+STM32G071xx_FLASH.ld                                 
+lcsc_imported.kicad_sym                              
+C113632_SOT-23-6_L2_9-W1_6-P0_95-LS2_8-BR.kicad_mod  
+C124619_RES-ADJ-SMD_3313J-1.kicad_mod                
+C12740_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR.kicad_mod   
+C2832094_VQFN-24_L4_0-W4_0-P0_50-BL-EP2_5.kicad_mod  
+C3014317_UFQFPN-48_L7_0-W7_0-P0_50-BL-EP5_6.kicad_mod
+C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL.kicad_mod
+C54560861_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR.kicad_mod
+C54560862_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR.kicad_mod
+C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR.kicad_mod   
+C:\Program Files\KiCad\10.0\bin\kicad-cli.exe
+
+

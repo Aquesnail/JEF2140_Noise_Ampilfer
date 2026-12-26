@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+Moved 83 footprints in undoable commit.
+
+=== PWR_IN_3V3 (9 parts): [200.03, 63.12] -> [225.83, 80.57] (25.80 x 17.45 mm) ===
+  Overlaps: 0, Tight (<0.25mm): 0
+
+=== MCU_CTRL (16 parts): [198.09, 85.97] -> [229.34, 109.78] (31.25 x 23.80 mm) ===
+  Overlaps: 0, Tight (<0.25mm): 0
+
+=== PWR_FE_6V (32 parts): [160.93, 120.05] -> [196.19, 139.18] (35.26 x 19.14 mm) ===
+  Overlaps: 0, Tight (<0.25mm): 0
+
+=== PWR_POST_5V (26 parts): [160.93, 149.04] -> [196.19, 161.58] (35.26 x 12.54 mm) ===
+  Overlaps: 0, Tight (<0.25mm): 0
+
+=== Inter-group & board clearance ===
+  Group 'FE_CH1': 30 items
+  Group 'FE_CH2': 30 items
+  Group 'MCU_CTRL': 16 items
+  Group 'PWR_FE_6V': 32 items
+  Group 'PWR_IN_3V3': 9 items
+  Group 'PWR_POST_5V': 26 items

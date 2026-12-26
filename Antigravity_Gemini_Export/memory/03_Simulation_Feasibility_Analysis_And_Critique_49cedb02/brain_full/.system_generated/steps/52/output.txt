@@ -1,0 +1,11 @@
+Task: 49cedb02-56c5-4fa1-8c2f-893263215272/task-44
+Status: RUNNING
+Log: file:///C:/Users/GoodUser/.gemini/antigravity/brain/49cedb02-56c5-4fa1-8c2f-893263215272/.system_generated/tasks/task-44.log
+Log output:
+<truncated 5 lines>
+, "peak_dB": 0.45, "f_peak_MHz": 8.91, "f_hi_MHz": 14.26}, "tian_U5": {"UGF_MHz": 12.54, "PM_deg": 43.91}}
+COMBO_HIP+J309LO {"op": {"Vds_U2": 0.232, "Vds_U3": 0.232, "Vds_JF1": 2.184, "Vgs_JF1": -0.601, "VO1-": 3.317, "OUT1_DC": 0.0011}, "ac_OUT10M": {"A1k_dB": 52.362, "err10M_dB": -16.67, "peak_dB": -0.01, "f_peak_MHz": 0.1, "f_hi_MHz": 1.66}, "ac_OUT1": {"A1k_dB": 32.039, "err10M_dB": -16.91, "peak_dB": -0.02, "f_peak_MHz": 0.1, "f_hi_MHz": 1.66}, "tian_U5": {"UGF_MHz": 8.48, "PM_deg": 78.62}}
+COMBO_HIGM+J309HI {"op": {"Vds_U2": 2.318, "Vds_U3": 2.318, "Vds_JF1": 0.374, "Vgs_JF1": -2.411, "VO1-": 3.317, "OUT1_DC": 0.0003}, "ac_OUT10M": {"A1k_dB": 52.362, "err10M_dB": 1.5, "peak_dB": 1.61, "f_peak_MHz": 9.17, "f_hi_MHz": 13.88}, "ac_OUT1": {"A1k_dB": 32.039, "err10M_dB": 1.27, "peak_dB": 1.41, "f_peak_MHz": 9.17, "f_hi_MHz": 13.66}, "tian_U5": {"UGF_MHz": 11.55, "PM_deg": 41.69}}
+gnd 0.2n {'A1k_dB': 52.219, 'err10M_dB': -1.81, 'peak_dB': 0.0, 'f_peak_MHz': 0.1, 'f_hi_MHz': 11.71}
+
+Last progress: 0s ago

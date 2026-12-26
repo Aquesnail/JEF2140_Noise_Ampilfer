@@ -1,0 +1,13 @@
+{
+  "returncode": 0,
+  "report_path": "C:\\Users\\GoodUser\\AppData\\Local\\Temp\\LNA_v13_sch_erc.json",
+  "stderr": "",
+  "summary": {
+    "sheet_count": 7,
+    "violation_count": 0,
+    "error_count": 0,
+    "warning_count": 0,
+    "violations": [],
+    "truncated": false
+  }
+}

@@ -1,0 +1,322 @@
+Command exited with code 1.
+
+Command output:
+=== FILES IN LNA_v13 ===
+2026-12-21 01:02:16  .history\.git\config  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\description  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\HEAD  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\hooks\README.sample  (a79b=0, c6ed=0)
+2026-12-21 01:04:02  .history\.git\index  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\info\exclude  (a79b=0, c6ed=0)
+2026-12-21 01:04:03  .history\.git\logs\HEAD  (a79b=0, c6ed=0)
+2026-12-21 01:04:03  .history\.git\logs\refs\heads\master  (a79b=0, c6ed=0)
+2026-12-21 01:04:02  .history\.git\objects\21\703e545d7e11d789daaf54cc66171b8f2a363a  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\26\2498331c4d9054713a960528a33aefec734554  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\2e\9b1cfe5488c7c286623058791640107998f1a9  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\objects\3b\a98528214bc72cf5cadfbb260ae6cb4919dfaf  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\6b\fbcc1e5e9dbdaff500cddcf9b29f4f918ce914  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\objects\72\6599ea2b8935d4777ca85901465bc8fd2d4e35  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.git\objects\93\ac8363a9bb34e9769c3ec4d0b395740936639a  (a79b=0, c6ed=0)
+2026-12-21 01:04:03  .history\.git\objects\a2\d605edd7f029193379c5a200ad5af633ecb65d  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\b1\aef1bf9f052b4f7aec34bbc7bf93077d0c43fb  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\c7\755876fb887d14680c132a4fc3858b00a68e26  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\d8\49c77df2aba9ebcd9520350c93993eee092e6d  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\objects\da\4188a1c563dd115704a2198958573fd2dd300c  (a79b=0, c6ed=0)
+2026-12-21 01:04:03  .history\.git\refs\heads\master  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\refs\tags\Last_Save_sch  (a79b=0, c6ed=0)
+2026-12-21 01:04:03  .history\.git\refs\tags\Save_sch_1  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\.git\refs\tags\Save_sch_2  (a79b=0, c6ed=0)
+2026-12-21 01:02:16  .history\.gitignore  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  .history\01_Input_Protect.kicad_sch  (a79b=27, c6ed=0)
+2026-12-21 01:05:57  .history\02_FE_Channel.kicad_sch  (a79b=80, c6ed=0)
+2026-12-21 01:05:57  .history\03_Post_3Branch.kicad_sch  (a79b=77, c6ed=0)
+2026-12-21 01:05:57  .history\04_Power_4Rail.kicad_sch  (a79b=111, c6ed=0)
+2026-12-21 01:05:57  .history\05_MCU_Control.kicad_sch  (a79b=37, c6ed=0)
+2026-12-21 01:05:57  .history\LNA_v13.kicad_sch  (a79b=6, c6ed=1)
+2026-12-21 01:02:16  .history\README.txt  (a79b=0, c6ed=0)
+2026-12-21 01:05:57  01_Input_Protect.kicad_sch  (a79b=27, c6ed=0)
+2026-12-21 01:05:57  02_FE_Channel.kicad_sch  (a79b=80, c6ed=0)
+2026-12-21 01:05:57  03_Post_3Branch.kicad_sch  (a79b=77, c6ed=0)
+2026-12-21 01:05:57  04_Power_4Rail.kicad_sch  (a79b=111, c6ed=0)
+2026-12-21 01:05:57  05_MCU_Control.kicad_sch  (a79b=37, c6ed=0)
+2026-12-21 00:42:06  fp-lib-table  (a79b=0, c6ed=0)
+2026-12-19 10:16:24  LNA_v13.kicad_pcb  (a79b=0, c6ed=0)
+2026-12-21 01:05:53  LNA_v13.kicad_prl  (a79b=0, c6ed=0)
+2026-12-21 01:04:02  LNA_v13.kicad_pro  (a79b=2, c6ed=0)
+2026-12-21 01:05:57  LNA_v13.kicad_sch  (a79b=6, c6ed=1)
+2026-12-21 00:40:10  sym-lib-table  (a79b=0, c6ed=0)
+
+=== LNA_v13.kicad_pro ===
+meta: {'filename': 'LNA_v13.kicad_pro', 'version': 3}
+sheets: [['a79b485a-b711-4380-8f98-91ad280d0bef', 'LNA_v13'], ['1e1f70c8-7c95-5952-9ecd-2f99adf75f43', '01_Input_Protect'], ['daf0b634-32f4-5cb1-8f68-2437e87d71f8', '04_Power_4Rail'], ['e814c001-1075-56f1-8849-f8adcc4f811a', 'FE_CH1'], ['35e584bb-2bcd-598d-90e4-86f32a1f01b4', 'FE_CH2'], ['878a9951-ba82-5e5e-b317-f34658c6b375', '05_MCU_Control'], ['14db8441-baf7-5d76-a31c-7510c31bfb63', '03_Post_3Branch']]
+
+=== LNA_v13.kicad_sch header & sheets ===
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c6ed8377-99a3-5428-b89d-c4db0e824b1d")
+	(paper "A3")
+	(title_block
+		(title "JFE2140 LNA v13 - Top Level")
+		(date "2026-12-21")
+		(rev "v13-r2")
+		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 25.4 248.92)
+		(end 393.7 281.94)
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 40 90 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "07080d
+--- FE sheet block ---
+(sheet
+		(at 127 132.08)
+		(size 71.12 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "35e584bb-2bcd-598d-90e4-86f32a1f01b4")
+		(property "Sheetname" "FE_CH2"
+			(at 127 130.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_FE_Channel.kicad_sch"
+			(at 127 184.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VIN_INT" input
+			(at 127 142.24 180)
+			(uuid "99386c62-72fe-5c0e-90e3-50474ec0f1fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_JFET" input
+			(at 127 152.4 180)
+			(uuid "68319e5c-384f-57bf-9e01-2794c1607c09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_FE_FILT" input
+			(at 127 162.56 180)
+			(uuid "dbbd910f-652d-54e2-bcce-dd80da91b3d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "-6V_FE_FILT" input
+			(at 127 172.72 180)
+			(uuid "c03520f8-18e0-542e-a788-0a2d13caa095")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT_CH" output
+			(at 198.12 157.48 0)
+			(uuid "40e1350e-7f76-573a-b3b9-03db7349e47c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef"
+					(page "5")
+				)
+			)
+		)
+	)
+--- FE sheet block ---
+(sheet
+		(at 127 60.96)
+		(size 71.12 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
+		(property "Sheetname" "FE_CH1"
+			(at 127 59.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_FE_Channel.kicad_sch"
+			(at 127 113.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VIN_INT" input
+			(at 127 71.12 180)
+			(uuid "98656de1-4c5e-5495-9613-68d4aae88ada")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_JFET" input
+			(at 127 81.28 180)
+			(uuid "97e7e615-58b3-5c80-b132-c218e9b53db3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "6V_FE_FILT" input
+			(at 127 91.44 180)
+			(uuid "d683b928-8ebd-53bc-9e57-4c02d9eca334")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "-6V_FE_FILT" input
+			(at 127 101.6 180)
+			(uuid "33d9d42b-59c3-560f-ae82-33f384899175")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT_CH" output
+			(at 198.12 86.36 0)
+			(uuid "d5e1f1eb-2e5d-585d-8d37-a37e98553c21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef"
+					(page "4")
+				)
+			)
+		)
+	)
+root sheet_instances: (sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+
+=== 02_FE_Channel.kicad_sch header & sample symbol instances ===
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e814c001-1075-56f1-8849-f8adcc4f811a")
+	(paper "A3")
+	(title_block
+		(title "02 - Composite JFET Front-End Channel (x2)")
+		(date "2026-12-21")
+		(rev "v13-r2")
+		(comment 1 "JFE2140 Ultra-Low-Noise Preamp - v13 Signoff (sim-v13-signoff)")
+	)
+	(lib_symbols
+		(symbol "Amplifier_Operational:OPA1612AxD"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_si
+sample R ref: R203 instances:
+ (instances
+			(project "LNA_v13"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/35e584bb-2bcd-598d-90e4-86f32a1f01b4"
+					(reference "R203")
+					(unit 1)
+				)
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/e814c001-1075-56f1-8849-f8adcc4f811a"
+					(reference "R203")
+					(unit 1)
+				)
+			)
+		)
+fe sheet_instances: NONE
+
+=== LNA_Test comparison ===
+Traceback (most recent call last):
+  File "<stdin>", line 41, in <module>
+  File "C:\Python314\Lib\pathlib\__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Projects\\JEF2140_Noise_Ampilfer\\Hardware\\LNA_Test\\LNA_Test.kicad_pro'

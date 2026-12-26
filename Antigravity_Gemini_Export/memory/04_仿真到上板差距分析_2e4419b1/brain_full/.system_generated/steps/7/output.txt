@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+0abb17c docs(v12): close all P0 checks (high-gm/open-input/secondary-loops/Direct PTC) and update cross-PC handoff
+a2b9467 docs(v12): add post-stage IC split comments, common-GND power spec, and detailed P1 hardware/BOM guide
+d93da09 docs(v12): sync README/HANDOFF to v12 and add P0/P1/P2 open-issues tracker
+b1aef32 sim(v12): 2x2.2uF CL23B, Rbias=220K, R_iso_in=4.7R, R_in_post=470R + self-contained signoff
+8264b2a docs(v11): add V11_Freeze_Report and finalize v11 signoff docs
+eaec285 sim(v11): integrate 2.2R+S1M+BAV199 input clamp, remove C10/C16, retune C2/C14 to 3.9pF
+1489f03 sim(v10): switch to dual-domain +-6.0V FE / +-5.0V Post, Rd=1.3K, GND-bypassed VG, realistic ESR
+83a36ea v9: document C2/C10/C14/C16 Miller compensation and C5/C6/C12/C13 parasitic caps in sim files
+b9373d4 docs(handoff): update HANDOFF_CONTEXT.md for cross-PC v9 handoff and ignore *.net
+8849169 sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+841d10f sim(v9-signoff): add final v8 sign-off tests (overload, PCB+mismatch+7V RC, temp, 115pF step)
+71d9106 sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+7d79eca sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+586c827 sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+6994d31 sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)

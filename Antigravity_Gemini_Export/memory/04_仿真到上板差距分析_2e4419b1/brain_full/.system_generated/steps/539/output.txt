@@ -1,0 +1,100 @@
+Command exited with code 0.
+
+Command output:
+=== a79b485a in LNA_v13.kicad_pro ===
+L665:         "uuid": "a79b485a-b711-4380-8f98-91ad280d0bef"
+L673:       "a79b485a-b711-4380-8f98-91ad280d0bef",
+
+=== LNA_Test files & Composite_AMP instances ===
+  Bias.kicad_sch
+  Composite_AMP.kicad_sch
+  Direct.kicad_sch
+  Filter.kicad_sch
+  fp-lib-table
+  GainNet.kicad_sch
+  IN1_HighFreq.kicad_sch
+  IN2_LowFreq.kicad_sch
+  Input_Net.kicad_sch
+  ioc2kicad.json
+  libs
+  LNA.kicad_pcb
+  LNA.kicad_prl
+  LNA.kicad_pro
+  LNA.kicad_sch
+  MCU.kicad_sch
+  Power.kicad_sch
+  relay_2-2.kicad_sch
+  sym-lib-table
+  sym-lib-table.bak-before-fix-20261201-211607
+  sym-lib-table.bak-before-ioc2kicad
+LNA.kicad_pro sheets: [['a79b485a-b711-4380-8f98-91ad280d0bef', 'LNA'], ['e389934d-3f04-495a-94d6-14cd83b511f3', 'Composite_AMP'], ['bfa4bbcd-4782-487e-8e32-292647cfacd3', 'Composite_AMP1'], ['ad2e2446-82d0-4e60-a3e6-8d7d98b52d56', 'Power'], ['edd3aa55-1c3e-49ac-a3be-4cbb171dc2e0', 'Sallen-Key_Filter'], ['867f2fc5-8a53-4a49-b0bf-8a63d434a79f', 'GainNet'], ['2c4d3c2f-cc04-4695-b0e2-9d0ee5e5cc13', 'Bias'], ['dde45651-d4b3-4634-9a40-be7bc009836d', 'relay_2-3'], ['8d660dc3-98c0-475d-83d8-dbf60a14fdc1', 'relay_2-4'], ['5b9cd742-a814-44b3-b665-478f580bc3ac', 'relay_2-4'], ['f4b1945d-c086-4022-b42d-24473d4868db', 'relay_2-5'], ['f6906744-992e-4a45-a150-ed0c2d00eb53', 'IN1_HighFreq'], ['9bc7ee26-65fc-4cb9-a3c0-8fb5f8a94060', 'IN2_LowFreq'], ['bc85060c-12fd-4f03-9d08-e3885a2c1809', 'Direct'], ['26689bad-166f-44d2-9481-1fbb085ab28e', 'MCU']]
+LNA.kicad_pro schematic: {'top_level_sheets': [{'filename': 'LNA.kicad_sch', 'name': 'LNA', 'uuid': 'a79b485a-b711-4380-8f98-91ad280d0bef'}]}
+Bias.kicad_sch file uuid: 5a01f68e-06f8-4131-9cb1-9e306996574c
+Composite_AMP.kicad_sch file uuid: 087d52ac-0121-4217-a36a-de38ebb1260c
+Composite_AMP sample instances:
+ (instances
+			(project "LNA"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/bfa4bbcd-4782-487e-8e32-292647cfacd3"
+					(reference "#PWR042")
+					(unit 1)
+				)
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef/e389934d-3f04-495a-94d6-14cd83b511f3"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+Direct.kicad_sch file uuid: c8c866fd-1489-49a0-be0b-2b9441558b84
+Filter.kicad_sch file uuid: 0178c310-d0f3-4726-99cf-7cb1c90e5112
+GainNet.kicad_sch file uuid: 77d584d5-3fbc-4572-a2ed-772d154a00be
+IN1_HighFreq.kicad_sch file uuid: c01fb941-2e5b-4a20-b866-e9f5cac722d7
+IN2_LowFreq.kicad_sch file uuid: a5401fb1-650b-43e0-98fa-f68863d08310
+Input_Net.kicad_sch file uuid: 0e12bd47-6168-41d3-897c-9fc0f473c2dc
+LNA.kicad_sch file uuid: a79b485a-b711-4380-8f98-91ad280d0bef
+LNA.kicad_sch Composite_AMP sheet tail:
+ ight)
+			)
+		)
+		(pin "VIN" input
+			(at 137.16 72.39 180)
+			(uuid "952817c1-b325-403f-b98d-95aa57a8c67b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LNA"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef"
+					(page "3")
+				)
+			)
+		)
+	)
+LNA.kicad_sch Composite_AMP sheet tail:
+ ight)
+			)
+		)
+		(pin "VIN" input
+			(at 137.16 46.99 180)
+			(uuid "aeb18476-cf67-47a1-8afd-ca7c74fe8509")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LNA"
+				(path "/a79b485a-b711-4380-8f98-91ad280d0bef"
+					(page "2")
+				)
+			)
+		)
+	)
+MCU.kicad_sch file uuid: 1493a9bb-6e4e-4957-a43a-e92171b828e1
+Power.kicad_sch file uuid: cbac0605-7765-496a-b46c-a08fe42ab2f0
+relay_2-2.kicad_sch file uuid: b910c033-906f-4f53-bd90-02ec952967bb

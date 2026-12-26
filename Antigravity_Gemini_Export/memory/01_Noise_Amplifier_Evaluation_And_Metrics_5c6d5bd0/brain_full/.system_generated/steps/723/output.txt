@@ -1,0 +1,27 @@
+Duration: 1m15s
+Command exited with code 0.
+
+Command output:
+
+=== 1. REGENERATE NAMED-ONLY BIAS FILE ===
+  [OK] Regenerated 3V_VGND_3Branch_bias_named.txt in 5.09s: kept 880/900 nodes, V(7v_jfet)=6.827705964 V
+
+=== 2. END-TO-END .ASC -> .NET VERIFICATION ===
+  [OK] Exported .net passed all 7V_JFET, Rfilt_7V, Cfilt_*, and Cg_B* assertions!
+  [OK] ASC .net converged in 5.73s | unterminated gains (dB): {'gain_100k': None, 'gain_1m': None, 'gain_10m': None}
+
+=== 3. FULL v9 CIRCUIT VERIFICATION (REAL LOADS) ===
+  OP (5.03s): 7V_JFET=6.8277V  VG=0.8773V  Vds(U2)=1.7188V  Vds(JF1)=1.5799V  OUT1=+0.0012V  OUT_10M=+0.0209V
+  AC OUT_100K: Av@1k=70.00dB  BW=[3.383Hz, 0.0978MHz]  10M=-62.98dB  pk=-3.21dB
+  AC OUT_1M  : Av@1k=70.00dB  BW=[5.21Hz, 0.898MHz]  10M=-27.07dB  pk=-0.06dB
+  AC OUT_10M : Av@1k=52.37dB  BW=[3.376Hz, 12.9166MHz]  10M=-0.06dB  pk=+0.17dB
+  Noise OUT_100K (7.53s): 1Hz=3.135  10Hz=1.339  100Hz=1.230  1kHz=1.220  100kHz=1.219  1MHz=1.220  10MHz=1.238
+  Noise OUT_1M   (7.07s): 1Hz=3.135  10Hz=1.339  100Hz=1.230  1kHz=1.220  100kHz=1.219  1MHz=1.219  10MHz=1.238
+  Noise OUT_10M  (7.07s): 1Hz=5.100  10Hz=1.438  100Hz=1.241  1kHz=1.222  100kHz=1.220  1MHz=1.220  10MHz=1.239
+  PSRR+ OUT_100K (4.96s): 100Hz:127.3  1000Hz:111.0  10000Hz:95.4  100000Hz:78.5  1000000Hz:77.7  10000000Hz:97.2
+  PSRR+ OUT_10M  (4.96s): 100Hz:118.5  1000Hz:111.9  10000Hz:95.3  100000Hz:75.4  1000000Hz:55.4  10000000Hz:34.3
+  STEP 50R_Matched  (8.18s): dV_fin=41.54mV  OS=+9.8%  tr=30.0ns  tail[1.0..2.4u]=0.1455mV  tail[1.8..2.4u]=0.0504mV
+  STEP Unterm_115pF (7.53s): dV_fin=83.07mV  OS=+10.6%  tr=30.0ns  tail[1.0..2.4u]=0.2940mV  tail[1.8..2.4u]=0.1016mV
+  NoiseBreakdown smoke (5.91s): inoise@100k=1.22 nV/rtHz
+
+ALL v9 CHECKS PASSED! Saved C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v9_summary.json

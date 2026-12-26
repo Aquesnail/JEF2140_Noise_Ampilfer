@@ -1,0 +1,25 @@
+Duration: 34s
+Command exited with code 0.
+
+Command output:
+save_from_cir rc=1
+Source Step = 33.3333%
+Source Step = 63.6364%
+Source Step = 93.9394%
+Source Step = 96.9815%
+Source stepping failed
+
+Pseudo Transient failed in finding the operating point at 27.6705 s.
+
+Simulation Failed: Trouble releasing nodesets
+
+Total elapsed time: 32.187 seconds.
+
+Files loaded:
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\save_from_cir.cir
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\BCM847.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\jfex140.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\OPA161x.LIB
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\OPA843_LT2410.lib
+C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\scratch\verify_v6\3V_VGND_JFET_FILTER_BJT.txt
+

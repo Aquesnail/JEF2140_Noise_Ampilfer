@@ -1,0 +1,8 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+export netlist rc=0
+Seed entries: 460/493
+savebias .op rc=0
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\3V_VGND_3Branch_bias_named.txt (566/596 nodes)

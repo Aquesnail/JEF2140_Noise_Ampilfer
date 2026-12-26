@@ -1,0 +1,127 @@
+Command exited with code 0.
+
+Command output:
+117fe2f sfad
+a82feb5 ss
+981b542 simulation
+0183697 catI
+b0c4397 原理图
+cfa7e05 原理图
+60ecbb0 指标微调，器件选型
+ea06270 3
+
+=== ERC LNA_Test: 97 errors, 99 warnings ===
+  Top errors  : [('pin_not_connected', 69), ('hier_label_mismatch', 12), ('pin_not_driven', 7), ('power_pin_not_driven', 5), ('label_dangling', 3), ('missing_power_pin', 1)]
+  Top warnings: [('pin_to_pin', 46), ('unconnected_wire_endpoint', 18), ('isolated_pin_label', 14), ('no_connect_dangling', 9), ('missing_unit', 8), ('missing_input_pin', 3), ('lib_symbol_issues', 1)]
+  By sheet    : [(('/', 'error'), 3), (('/Bias/', 'error'), 2), (('/IN2_LowFreq/', 'error'), 1), (('/MCU/', 'error'), 46), (('/Power/', 'error'), 38), (('/relay_2-3/', 'error'), 3), (('/relay_2-4/', 'error'), 2), (('/relay_2-5/', 'error'), 2)]
+
+=== ERC LNA: 60 errors, 75 warnings ===
+  Top errors  : [('pin_not_connected', 33), ('hier_label_mismatch', 12), ('power_pin_not_driven', 6), ('pin_not_driven', 6), ('duplicate_pins', 2), ('pin_to_pin', 1)]
+  Top warnings: [('pin_to_pin', 63), ('isolated_pin_label', 8), ('lib_symbol_mismatch', 3), ('lib_symbol_issues', 1)]
+  By sheet    : [(('/', 'error'), 32), (('/Composite_AMP/', 'error'), 1), (('/Power/', 'error'), 20), (('/relay_2-2/', 'error'), 1), (('/relay_2-3/', 'error'), 2), (('/relay_2-4/', 'error'), 2), (('/relay_2-5/', 'error'), 2)]
+
+=== NETLIST LNA_Test: 218 comps, 230 nets ===
+  Unannotated refs (0): []
+  Missing footprints (17): ['C41', 'U2', 'C43', 'U3', 'BT1', 'BT2', 'BT3', 'BT4', 'BT5', 'BT6', 'D6', 'U8', 'U9', 'C46', 'U1', 'U4', 'J3']
+  Power/Key nets (49): ['+10V', '+12V', '+3.3V', '+5V', '/Composite_AMP/OUT', '/Composite_AMP/VIN', '/Direct/OUT_Direct', '/GainNet/OUT', '/GainNet/OUT_H', '/GainNet/OUT_L', '/IN1_HighFreq/OUT_HighFreq', '/IN2_LowFreq/OUT_LowFreq', '/Power/BAT_STAT', '/Sallen-Key_Filter/100K_OUT', '/Sallen-Key_Filter/1M_OUT', '/relay_2-3/OUT1_2', '/relay_2-3/OUT2_2', '/relay_2-4/OUT1_2', '/relay_2-4/OUT2_2', '/relay_2-5/OUT1_2', '/relay_2-5/OUT2_2', '3V_BIAS', '5V_BIAS', 'GND', 'Net-(U10-OUT1)', 'Net-(U10-OUT2)', 'Net-(U12-OUT1)', 'Net-(U12-OUT2)', 'Net-(U13-OUT1)', 'Net-(U13-OUT2)', 'Net-(U15-Vin+)', 'Net-(U15-Vin-)', 'Net-(U16-VIN)', 'Net-(U18-OUT)', 'Net-(U19-OUT)', 'Net-(U20-OUT1)', 'Net-(U20-OUT2)', 'unconnected-(U16-VBATM-Pad23)', 'unconnected-(U16-VBAT_GND-Pad24)', 'unconnected-(U16-VIN_OVSET-Pad9)']
+  Key ICs/Active/Relays/Connectors (49):
+    D1       BAV199DW                     /IN2_LowFreq/          fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    D2       BAV199DW                     /IN2_LowFreq/          fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    D3       BAV199DW                     /Direct/               fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    D4       BAV199DW                     /IN1_HighFreq/         fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    D6       LED                          /Power/                fp=
+    J1       Conn_Coaxial                 /IN2_LowFreq/          fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+    J2       Conn_Coaxial                 /IN1_HighFreq/         fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+    J3       Conn_Coaxial                 /Direct/               fp=
+    J4       Conn_Coaxial                 /                      fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+    J5       Conn_Coaxial                 /                      fp=Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1
+    K3       G6KU-2                       /relay_2-3/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K4       G6KU-2                       /GainNet/relay_2-4/    fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K5       G6KU-2                       /relay_2-4/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K6       G6KU-2                       /relay_2-5/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    Q1       BC847BS                      /Composite_AMP/        fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    Q10      MMBFJ309                     /Composite_AMP1/       fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q11      BC847                        /Composite_AMP1/       fp=Package_TO_SOT_SMD:SOT-23
+    Q12      MMBFJ309                     /Composite_AMP1/       fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q13      AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    Q2       BC847BS                      /Composite_AMP1/       fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+    Q3       JFE2140D                     /Composite_AMP/        fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    Q4       JFE2140D                     /Composite_AMP1/       fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    Q5       AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    Q6       MMBFJ309                     /Composite_AMP/        fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q7       BC847                        /Composite_AMP/        fp=Package_TO_SOT_SMD:SOT-23
+    Q8       MMBFJ309                     /Composite_AMP/        fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q9       AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    U1       NE5532                       /Bias/                 fp=
+    U10      116B                         /relay_2-3/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U11      HR73L33V                     /Power/                fp=lcsc_footprints:C54560861_SOT-89-3_L4_5-W2_4-
+    U12      116B                         /relay_2-4/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U13      116B                         /relay_2-5/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U14      HR73L50V                     /Power/                fp=lcsc_footprints:C54560862_SOT-89-3_L4_5-W2_4-
+    U15      INA226                       /Power/                fp=Package_SO:TSSOP-10_3x3mm_P0.5mm
+    U16      IP2326                       /Power/                fp=lcsc_footprints:C2832094_VQFN-24_L4_0-W4_0-P0
+    U17      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U18      LT3042xMSE                   /Power/                fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+    U19      LT3042xMSE                   /Power/                fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+    U2       OPA1612AxD                   /Composite_AMP/        fp=
+    U20      116B                         /GainNet/relay_2-4/    fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U21      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U22      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U23      STM32G071C8Ux_Software       /MCU/                  fp=lcsc_footprints:C3014317_UFQFPN-48_L7_0-W7_0-
+    U3       OPA1612AxD                   /Composite_AMP1/       fp=
+    U4       OPA1612AxD                   /Bias/                 fp=
+    U5       OPA843xD                     /GainNet/              fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    U7       OPA843xD                     /GainNet/              fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    U8       OPA1612AxD                   /Sallen-Key_Filter/    fp=
+    U9       OPA1612AxD                   /Sallen-Key_Filter/    fp=
+
+=== NETLIST LNA: 195 comps, 196 nets ===
+  Unannotated refs (0): []
+  Missing footprints (15): ['J1', 'J2', 'J3', 'J4', 'J5', 'U2', 'U3', 'BT1', 'BT2', 'BT3', 'D6', 'J6', 'U8', 'U9', 'U4']
+  Power/Key nets (45): ['+10V', '+12V', '+3.3V', '+5V', '/Composite_AMP/OUT', '/Composite_AMP/VIN', '/GainNet/OUT', '/GainNet/OUT_H', '/GainNet/OUT_H_CTRL', '/GainNet/OUT_L', '/GainNet/OUT_L_CTRL', '/Power/BAT_STAT', '/Sallen-Key_Filter/100K_OUT', '/Sallen-Key_Filter/1M_OUT', '/relay_2-3/OUT1_2', '/relay_2-3/OUT2_2', '/relay_2-4/OUT1_2', '/relay_2-4/OUT2_2', '/relay_2-5/OUT1_2', '/relay_2-5/OUT2_2', '3V_BIAS', '5V_BIAS', 'GND', 'Net-(U10-OUT1)', 'Net-(U10-OUT2)', 'Net-(U12-VIN)', 'Net-(U13-Vin+)', 'Net-(U13-Vin-)', 'Net-(U15-VDD)', 'Net-(U16-VDD)', 'Net-(U17-VDD)', 'Net-(U18-OUT)', 'Net-(U19-OUT)', 'Net-(U20-OUT1)', 'Net-(U20-OUT2)', 'Net-(U21-OUT1)', 'Net-(U21-OUT2)', 'Net-(U22-OUT1)', 'Net-(U22-OUT2)', 'Net-(U6-OUT1)']
+  Key ICs/Active/Relays/Connectors (45):
+    D6       LED                          /Power/                fp=
+    J1       Conn_Coaxial                 /                      fp=
+    J2       Conn_Coaxial                 /                      fp=
+    J3       Conn_Coaxial                 /                      fp=
+    J4       Conn_Coaxial                 /                      fp=
+    J5       Conn_Coaxial                 /                      fp=
+    J6       USB_C_Receptacle_USB2.0_16P  /Power/                fp=
+    K2       G6KU-2                       /relay_2-2/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K3       G6KU-2                       /relay_2-3/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K4       G6KU-2                       /GainNet/relay_2-4/    fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K5       G6KU-2                       /relay_2-4/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    K6       G6KU-2                       /relay_2-5/            fp=Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y
+    Q1       AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    Q10      MMBFJ309                     /Composite_AMP1/       fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q11      BC847                        /Composite_AMP1/       fp=Package_TO_SOT_SMD:SOT-23
+    Q12      MMBFJ309                     /Composite_AMP1/       fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q2       AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    Q3       JFE2140D                     /Composite_AMP/        fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    Q4       JFE2140D                     /Composite_AMP1/       fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    Q5       AO3400A                      /Power/                fp=Package_TO_SOT_SMD:SOT-23
+    Q6       MMBFJ309                     /Composite_AMP/        fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    Q7       BC847                        /Composite_AMP/        fp=Package_TO_SOT_SMD:SOT-23
+    Q8       MMBFJ309                     /Composite_AMP/        fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_
+    U1       STM32C031G6Ux                /                      fp=Package_DFN_QFN:QFN-28_4x4mm_P0.5mm
+    U10      116B                         /relay_2-3/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U11      HR73L33V                     /Power/                fp=lcsc_footprints:C54560861_SOT-89-3_L4_5-W2_4-
+    U12      IP2326                       /Power/                fp=lcsc_footprints:C2832094_VQFN-24_L4_0-W4_0-P0
+    U13      INA226                       /Power/                fp=Package_SO:TSSOP-10_3x3mm_P0.5mm
+    U14      HR73L50V                     /Power/                fp=lcsc_footprints:C54560862_SOT-89-3_L4_5-W2_4-
+    U15      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U16      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U17      HY2213-BB3A                  /Power/                fp=lcsc_footprints:C113632_SOT-23-6_L2_9-W1_6-P0
+    U18      LT3042xMSE                   /Power/                fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+    U19      LT3042xMSE                   /Power/                fp=Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.
+    U2       OPA1612AxD                   /Composite_AMP/        fp=
+    U20      116B                         /GainNet/relay_2-4/    fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U21      116B                         /relay_2-4/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U22      116B                         /relay_2-5/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U3       OPA1612AxD                   /Composite_AMP1/       fp=
+    U4       OPA1612AxD                   /Bias/                 fp=
+    U5       OPA843xD                     /GainNet/              fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    U6       116B                         /relay_2-2/            fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-
+    U7       OPA843xD                     /GainNet/              fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    U8       OPA1612AxD                   /Sallen-Key_Filter/    fp=
+    U9       OPA1612AxD                   /Sallen-Key_Filter/    fp=

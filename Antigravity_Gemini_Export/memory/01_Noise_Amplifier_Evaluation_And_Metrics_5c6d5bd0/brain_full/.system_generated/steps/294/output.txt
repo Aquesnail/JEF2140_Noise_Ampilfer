@@ -1,0 +1,42 @@
+Duration: 7m9s
+Command exited with code 0.
+
+Command output:
+[VG_1.05V]  00_Nom         | VG=1.05V | Vds_U2=1.891V | Vds_JF1=0.992V | Vout1=+0.1mV | peak=+0.51dB | PSRR+@10=115.5 | PSRR-@1k/1M=123.3/63.4
+[VG_1.05V]  01_Vto-1.0V    | VG=1.05V | Vds_U2=2.613V | Vds_JF1=0.269V | Vout1=+61.5mV | peak=+2.48dB | PSRR+@10=57.2 | PSRR-@1k/1M=56.4/48.8
+[VG_1.05V]  05_Vto+1.0V    | VG=1.05V | Vds_U2=0.897V | Vds_JF1=1.988V | Vout1=-85.6mV | peak=+0.54dB | PSRR+@10=89.2 | PSRR-@1k/1M=88.5/66.6
+[VG_1.05V]  11_Ext_hiVto   | VG=1.05V | Vds_U2=0.785V | Vds_JF1=2.101V | Vout1=-95.4mV | peak=+1.13dB | PSRR+@10=87.1 | PSRR-@1k/1M=90.5/59.2
+[VG_1.05V]  12_Ext_loVto   | VG=1.05V | Vds_U2=2.692V | Vds_JF1=0.190V | Vout1=+68.2mV | peak=+3.63dB | PSRR+@10=56.4 | PSRR-@1k/1M=55.6/46.2
+[VG_1.25V]  00_Nom         | VG=1.23V | Vds_U2=2.066V | Vds_JF1=0.817V | Vout1=+0.1mV | peak=+0.52dB | PSRR+@10=115.5 | PSRR-@1k/1M=123.3/63.4
+[VG_1.25V]  01_Vto-1.0V    | VG=1.23V | Vds_U2=2.656V | Vds_JF1=0.226V | Vout1=+50.3mV | peak=+2.73dB | PSRR+@10=56.3 | PSRR-@1k/1M=55.5/48.1
+[VG_1.25V]  05_Vto+1.0V    | VG=1.23V | Vds_U2=1.072V | Vds_JF1=1.813V | Vout1=-85.4mV | peak=+0.56dB | PSRR+@10=89.3 | PSRR-@1k/1M=88.5/66.3
+[VG_1.25V]  11_Ext_hiVto   | VG=1.23V | Vds_U2=0.959V | Vds_JF1=1.927V | Vout1=-95.2mV | peak=+1.15dB | PSRR+@10=87.2 | PSRR-@1k/1M=90.6/59.0
+[VG_1.25V]  12_Ext_loVto   | VG=1.23V | Vds_U2=2.724V | Vds_JF1=0.157V | Vout1=+56.0mV | peak=+3.91dB | PSRR+@10=55.7 | PSRR-@1k/1M=54.9/45.6
+[VG_1.50V]  00_Nom         | VG=1.52V | Vds_U2=2.345V | Vds_JF1=0.537V | Vout1=+0.1mV | peak=+0.68dB | PSRR+@10=116.9 | PSRR-@1k/1M=122.3/63.4
+[VG_1.50V]  01_Vto-1.0V    | VG=1.52V | Vds_U2=2.705V | Vds_JF1=0.177V | Vout1=+30.6mV | peak=+2.38dB | PSRR+@10=57.6 | PSRR-@1k/1M=56.9/49.2
+[VG_1.50V]  05_Vto+1.0V    | VG=1.52V | Vds_U2=1.363V | Vds_JF1=1.522V | Vout1=-84.0mV | peak=+0.28dB | PSRR+@10=68.7 | PSRR-@1k/1M=67.3/65.9
+[VG_1.50V]  11_Ext_hiVto   | VG=1.52V | Vds_U2=1.248V | Vds_JF1=1.637V | Vout1=-93.9mV | peak=+0.79dB | PSRR+@10=69.0 | PSRR-@1k/1M=67.5/63.9
+[VG_1.50V]  12_Ext_loVto   | VG=1.52V | Vds_U2=2.760V | Vds_JF1=0.122V | Vout1=+35.3mV | peak=+3.48dB | PSRR+@10=57.1 | PSRR-@1k/1M=56.4/46.4
+
+=== SUMMARY ===
+
+--- VG_1.05V (R39/R3=4.02K, R40/R4=5.90K) ---
+  00_Nom         | VG=1.05V | Vds_U2=1.891V | Vds_JF1=0.992V | Vout1=+0.1mV | peak=+0.51dB | PSRR+@10=115.5 | PSRR-@1k/1M=123.3/63.4
+  01_Vto-1.0V    | VG=1.05V | Vds_U2=2.613V | Vds_JF1=0.269V | Vout1=+61.5mV | peak=+2.48dB | PSRR+@10=57.2 | PSRR-@1k/1M=56.4/48.8
+  05_Vto+1.0V    | VG=1.05V | Vds_U2=0.897V | Vds_JF1=1.988V | Vout1=-85.6mV | peak=+0.54dB | PSRR+@10=89.2 | PSRR-@1k/1M=88.5/66.6
+  11_Ext_hiVto   | VG=1.05V | Vds_U2=0.785V | Vds_JF1=2.101V | Vout1=-95.4mV | peak=+1.13dB | PSRR+@10=87.1 | PSRR-@1k/1M=90.5/59.2
+  12_Ext_loVto   | VG=1.05V | Vds_U2=2.692V | Vds_JF1=0.190V | Vout1=+68.2mV | peak=+3.63dB | PSRR+@10=56.4 | PSRR-@1k/1M=55.6/46.2
+
+--- VG_1.25V (R39/R3=4.22K, R40/R4=5.76K) ---
+  00_Nom         | VG=1.23V | Vds_U2=2.066V | Vds_JF1=0.817V | Vout1=+0.1mV | peak=+0.52dB | PSRR+@10=115.5 | PSRR-@1k/1M=123.3/63.4
+  01_Vto-1.0V    | VG=1.23V | Vds_U2=2.656V | Vds_JF1=0.226V | Vout1=+50.3mV | peak=+2.73dB | PSRR+@10=56.3 | PSRR-@1k/1M=55.5/48.1
+  05_Vto+1.0V    | VG=1.23V | Vds_U2=1.072V | Vds_JF1=1.813V | Vout1=-85.4mV | peak=+0.56dB | PSRR+@10=89.3 | PSRR-@1k/1M=88.5/66.3
+  11_Ext_hiVto   | VG=1.23V | Vds_U2=0.959V | Vds_JF1=1.927V | Vout1=-95.2mV | peak=+1.15dB | PSRR+@10=87.2 | PSRR-@1k/1M=90.6/59.0
+  12_Ext_loVto   | VG=1.23V | Vds_U2=2.724V | Vds_JF1=0.157V | Vout1=+56.0mV | peak=+3.91dB | PSRR+@10=55.7 | PSRR-@1k/1M=54.9/45.6
+
+--- VG_1.50V (R39/R3=4.53K, R40/R4=5.49K) ---
+  00_Nom         | VG=1.52V | Vds_U2=2.345V | Vds_JF1=0.537V | Vout1=+0.1mV | peak=+0.68dB | PSRR+@10=116.9 | PSRR-@1k/1M=122.3/63.4
+  01_Vto-1.0V    | VG=1.52V | Vds_U2=2.705V | Vds_JF1=0.177V | Vout1=+30.6mV | peak=+2.38dB | PSRR+@10=57.6 | PSRR-@1k/1M=56.9/49.2
+  05_Vto+1.0V    | VG=1.52V | Vds_U2=1.363V | Vds_JF1=1.522V | Vout1=-84.0mV | peak=+0.28dB | PSRR+@10=68.7 | PSRR-@1k/1M=67.3/65.9
+  11_Ext_hiVto   | VG=1.52V | Vds_U2=1.248V | Vds_JF1=1.637V | Vout1=-93.9mV | peak=+0.79dB | PSRR+@10=69.0 | PSRR-@1k/1M=67.5/63.9
+  12_Ext_loVto   | VG=1.52V | Vds_U2=2.760V | Vds_JF1=0.122V | Vout1=+35.3mV | peak=+3.48dB | PSRR+@10=57.1 | PSRR-@1k/1M=56.4/46.4

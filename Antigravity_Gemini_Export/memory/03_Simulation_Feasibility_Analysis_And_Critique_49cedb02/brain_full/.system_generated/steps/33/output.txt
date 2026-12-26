@@ -1,0 +1,40 @@
+The search for "Omron G6KU-2 single-winding latching relay G6K-2 non-latching" returned the following summary:
+The terms **G6KU-2** and **G6K-2** refer to popular families of subminiature, low-profile DPDT (2-pole, 2 Form C) surface-mount and through-hole signal relays manufactured by Omron[1][2]. 
+
+The primary distinction between them lies in their **relay function (latching vs. non-latching)**[1]:
+
+### 1. Omron G6K-2 (Non-Latching / Single-Side Stable)
+* **Function:** Standard non-latching relay[1][2]. 
+* **Operation:** When voltage is applied to the coil, the relay switches states (contacts change position). When power is removed from the coil, the relay **springs back to its default (rest) state**.
+* **Power Consumption:** Requires continuous coil current/power to maintain the energized state.
+* **Use Case:** General signal switching where default fallback behavior upon power loss is required.
+
+### 2. Omron G6KU-2 (Single-Winding Latching)
+* **Function:** Latching (magnetic holding) relay[3]. The "U" designation specifically denotes a single-winding latching model[1].
+* **Operation:** 
+  * It uses a polarized magnetic structure[4]. Applying a voltage pulse of one polarity **sets** the relay, closing the contacts. 
+  * Even when power is completely removed, the internal permanent magnet **holds** the contacts in that position indefinitely[4].
+  * To return (reset) the contacts to their original state, a voltage pulse of **reversed polarity** must be applied to the single coil.
+* **Power Consumption:** Highly energy-efficient. It draws power *only* during the brief switching pulse, making it ideal for battery-operated or power-sensitive devices[4].
+* **Thermal Benefit:** Because it doesn't require continuous coil current, it eliminates coil self-heating issues, preventing thermal degradation or contact film buildup during long periods of continuous "ON" time[3].
+
+---
+
+### Common Shared Specifications
+Aside from their internal magnetic/latching configurations, both families share physical and electrical traits (typically denoted by suffixes like `-Y` for enhanced impulse withstand voltage[1] and `-F`, `-G`, or `-P` for terminal types[1]):
+
+* **Contact Form:** DPDT (2-pole, 2 Form C)[5][6]
+* **Dimensions:** Ultra-compact subminiature footprint (typically 10.0 × 6.5 × 5.2 mm)[1]
+* **Contact Ratings:** Low-signal switching (typically max carrying current up to 1A–2A depending on the specific series/sub-type, max switching voltage of 125 VAC / 60 VDC)[1][7].
+* **Applications:** Telecommunications, test and measurement equipment, security systems, medical equipment, and automation controls[1][3].
+
+Sources:
+[1] [aratas.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErphePiznYbFPHEcnp2Fu2Vq28iWxhFvDUlX2xaY2YMRujAeOfdgdn10uGqV7OioMZhQapA2EU2_FSiE2hSg3YPNAO4QINjYyKpgjdgnjR1KRR9a-rQMGmnYk8FHsf)
+[2] [conrad.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK8a7FfasSRY5QRPTsmvtM7qMIfJIPQXM6-1VteR_HfF53eUdG6cEW3r5jPYroHoVAzdtKazzI4JbRUtxa6mWxfXzm6goE4G1BwZreYO-zkK1-vGyjtAcXi4FH_2cDaER-lFC3V4a1xIqQk-ZmawqEl5gftflpeV2uy5O86NIaijG2Vrxwq7HRT5SKaGLlSGcjrazId4HJlv3ikVMdRhsH1cMXbD3Nx36EMTrceYqpu7bt9ENuAKw2AbusQAVLibWXawZKzF_s_i8pEtdYcKi92trr)
+[3] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlQ4DI7-_aKpgzNjaQcb0z7pHUB6vBJEF2z7D3Bj1dR-uzzEGf7NLAU0vhN2NrTWf2bsCMRmxguulDWdHaQuvh0A7Qs817i8NEAmI8G1f8cre_IgPuCKVxrDrReLTdm54ni1zGsmmxDqpzpsuvVw9p6hGYP7mHOjq5Ma8sGRGP99etBkPnv5KYOF0=)
+[4] [jlcpcb.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm_S6mqBhcaot2WdqN9pArfI2WqfMjbvc-PmgVcGv1klENQtkmNFxgoLSouRKZLDwoz6NAlejwRlHN5-jiz96-TewjteG5Qu2StlRmPBsmraqHL1yp6_uabyaSoD0c1KhOrmRZKGmMrw==)
+[5] [jinftry.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBna-R1qdBy6_oiDSXAuvxpyCYMfnBkL-kZWb6fh21Ozbi4yM-xwbLayNB7G-DlMC1-BTvEEvVrHH0LlYBXza59GSL5fDBud_tMp0gzsXEnU8UtYVImdzbaUwSKTG1x-nuUioP4tCisYgrkVc-hyQoRhT0xohy2z500tBu7JojHLQ=)
+[6] [datasheet.technology](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2fKgpWfOD_gl4CQgsgoJwPNM9dKhsRUyUD4QeFINwNxdE7LvOP77Wk9hRV7nzj7W-QeflKM3-F0D7XXCprKg4MOtgVqN4ji32xCJiP-jq1awFousUgGc3FwpjKFV8Y93mxdagdB912HHpdCBZDBm5ewjwha9gCy1WMkqPboA=)
+[7] [hakur.ru](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJeLb5Q2TV27O9uG21v2BcnCceoWWOm10MwZZ7NnzF1m4tIgzucoO3e6LsacNlloC8mYpiTeio5bB_xnOtL-bQQtgY4rlmdh1b_etLSMQLXitAadPbCxvRl_ncpw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,47 @@
+Command exited with code 1.
+
+Command output:
+At line:1 char:419
++ ... 40_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_sch'; python - << 'EOF'
++                                                                   ~
+Missing file specification after redirection operator.
+At line:1 char:418
++ ... 40_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_sch'; python - << 'EOF'
++                                                                  ~
+The '<' operator is reserved for future use.
+At line:1 char:419
++ ... 40_Noise_Ampilfer\Hardware\LNA_Test\LNA.kicad_sch'; python - << 'EOF'
++                                                                   ~
+The '<' operator is reserved for future use.
+At line:3 char:92
++ ... A_Test\libs\lcsc\symbols\lcsc_imported.kicad_sym').read_text(encoding ...
++                                                                  ~
+Missing ')' in method call.
+At line:3 char:108
++ ... bs\lcsc\symbols\lcsc_imported.kicad_sym').read_text(encoding='utf-8')
++                                                                         ~
+Unexpected token ')' in expression or statement.
+At line:4 char:43
++ syms = re.findall(r'^\t\(symbol "([^"]+)"', s, re.M)
++                                           ~
+Missing argument in parameter list.
+At line:5 char:20
++ print("LCSC_SYMS:", syms)
++                    ~
+Missing expression after ','.
+At line:5 char:21
++ print("LCSC_SYMS:", syms)
++                     ~~~~
+Unexpected token 'syms' in expression or statement.
+At line:5 char:20
++ print("LCSC_SYMS:", syms)
++                    ~
+Missing closing ')' in expression.
+At line:5 char:25
++ print("LCSC_SYMS:", syms)
++                         ~
+Unexpected token ')' in expression or statement.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingFileSpecification
+ 

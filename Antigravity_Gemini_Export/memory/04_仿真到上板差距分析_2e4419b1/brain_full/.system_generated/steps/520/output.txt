@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\GoodUser\.gemini\antigravity\brain\2e4419b1-7f88-47f5-98d0-db3914cfb3a7\scratch\gen_lna_v13_sch.py starting at line 1367 (+1/-1 lines).

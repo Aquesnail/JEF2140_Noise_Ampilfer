@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+Wrote C:\Projects\JEF2140_Noise_Ampilfer\Simulation\No_Virtual_GND\New_3Branch_100k_1M_10M.asc (606 lines, utf-16-le)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\asc_preview_poststage.png (1432x1528)
+Rendered C:\Users\GoodUser\.gemini\antigravity\brain\5c6d5bd0-46ff-4c28-9655-4178169e67e9\asc_preview_full.png (1829x924)
+netlist rc=0
+sim rc=1
+
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Pseudo Transient failed in finding the operating point at 5.99663 s.
+C11 N027 -3V 22碌F
+Csum1 N010 OUT1 220碌F Lser=20nH
+Cg_B1 N008 0 470碌F Rser=0.004 Lser=25nH
+
+

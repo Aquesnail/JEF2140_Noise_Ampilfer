@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+Updated New_3Branch_100k_1M_10M.asc bytes= 51598
+NET meas: {'gain_100k': 70.00157277, 'gain_1m': 69.999514021, 'gain_10m': 52.3623702476}
+CIR meas (key): {'out_100k_1k': 70.00157277, 'out_1m_1k': 69.999514021, 'out_10m_1k': 52.3623702476, 'out_100k_100k': 67.1564591455, 'out_1m_1m': 67.284082243, 'out_10m_10m': 50.8861143076}
+  DIFF gain_100k vs out_100k_1k: net=70.001573 cir=70.001573 diff=0.000000e+00 dB
+  DIFF gain_1m vs out_1m_1k: net=69.999514 cir=69.999514 diff=0.000000e+00 dB
+  DIFF gain_10m vs out_10m_1k: net=52.362370 cir=52.362370 diff=0.000000e+00 dB
+  NET Lfb_: ['Lfb_p6V 6V_FE_FILT N001 1.2µH', 'Lfb_n6V -6V_FE_FILT N012 1.2µH']
+  NET Rfb_: ['Rfb_p6V N001 6V_FE 0.25', 'Rfb_p6Vp 6V_FE_FILT N001 600R', 'Rfb_n6V N012 -6V_FE 0.25', 'Rfb_n6Vp -6V_FE_FILT N012 600R']
+  NET Cfilt_p: ['Cfilt_p22u 6V_FE_FILT 0 22µF Rser=0.3 Lser=2nH', 'Cfilt_p100n 6V_FE_FILT 0 100nF Rser=20m Lser=1nH', 'Cfilt_p10n 6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH']
+  NET Cfilt_n: ['Cfilt_n22u -6V_FE_FILT 0 22µF Rser=0.3 Lser=2nH', 'Cfilt_n100n -6V_FE_FILT 0 100nF Rser=20m Lser=1nH', 'Cfilt_n10n -6V_FE_FILT 0 10nF Rser=20m Lser=0.6nH']
+  NET R_in_u: ['R_in_u1 N015 N014 1K', 'R_in_u15 N040 N039 1K']
+  NET R_in_b2b: ['R_in_b2b N025 N020 680R']
+  NET R_in_b3: ['R_in_b3 B3_INP N032 470R']
+  NET D_b3: ['D_b3p B3_INP 0 BAV99', 'D_b3n 0 B3_INP BAV99']
+  NET Cf_B: ['Cf_B1 N003 N002 120pF', 'Cf_B2a N020 N019 82pF', 'Cf_B2b N022 N021 100pF']

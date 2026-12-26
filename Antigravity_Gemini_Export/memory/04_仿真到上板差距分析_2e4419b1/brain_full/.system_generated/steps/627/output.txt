@@ -1,0 +1,109 @@
+Command exited with code 0.
+
+Command output:
+=== bt.Group signature & methods ===
+class Group(BoardItem):
+    """Represents a group of items on a board
+
+    .. versionadded:: 0.7.0 (KiCad 10.0.0)"""
+
+    def __init__(
+        self,
+        proto: board_types_pb2.Group | None = None,
+    ):
+        self._proto = board_types_pb2.Group()
+
+        if proto is not None:
+            self._proto.CopyFrom(proto)
+
+        self._item_ids = self._proto.items
+        self._unwrapped_items: Sequence[Item] | None = None
+
+    @property
+    def id(self) -> KIID:
+        return self._proto.id
+
+    @property
+    def name(self) -> str:
+        return self._proto.name
+
+    @property
+    def items(self) -> Sequence[Item]:
+        return self._unwrapped_items if self._unwrapped_items else []
+
+    @items.setter
+    def items(self, items: Sequence[Item]):
+        """Sets the items in the group, replacing any existing items"""
+        del self._proto.items[:]
+        self._unwrapped_items = items
+        for item in items:
+            self._proto.items.append(item.id)
+
+    def __repr__(self) -> str:
+        return f"Group(id={self.id}, items={self.items})"
+
+    @property
+    def locked(self) -> bool:
+        """
+        .. versionadded:: 0.9.0 (KiCad 10.0.7)"""
+        return self._proto.locked == LockedState.LS_LOCKED
+
+    @locked.setter
+    def locked(self, locked: bool):
+        self._proto.locked = {
+            True: LockedState.LS_LOCKED,
+            False: LockedState.LS_UNLOCKED,
+        }.get(locked, LockedState.LS_UNLOCKED)
+
+    @property
+    def lib_id(self) -> LibraryIdentifier:
+        """The design block identifier for groups linked to a design block library entry
+
+        .. versionadded:: 0.9.0 (KiCad 10.0.7)"""
+        return LibraryIdentifier(proto_ref=self._proto.lib_id)
+
+    @lib_id.setter
+    def lib_id(self, lib_id: LibraryIdentifier):
+        self._proto.lib_id.CopyFrom(lib_id.proto)
+
+    @property
+    def parent(self) -> KIID | None:
+        """The ID of the parent container for this item (such as a Board or Footprint), if any.
+        Read-only; item parents can only be changed by add/remove calls on the parent container.
+
+        .. versionadded:: 0.8.0 (KiCad 10.0.6)"""
+        return self._proto.parent if self._proto.HasField("parent") else None
+
+Unplaced footprints (217): x=[42.5, 151.2], y=[128.0, 217.7]
+
+=== FE_CH1 (2xx) true bounding boxes (at current angle) ===
+  C201   (10pF C0G       ) ang=  0.0  size= 1.87 x  0.97 mm
+  C202   (3.9pF C0G      ) ang=  0.0  size= 1.87 x  0.97 mm
+  C203   (10uF 16V       ) ang=  0.0  size= 4.71 x  2.15 mm
+  C204   (10uF 16V       ) ang=  0.0  size= 4.71 x  2.15 mm
+  C205   (10uF 16V       ) ang=  0.0  size= 4.71 x  2.15 mm
+  C206   (10nF C0G       ) ang=  0.0  size= 1.87 x  0.97 mm
+  C207   (10uF 16V       ) ang=  0.0  size= 4.71 x  2.15 mm
+  C208   (10uF 16V       ) ang=  0.0  size= 4.71 x  2.15 mm
+  C209   (100nF C0G      ) ang=  0.0  size= 4.65 x  2.35 mm
+  C210   (10nF C0G       ) ang=  0.0  size= 1.87 x  0.97 mm
+  C211   (100nF C0G      ) ang=  0.0  size= 4.65 x  2.35 mm
+  C212   (10nF C0G       ) ang=  0.0  size= 1.87 x  0.97 mm
+  JP201  (VG_SEL         ) ang=  0.0  size= 4.65 x  2.83 mm
+  Q201   (JFE2140D       ) ang=  0.0  size= 7.45 x  5.58 mm
+  Q202   (MMBFJ309       ) ang=  0.0  size= 3.00 x  3.21 mm
+  Q203   (MMBFJ309       ) ang=  0.0  size= 3.00 x  3.21 mm
+  Q204   (BCM847BS       ) ang=  0.0  size= 2.95 x  2.51 mm
+  R201   (10R MELF       ) ang=  0.0  size= 5.05 x  2.35 mm
+  R202   (10R MELF       ) ang=  0.0  size= 5.05 x  2.35 mm
+  R203   (390R MELF      ) ang=  0.0  size= 5.05 x  2.35 mm
+  R204   (1.3K 0.1% MELF ) ang=  0.0  size= 5.05 x  2.35 mm
+  R205   (1.3K 0.1% MELF ) ang=  0.0  size= 5.05 x  2.35 mm
+  R206   (7.5K           ) ang=  0.0  size= 3.01 x  1.51 mm
+  R207   (4.53K          ) ang=  0.0  size= 3.01 x  1.51 mm
+  R208   (1K             ) ang=  0.0  size= 3.01 x  1.51 mm
+  R209   (10R            ) ang=  0.0  size= 3.01 x  1.51 mm
+  R210   (1.15K          ) ang=  0.0  size= 3.01 x  1.51 mm
+  R211   (10K            ) ang=  0.0  size= 3.01 x  1.51 mm
+  R212   (1K             ) ang=  0.0  size= 3.01 x  1.51 mm
+  U201   (OPA1612AxD     ) ang=  0.0  size= 7.45 x  5.58 mm

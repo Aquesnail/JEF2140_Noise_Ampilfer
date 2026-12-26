@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+=== 新方案_PSRR_JFET失配扫描\PSRR_JFET_Mismatch_WorstCase.cir ===
+   .lib ..\新方案_三路分级后级_100k_1M_10M\BCM847.lib
+   .lib ..\新方案_三路分级后级_100k_1M_10M\jfex140.lib
+   .lib ..\新方案_三路分级后级_100k_1M_10M\OPA161x.LIB
+   .lib ..\新方案_三路分级后级_100k_1M_10M\OPA843_LT2410.lib
+   .loadbias ..\新方案_三路分级后级_100k_1M_10M\3V_VGND_JFET_FILTER_BJT.txt
+=== 新方案_三路分级后级_100k_1M_10M\New_3Branch_100k_1M_10M.cir ===
+   .lib C:\Users\16879\AppData\Local\LTspice\lib\cmp\standard.jft
+   .lib BCM847.lib
+   .lib jfex140.lib
+   .lib OPA161x.LIB
+   .lib OPA843_LT2410.lib
+   .loadbias 3V_VGND_JFET_FILTER_BJT.txt
+=== 新方案_三路分级后级_100k_1M_10M\New_3Branch_Noise_Breakdown.cir ===
+   .lib BCM847.lib
+   .lib jfex140.lib
+   .lib OPA161x.LIB
+   .lib OPA843_LT2410.lib
+   .loadbias 3V_VGND_JFET_FILTER_BJT.txt
+=== 新方案_三路分级后级_100k_1M_10M\New_3Branch_with_7V_RC_Filter.cir ===
+   .lib C:\Users\16879\AppData\Local\LTspice\lib\cmp\standard.jft
+   .lib BCM847.lib
+   .lib jfex140.lib
+   .lib OPA161x.LIB
+   .lib OPA843_LT2410.lib
+   .loadbias 3V_VGND_JFET_FILTER_BJT.txt

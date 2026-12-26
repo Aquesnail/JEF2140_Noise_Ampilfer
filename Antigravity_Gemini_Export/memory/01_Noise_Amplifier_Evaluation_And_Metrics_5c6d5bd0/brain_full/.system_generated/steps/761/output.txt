@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+?? Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.net
+---REMOTE---
+origin	git@github.com:Aquesnail/JEF2140_Noise_Ampilfer.git (fetch)
+origin	git@github.com:Aquesnail/JEF2140_Noise_Ampilfer.git (push)
+---BRANCHES---
+  backup/pre-reorg-20261219 0d86696 Add HANDOFF_CONTEXT.md and new 3-branch post-stage simulation
+* main                      8849169 [ahead 12] sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+  sim/v1-supply-change      044b6e8 sim(v1): archive deprecated LTspice, centralize models/ (KF=0.2e-18), version 粗改供电电源
+  sim/v2-no-out4            aa785ca sim(v2): 粗改供电电源_取消同相放大OUT4 (KF=0.2e-18)
+  sim/v3-low-id-high-rd     612a6a1 sim(v3): 粗改供电电源_减小jfet电流，提高Rd (KF=0.04e-18)
+  sim/v4-psrr-measure       25f4147 sim(v4): 粗改供电电源_减小jfet电流，提高Rd_测量PSRR (KF=0.04e-18)
+  sim/v5-3branch            6994d31 sim(v5): add MMBFJ309 cascode mismatch evaluation (DC/AC/Noise/PSRR)
+  sim/v6-rd1k5-opa1612buf   586c827 sim(v6): Rd=1.5K+VG=0.88V, B2 2x OPA1612 cascade, B3 OPA1612 buffer + OPA843
+  sim/v7-real-loads         7d79eca sim(v7): add 50R OUT_10M source termination and archive evaluation report docs
+  sim/v8-input-ac-coupling  71d9106 sim(v8): add 4x2.2uF film input DC-blocking, precharge, signal relay, and BAV199 clamp
+  sim/v9-signoff            8849169 sim(v9): integrate +7V 22R RC decoupling and realistic Cg_B ESR, refresh bias and sign off
+---TAGS---
+backup-pre-reorg-20261219
+sim-v8-baseline
+sim-v9-signoff

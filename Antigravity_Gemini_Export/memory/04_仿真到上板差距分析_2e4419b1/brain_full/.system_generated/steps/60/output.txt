@@ -1,0 +1,40 @@
+Duration: 3m6s
+Command exited with code 0.
+
+Command output:
+=== TEST 1: OVERLOAD & FULL-SCALE INPUT CURRENTS / OPA843 V_id ===
+  3.5mV_10k : I(U_B2b:IN+)=  2.35mA | Vid(B2b)=0.59V | Vid(OPA843)=0.00V | I_b1= 0.00mA I_b2a= 0.00mA I_buf= 0.00mA
+  10mV_10k  : I(U_B2b:IN+)= 24.43mA | Vid(B2b)=1.22V | Vid(OPA843)=0.46V | I_b1= 0.00mA I_b2a= 0.00mA I_buf= 0.00mA
+  100mV_10k : I(U_B2b:IN+)= 27.46mA | Vid(B2b)=1.37V | Vid(OPA843)=3.16V | I_b1= 4.26mA I_b2a= 3.67mA I_buf= 0.00mA
+  1V_10k    : I(U_B2b:IN+)= 35.55mA | Vid(B2b)=1.76V | Vid(OPA843)=3.19V | I_b1= 6.00mA I_b2a= 5.43mA I_buf= 1.14mA
+
+=== TEST 2: +-6V_FE POWER-OFF C3/C11 DUMP INTO U1/U15 IN+ ===
+  sym_5ms               : peak I(U1:IN+)=  47.97 mA (abs max 10mA!) | peak I(R_in_b1)= 3.69 mA
+  sym_1ms               : peak I(U1:IN+)= 105.61 mA (abs max 10mA!) | peak I(R_in_b1)= 4.63 mA
+  pos_drops_first_5ms   : peak I(U1:IN+)=   0.00 mA (abs max 10mA!) | peak I(R_in_b1)= 6.00 mA
+  pos_drops_first_1ms   : peak I(U1:IN+)=   0.09 mA (abs max 10mA!) | peak I(R_in_b1)= 6.00 mA
+
+=== TEST 3: UNTESTED POST-STAGE LOOP STABILITY (U_B3 OPA843, U_B1+Cf, U_B2a/b) ===
+  U_B3 (OPA843) C_fb=0f  : T@1k=81.0dB UGF=27.93MHz PM=84.08deg GM=21.879665018251877
+  U_B3 (OPA843) C_fb=2pF : T@1k=81.0dB UGF=27.91MHz PM=82.20deg GM=22.438409620323814
+  U_B3 (OPA843) C_fb=4pF : T@1k=81.0dB UGF=27.85MHz PM=80.33deg GM=17.015804076061947
+  U_B1 (no Cf)            : T@1k=61.1dB UGF=1.13MHz PM=81.75deg GM=none
+  U_B1 (Cf_B1=200pF)      : T@1k=61.1dB UGF=22.27MHz PM=65.16deg GM=none
+  U_B1 (Cf_B1=200pF+2pF)  : T@1k=61.1dB UGF=22.20MHz PM=64.64deg GM=none
+  U_B2a (no Cf)           : T@1k=79.1dB UGF=7.13MHz PM=61.07deg GM=none
+  U_B2a (Cf=180pF ~1MHz)  : T@1k=79.1dB UGF=25.16MHz PM=61.24deg GM=none
+  U_B2b (no Cf)           : T@1k=81.0dB UGF=7.76MHz PM=62.92deg GM=none
+  U_B2b (Cf=220pF ~1MHz)  : T@1k=81.0dB UGF=28.35MHz PM=93.11deg GM=none
+
+=== TEST 4: INDUCTIVE SOURCE / PROBE LEAD RESONANCE (Rs=5R + L_lead) ===
+  Rs=5R, L=0    : OUT_10M peak= +0.01 dB @  0.81 MHz | VIN_INT peak=+0.05 dB
+  Rs=5R, L=200nH: OUT_10M peak= +0.01 dB @  0.98 MHz | VIN_INT peak=+15.28 dB
+  Rs=5R, L=500nH: OUT_10M peak= +0.69 dB @ 24.55 MHz | VIN_INT peak=+19.75 dB
+  Rs=5R, L=1uH  : OUT_10M peak=+14.88 dB @ 17.38 MHz | VIN_INT peak=+25.66 dB
+
+=== TEST 5: REALISTIC HIGH-gm SHALLOW-VTO JFE2140 (VTO=-0.6V, BETA=55.6m) + 0C + C2=3.65pF ===
+  Shallow-VTO Hi-gm (BETA=55.6m, 0C, C2=3.65p, C10=0.2p): UGF=13.80MHz, PM=36.44 deg
+
+=== TEST 6: OUT-OF-BAND SWITCHING RIPPLE (500kHz/1MHz) ON OUT_100K ===
+  2mV_500kHz  : B1_AMP=[-4.48,+4.43]V | B2b_OUT=[-4.69,+4.68]V | OUT_100K DC_shift=-45.62mV p2p=2185.9mV
+  5mV_1MHz    : B1_AMP=[-4.39,+4.41]V | B2b_OUT=[-4.30,+4.60]V | OUT_100K DC_shift=+495.22mV p2p=913.3mV

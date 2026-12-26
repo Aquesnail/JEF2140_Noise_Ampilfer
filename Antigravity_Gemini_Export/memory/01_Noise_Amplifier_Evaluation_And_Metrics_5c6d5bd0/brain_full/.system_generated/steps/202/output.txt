@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Kept 460/493 nodeset entries
+named-bias sim rc=0
+
+gain_100k: mag(V(OUT_100K))=(70.0046961679dB,0掳) at 1000
+gain_1m: mag(V(OUT_1M))=(70.0049573768dB,0掳) at 1000
+gain_10m: mag(V(OUT_10M))=(58.3890280536dB,0掳) at 1000
+
+

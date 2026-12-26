@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+netlist rc: 0 
+pdf rc: 0 
+components=222, unique_refs=222, dups=[], missing_fp=[]
+
+=== Key component pin->net audit ===
+  J101 : 1->/01_Input_Protect/VIN_RAW, 2->GND
+  R101 : 1->/01_Input_Protect/VIN_RAW, 2->/01_Input_Protect/VIN_LIM
+  R106 : 1->/01_Input_Protect/VIN_AC, 2->/01_Input_Protect/VIN_AC_ISO
+  J102 : 1->/01_Input_Protect/VIN_DIR_RAW, 2->GND
+  R108 : 1->/01_Input_Protect/VIN_DIR_RAW, 2->/01_Input_Protect/VIN_DIRECT
+  D104 : 1->GND, 2->GND, 3->/01_Input_Protect/VIN_DIRECT
+  R109 : 1->/01_Input_Protect/VIN_DIRECT, 2->GND
+  K102 : 11->VIN_INT, 12->/01_Input_Protect/VIN_DIRECT, 14->/01_Input_Protect/VIN_AC_ISO, 21->VIN_INT, 22->/01_Input_Protect/VIN_DIRECT, 24->/01_Input_Protect/VIN_AC_ISO, A1->K2_COIL_P, A2->K2_COIL_N
+  R107 : 1->VIN_INT, 2->GND
+  D103 : 1->GND, 2->GND, 3->VIN_INT
+
+AC_ISO=/01_Input_Protect/VIN_AC_ISO, DIRECT=/01_Input_Protect/VIN_DIRECT, VIN_INT=VIN_INT
+VIN_INT nodes: [('D103', '3'), ('K102', '11'), ('K102', '21'), ('R107', '1'), ('R201', '1'), ('R301', '1')]
+process kicad.exe: not running
+process eeschema.exe: not running

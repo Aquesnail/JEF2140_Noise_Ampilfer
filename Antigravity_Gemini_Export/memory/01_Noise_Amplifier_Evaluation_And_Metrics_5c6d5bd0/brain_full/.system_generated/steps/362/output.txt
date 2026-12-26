@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+=== AC ALL-OPA1612 rc= 1 ===
+=== NOISE OUT_100K rc=0 ===
+  n_1: V(inoise)=1.99930871858e-09 at 1
+  n_10: V(inoise)=1.30794042263e-09 at 10
+  n_100: V(inoise)=1.22098131605e-09 at 100
+  n_1k: V(inoise)=1.21194654312e-09 at 1000
+  n_100k: V(inoise)=1.21095089511e-09 at 100000
+  n_1m: V(inoise)=1.211164391e-09 at 1000000
+  n_10m: V(inoise)=1.22585819273e-09 at 10000000
+=== NOISE OUT_1M rc=0 ===
+  n_1: V(inoise)=2.0000157086e-09 at 1
+  n_10: V(inoise)=1.30792376929e-09 at 10
+  n_100: V(inoise)=1.22095089594e-09 at 100
+  n_1k: V(inoise)=1.21191501279e-09 at 1000
+  n_100k: V(inoise)=1.21091925376e-09 at 100000
+  n_1m: V(inoise)=1.21112864182e-09 at 1000000
+  n_10m: V(inoise)=1.22586785167e-09 at 10000000
+=== NOISE OUT_10M_G2 rc=0 ===
+  n_1: V(inoise)=2.00356464752e-09 at 1
+  n_10: V(inoise)=1.31062549702e-09 at 10
+  n_100: V(inoise)=1.22299181893e-09 at 100
+  n_1k: V(inoise)=1.21388421537e-09 at 1000
+  n_100k: V(inoise)=1.21288046273e-09 at 100000
+  n_1m: V(inoise)=1.21309418066e-09 at 1000000
+  n_10m: V(inoise)=1.22721888207e-09 at 10000000

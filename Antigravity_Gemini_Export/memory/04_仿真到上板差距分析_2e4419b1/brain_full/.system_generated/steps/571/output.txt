@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+=== Relay:Omron_G6KU-2 ===
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AttributeError: 'PinInfo' object has no attribute 'angle'

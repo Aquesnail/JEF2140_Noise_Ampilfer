@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+[Transistor_FET.kicad_sym:JFE2140D] extends=None fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+   pin 1    (                ) passive      at=(2.54 -5.08 90)
+   pin 2    (                ) passive      at=(2.54 5.08 270)
+   pin 4    (                ) input        at=(-5.08 0 0)
+   pin 5    (                ) passive      at=(2.54 -5.08 90)
+   pin 6    (                ) passive      at=(2.54 5.08 270)
+   pin 8    (                ) input        at=(-5.08 0 0)
+   pin 3    (VCH             ) passive      at=(0 10.16 270)
+   pin 7    (VCL             ) passive      at=(0 -10.16 90)
+[Amplifier_Operational.kicad_sym:OPA1612AxD] extends=LM2904 fp=
+[Amplifier_Operational.kicad_sym:OPA843xD] extends=OPA333xxD fp=Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+[Transistor_BJT.kicad_sym:BC847BS] extends=Q_Dual_NPN_NPN_E1B1C2E2B2C1 fp=Package_TO_SOT_SMD:SOT-363_SC-70-6
+[Diode.kicad_sym:BAV99] extends=None fp=Package_TO_SOT_SMD:SOT-23
+   pin 1    (K               ) passive      at=(-7.62 0 0)
+   pin 2    (A               ) passive      at=(7.62 0 180)
+   pin 3    (K               ) passive      at=(0 -5.08 90)
+[Diode.kicad_sym:1N4007] extends=1N4001 fp=Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+[Diode.kicad_sym:US1M] extends=1N4001 fp=Diode_SMD:D_SMA
+[Relay.kicad_sym:Omron_G6KU-2] extends=Relay_DPDT_Latching_1coil fp=Relay_THT:Relay_DPDT_Omron_G6K-2P-Y
+[lcsc_imported.kicad_sym:MMBFJ309LT1G] extends=None fp=lcsc_footprints:C58012_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR
+   pin 1    (D               ) unspecified  at=(3.81 -5.08 90)
+   pin 3    (G               ) unspecified  at=(-3.81 -0.0 0)
+   pin 2    (S               ) unspecified  at=(3.81 5.08 270)
+[lcsc_imported.kicad_sym:LBAV199LT1G] extends=None fp=lcsc_footprints:C12740_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR
+   pin 1    (1               ) unspecified  at=(-5.08 -10.16 90)
+   pin 2    (2               ) unspecified  at=(5.08 -10.16 90)
+   pin 3    (3               ) unspecified  at=(0.0 10.16 270)
+[lcsc_imported.kicad_sym:116B] extends=None fp=lcsc_footprints:C53330308_SOT-23-6_L2_9-W1_7-P0_95-LS2_8-BL
+   pin 1    (OUT2            ) unspecified  at=(-11.43 2.54 0)
+   pin 2    (GND             ) unspecified  at=(-11.43 -0.0 0)
+   pin 3    (IN2             ) unspecified  at=(-11.43 -2.54 0)
+   pin 4    (IN1             ) unspecified  at=(11.43 -2.54 180)
+   pin 5    (VDD             ) unspecified  at=(11.43 -0.0 180)
+   pin 6    (OUT1            ) unspecified  at=(11.43 2.54 180)
+[lcsc_imported.kicad_sym:HR73L33V] extends=None fp=lcsc_footprints:C54560861_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR
+   pin 3    (VOUT            ) unspecified  at=(10.16 -0.0 180)
+   pin 2    (VIN             ) unspecified  at=(-10.16 -0.0 0)
+   pin 1    (GND             ) unspecified  at=(-10.16 2.54 0)
+[lcsc_imported.kicad_sym:HR73L50V] extends=None fp=lcsc_footprints:C54560862_SOT-89-3_L4_5-W2_4-P1_50-LS4_0-BR
+   pin 3    (VOUT            ) unspecified  at=(10.16 -0.0 180)
+   pin 2    (VIN             ) unspecified  at=(-10.16 -0.0 0)
+   pin 1    (GND             ) unspecified  at=(-10.16 2.54 0)
+=== CHECK FOOTPRINTS ===
+  OK   Package_SO.pretty/MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm.kicad_mod
+  OK   Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod
+  OK   Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod
+  OK   Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod
+  OK   Diode_SMD.pretty/D_SMA.kicad_mod
+  OK   Relay_SMD.pretty/Relay_DPDT_Omron_G6K-2F-Y.kicad_mod
+  OK   Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod
+  OK   Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod
+  OK   Resistor_SMD.pretty/R_MiniMELF_MMA-0204.kicad_mod
+  OK   Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod
+  OK   Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod
+  OK   Inductor_SMD.pretty/L_0603_1608Metric.kicad_mod
+  OK   Capacitor_THT.pretty/CP_Radial_D8.0mm_P3.50mm.kicad_mod
+  OK   Capacitor_THT.pretty/CP_Radial_D10.0mm_P5.00mm.kicad_mod
+  MISS Capacitor_THT.pretty/C_Rect_L10.0mm_W4.0mm_P7.50mm_FKS3_FKP3_MKS4.kicad_mod
+  OK   Connector_Coaxial.pretty/SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount.kicad_mod
+  OK   Connector_JST.pretty/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod
+  OK   Connector_PinHeader_2.54mm.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod
+  OK   Button_Switch_SMD.pretty/SW_SPST_CK_RS282G05A3.kicad_mod
+  OK   Jumper.pretty/SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod
