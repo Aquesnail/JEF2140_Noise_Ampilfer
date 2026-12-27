@@ -29,6 +29,9 @@ Enforce linear left-to-right signal flow and strict domain isolation:
   - **Stability Critical Return**: Place `C206/C306` (`10nF C0G`) directly between `U201/U301` pin 5 and pin 4 (`-6V_FE_FILT`) with a direct local return (do not route via distant power plane). Place `C213/C313` (`47pF C0G`) tight across `U201/U301` pin 7–pin 6 and `R213/R313` (`1K`) right at `U201/U301` pin 6 (`BC847` tail-servo local HF feedback, `PM ≥ 80°` across BJT corners).
 - **Zone C — Summing & 3-Branch Post-Stage (Center-Right to Right Edge)**:
   - Keep `VSUM` (`R401/R402/R403/R404/R408/R415/R420`) as a compact star node.
+  - **Branch 1 (`U401A/B` 3rd-Order Butterworth `OUT_100K`, v15)**:
+    - Place `R422/R423` (`1.43K 1% 0402`), `C430` (`2.2nF C0G 0402`), and `C431` (`560pF C0G 0402`) tight to `U401` pins 5–7 (short loop across `C430`, direct via to L2 `GND` on `C431`).
+    - Place `R407` (`160R 0603`) and `C410` (`1nF C0G 0402`) directly at `J401` (`OUT_100K`) edge to isolate cable capacitance and block HF bypass around the Sallen-Key stage.
   - **800 MHz Danger Zone (`U404` OPA843 + `J403` OUT_10M)**:
     - Add L2/L3 copper **Keepout (plane void)** directly under `U404` pins 2, 3, 6 and feedback pads (`R417`, `R418`, `D402`) to minimize stray capacitance (<0.5 pF).
     - Place `C427` and `C429` (`10nF 0402`) <1.5 mm from `U404` pins 7 and 4; place `C426/C428` (`100nF 1206`) immediately behind them.

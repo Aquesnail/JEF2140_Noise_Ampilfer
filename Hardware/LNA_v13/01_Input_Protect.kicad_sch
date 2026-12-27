@@ -8863,7 +8863,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "2.2R"
 			(at 60.96 196.088 90)
 			(show_name no)
 			(do_not_autoplace no)
