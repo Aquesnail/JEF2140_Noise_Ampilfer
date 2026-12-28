@@ -34,6 +34,7 @@
 | `Simulation/No_Virtual_GND/New_3Branch_100k_1M_10M.asc` / `.cir` | **`v15` 终版仿真图形与主网表**（`.asc ↔ .cir` `1 Hz – 100 MHz` 801 点 `max \|ΔdB\| = 3.908e-13 dB`） |
 | `Simulation/No_Virtual_GND/pm6_pm5_bias_named.txt` | 具名节点偏置文件（加速 `.op` 收敛） |
 | `Simulation/No_Virtual_GND/docs/V15_Freeze_Report.md` | **`v15` 封板报告（首选入口：全量 10 项签核、3 阶巴特沃斯升级、KiCad 签核、Layout 铁律）** |
+| `Simulation/No_Virtual_GND/docs/Iteration_Summary_v14_to_v15.md` | **`v14 → v15` 迭代总结与工程问答复盘（完整改进明细 + 12 个核心问题物理/仿真裁决全集）** |
 | `Simulation/No_Virtual_GND/tests/signoff_v15/verify_v15.py` | **`v15` 终版一键可复现校验脚本**（含 8 环 Tian、宽带噪声、SMPS 纹波与 `U_B1_SK` 低温电流，零污染） |
 | `Simulation/No_Virtual_GND/docs/V14_Freeze_Report.md` | `v14` 封板报告（输入升级 + `GAQY221S` 自动快放 + 单管 `BC847` 方案 A） |
 | `Simulation/No_Virtual_GND/tests/bjt_corner_v14/` | `v14` 单管 `BC847` 全工艺角验证脚本与报告（`run_bjt_corner_v14.py` + `BJT_CORNER_V14_RESULTS.md`） |

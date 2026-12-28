@@ -3,7 +3,7 @@
 > **封版日期**：2026-12-27
 > **封版基线**：主网表 [New_3Branch_100k_1M_10M.cir](../New_3Branch_100k_1M_10M.cir) & 图形原理图 [New_3Branch_100k_1M_10M.asc](../New_3Branch_100k_1M_10M.asc) + 唯一活 KiCad 10 工程 [Hardware/LNA_v13/](../../../Hardware/LNA_v13/)（`rev v15`，7 张分层图纸，**ERC `0` error**，**230 器件**）。
 > **复现脚本**：[tests/signoff_v15/verify_v15.py](../tests/signoff_v15/verify_v15.py)（全量 10 项签核） | [tests/bjt_corner_v14/run_bjt_corner_v14.py](../tests/bjt_corner_v14/run_bjt_corner_v14.py)（单管 `BC847` 全工艺角验证；临时产物均落 `.claude/scratch/`，零仓库污染）。
-> **关联文档**：[HANDOFF_CONTEXT.md](../../../HANDOFF_CONTEXT.md) | [V14_Freeze_Report.md](V14_Freeze_Report.md) | [V14_Layout_Passives_And_TailServo_Notes.md](V14_Layout_Passives_And_TailServo_Notes.md) | [BJT_CORNER_V14_RESULTS.md](../tests/bjt_corner_v14/BJT_CORNER_V14_RESULTS.md) | [V13_R3_Final_Freeze_Report.md](V13_R3_Final_Freeze_Report.md)
+> **关联文档**：[HANDOFF_CONTEXT.md](../../../HANDOFF_CONTEXT.md) | [Iteration_Summary_v14_to_v15.md](Iteration_Summary_v14_to_v15.md) | [V14_Freeze_Report.md](V14_Freeze_Report.md) | [V14_Layout_Passives_And_TailServo_Notes.md](V14_Layout_Passives_And_TailServo_Notes.md) | [BJT_CORNER_V14_RESULTS.md](../tests/bjt_corner_v14/BJT_CORNER_V14_RESULTS.md) | [V13_R3_Final_Freeze_Report.md](V13_R3_Final_Freeze_Report.md)
 
 ---
 

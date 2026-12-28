@@ -7,6 +7,7 @@
 > **🔴 阻塞画板：OPA843 差分输入低温超绝对最大值（定版自带隐患 + 钳位修法）**：[docs/V13_ColdTemp_AbsMax_Hazard.md](docs/V13_ColdTemp_AbsMax_Hazard.md)  
 > **精简审查（防御性堆料反向验证，只读分析未改动仿真）**：[docs/V13_Simplification_Review.md](docs/V13_Simplification_Review.md)  
 > **`v1 → v13` 迭代汇总与进度**：[docs/Iteration_Summary_v1_to_v13.md](docs/Iteration_Summary_v1_to_v13.md)  
+> **`v1 → v9` 会话复盘与问题总结**：[docs/Session_Retrospective_v1_to_v9.md](docs/Session_Retrospective_v1_to_v9.md)  
 > **`v13` 自包含全量 Signoff**：[tests/signoff_v13/SIGNOFF_V13_RESULTS.md](tests/signoff_v13/SIGNOFF_V13_RESULTS.md)  
 > **`v13` P1 包络与 BOM 红线**：[tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md](tests/p1_envelope_v13/P1_ENVELOPE_V13_RESULTS.md)  
 > **历史封版**：[docs/V12_Freeze_Report.md](docs/V12_Freeze_Report.md) | [tests/signoff_v12/SIGNOFF_V12_RESULTS.md](tests/signoff_v12/SIGNOFF_V12_RESULTS.md) | [docs/V11_Freeze_Report.md](docs/V11_Freeze_Report.md) | [tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md](tests/rail_pm6_pm5/RAIL_PM6_PM5_RESULTS.md) | [tests/signoff_v8/SIGNOFF_V8_RESULTS.md](tests/signoff_v8/SIGNOFF_V8_RESULTS.md)  
