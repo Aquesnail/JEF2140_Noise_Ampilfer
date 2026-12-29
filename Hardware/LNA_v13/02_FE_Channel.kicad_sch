@@ -1985,8 +1985,8 @@
 		(uuid "0818e526-ef2c-55eb-a657-c510b06ef178")
 	)
 	(rectangle
-		(start 314.96 15.24)
-		(end 398.78 256.54)
+		(start 147.32 15.24)
+		(end 231.14 256.54)
 		(stroke
 			(width 0.254)
 			(type dash)

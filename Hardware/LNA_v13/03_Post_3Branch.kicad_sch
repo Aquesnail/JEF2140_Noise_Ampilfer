@@ -2623,12 +2623,6 @@
 		(uuid "f85771be-662f-5c25-9e8d-503a3a186d6e")
 	)
 	(junction
-		(at 119.38 274.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "012e1ca3-e765-52e6-bd68-251c792238b9")
-	)
-	(junction
 		(at 218.44 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3130,16 +3124,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 274.32) (xy 111.76 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36ef2020-a6d8-5970-b7a5-8e5160db71bf")
-	)
-	(wire
-		(pts
 			(xy 63.5 88.9) (xy 63.5 76.2)
 		)
 		(stroke
@@ -3407,16 +3391,6 @@
 			(type default)
 		)
 		(uuid "605aa846-493d-4907-a704-49dcca95dfa9")
-	)
-	(wire
-		(pts
-			(xy 127 266.7) (xy 127 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61ef953c-f8c3-5e8a-821f-de49abd5167c")
 	)
 	(wire
 		(pts
@@ -3697,16 +3671,6 @@
 			(type default)
 		)
 		(uuid "87c975ad-6485-58c0-9ce9-40a9dfd36a48")
-	)
-	(wire
-		(pts
-			(xy 127 274.32) (xy 111.76 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "882fd8bb-d84e-5334-87f1-14f4d14e7bff")
 	)
 	(wire
 		(pts
@@ -4557,16 +4521,6 @@
 			(type default)
 		)
 		(uuid "f5c7f45a-eb35-4d98-aba0-98fe37d1a41e")
-	)
-	(wire
-		(pts
-			(xy 119.38 243.84) (xy 119.38 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f62ecadb-f1aa-5859-820d-e8bb04f3056d")
 	)
 	(wire
 		(pts
@@ -5644,83 +5598,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 119.38 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1415f7ca-5653-5370-9b01-e2634c2acac0")
-		(property "Reference" "#PWR03010"
-			(at 119.38 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 119.38 278.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7f3eac9-ae9e-5970-a758-9bacde7e455f")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "#PWR03010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 71.12 137.16 90)
 		(unit 1)
@@ -5795,6 +5672,103 @@
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "R409")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA1612AxD")
+		(at 68.58 243.84 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "156d6138-170e-49a8-9be8-fced07d73d46")
+		(property "Reference" "U403"
+			(at 68.58 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA1612AxD"
+			(at 68.58 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 68.58 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa1612.pdf"
+			(at 68.58 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual SoundPlus High Performance, Bipolar-Input Audio Operational Amplifiers, SOIC-8"
+			(at 68.58 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "501891a5-b652-407f-99fb-03e8bc1405a2")
+		)
+		(pin "6"
+			(uuid "255bca6a-7996-49d8-ab97-55bd73afa57d")
+		)
+		(pin "7"
+			(uuid "85ece942-113a-483c-82d8-a6fb2ea48a0e")
+		)
+		(pin "1"
+			(uuid "16fcdd4f-3d6d-490f-847c-23abd11cd26f")
+		)
+		(pin "2"
+			(uuid "a3cefd9b-da8e-40e3-b108-69445f12076c")
+		)
+		(pin "3"
+			(uuid "5bdc85a1-4993-474b-826a-892a086ab1db")
+		)
+		(pin "4"
+			(uuid "27f87082-2af5-4cf8-acc9-d87ca095a9e6")
+		)
+		(pin "8"
+			(uuid "ca8bcc88-53af-4b1c-aac6-96958d137dac")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
+					(reference "U403")
+					(unit 2)
 				)
 			)
 		)
@@ -7616,7 +7590,7 @@
 				)
 			)
 		)
-		(property "Value" "220R MELF"
+		(property "Value" "220R 1%"
 			(at 99.06 246.888 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +7600,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_MiniMELF_MMA-0204"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -7648,7 +7622,7 @@
 				)
 			)
 		)
-		(property "Description" "P0-3: reused Rsum 220R value for low OPA843 1/f current noise"
+		(property "Description" "OPA843 input series current-limit resistor (0402 1% thin-film, <=10mA/22mW max overload)"
 			(at 99.06 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -7767,88 +7741,6 @@
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "U401")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAV99")
-		(at 119.38 266.7 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "584ff8e8-a954-524f-a015-2c6845fbe964")
-		(property "Reference" "D401"
-			(at 119.38 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV99"
-			(at 119.38 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 119.38 266.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
-			(at 119.38 266.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Anti-parallel clamp to GND (protects OPA843 +-1.2V Vid abs max)"
-			(at 119.38 266.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3f0a7d3-0ec4-5b93-a759-2f64b92f367a")
-		)
-		(pin "2"
-			(uuid "80303b82-9e02-5041-8d77-ad8060d4483e")
-		)
-		(pin "3"
-			(uuid "dc825893-3b47-5f06-9eb9-ecf8da675a31")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "D401")
-					(unit 1)
 				)
 			)
 		)
@@ -10001,103 +9893,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:OPA1612AxD")
-		(at 266.7 246.38 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aae66f00-eb76-5c8d-a2ed-43f4ded706eb")
-		(property "Reference" "U403"
-			(at 266.7 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1612AxD"
-			(at 266.7 255.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 266.7 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa1612.pdf"
-			(at 266.7 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual SoundPlus High Performance, Bipolar-Input Audio Operational Amplifiers, SOIC-8"
-			(at 266.7 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "3e38dfda-2eb8-5555-a584-45a606c9cbe3")
-		)
-		(pin "6"
-			(uuid "c1bdaacf-fe09-5417-8fdb-96972372a7b9")
-		)
-		(pin "7"
-			(uuid "24431e7f-03ff-529c-86e8-6a63c564dea3")
-		)
-		(pin "1"
-			(uuid "16fcdd4f-3d6d-490f-847c-23abd11cd26f")
-		)
-		(pin "2"
-			(uuid "a3cefd9b-da8e-40e3-b108-69445f12076c")
-		)
-		(pin "3"
-			(uuid "5bdc85a1-4993-474b-826a-892a086ab1db")
-		)
-		(pin "4"
-			(uuid "27f87082-2af5-4cf8-acc9-d87ca095a9e6")
-		)
-		(pin "8"
-			(uuid "ca8bcc88-53af-4b1c-aac6-96958d137dac")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "U403")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 132.08 273.05 0)
 		(unit 1)
@@ -11007,6 +10802,103 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "R401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA1612AxD")
+		(at 266.7 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c06afe2f-8b0a-4476-9c3c-30a7d36c31dc")
+		(property "Reference" "U403"
+			(at 266.7 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA1612AxD"
+			(at 266.7 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 266.7 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa1612.pdf"
+			(at 266.7 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual SoundPlus High Performance, Bipolar-Input Audio Operational Amplifiers, SOIC-8"
+			(at 266.7 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fde2df84-e7bb-427b-81dd-5291b9fbbcf4")
+		)
+		(pin "2"
+			(uuid "bca24091-4624-499d-8f37-067e6eafa467")
+		)
+		(pin "3"
+			(uuid "8818709e-27a4-476a-9e1b-c44a06547ded")
+		)
+		(pin "6"
+			(uuid "e2ee677b-6b75-4744-9552-3e8f32f55d2d")
+		)
+		(pin "4"
+			(uuid "916ccb59-7bab-4f17-99ad-c64ab6e2d33f")
+		)
+		(pin "7"
+			(uuid "88bad7f0-0754-4c3a-8deb-a476392fddb2")
+		)
+		(pin "5"
+			(uuid "d46f2039-e4e9-407f-89a8-a184da268830")
+		)
+		(pin "8"
+			(uuid "11bf4797-7907-4451-82c7-e43b8d8cd8cf")
+		)
+		(instances
+			(project "LNA_v13"
+				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
+					(reference "U403")
 					(unit 1)
 				)
 			)
@@ -12290,103 +12182,6 @@
 			(project "LNA_v13"
 				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
 					(reference "C409")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:OPA1612AxD")
-		(at 68.58 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e06be70c-f4fa-5a1c-a9cd-76dfb4c8cef9")
-		(property "Reference" "U403"
-			(at 68.58 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1612AxD"
-			(at 68.58 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 68.58 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa1612.pdf"
-			(at 68.58 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual SoundPlus High Performance, Bipolar-Input Audio Operational Amplifiers, SOIC-8"
-			(at 68.58 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c04ca169-8511-56b5-bdf1-905b75e49f09")
-		)
-		(pin "2"
-			(uuid "a67f4478-812b-5a7b-a8fe-9eaee99f3c3b")
-		)
-		(pin "3"
-			(uuid "b6d28940-a04b-572b-9ff5-b6bb92641f7b")
-		)
-		(pin "6"
-			(uuid "e2ee677b-6b75-4744-9552-3e8f32f55d2d")
-		)
-		(pin "4"
-			(uuid "916ccb59-7bab-4f17-99ad-c64ab6e2d33f")
-		)
-		(pin "7"
-			(uuid "88bad7f0-0754-4c3a-8deb-a476392fddb2")
-		)
-		(pin "5"
-			(uuid "d46f2039-e4e9-407f-89a8-a184da268830")
-		)
-		(pin "8"
-			(uuid "11bf4797-7907-4451-82c7-e43b8d8cd8cf")
-		)
-		(instances
-			(project "LNA_v13"
-				(path "/c6ed8377-99a3-5428-b89d-c4db0e824b1d/14db8441-baf7-5d76-a31c-7510c31bfb63"
-					(reference "U403")
 					(unit 1)
 				)
 			)
