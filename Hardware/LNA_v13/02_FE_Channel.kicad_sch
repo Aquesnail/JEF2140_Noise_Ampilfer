@@ -2220,6 +2220,14 @@
 		(color 0 0 0 0)
 		(uuid "f1d6c8b3-6741-5fea-97d0-17234bdc62f8")
 	)
+	(no_connect
+		(at 335.28 76.2)
+		(uuid "a2675e07-8be3-4ef7-928e-aede1bd2be05")
+	)
+	(no_connect
+		(at 335.28 50.8)
+		(uuid "b3b6c804-f4be-4989-a283-1b15b315a2ae")
+	)
 	(wire
 		(pts
 			(xy 139.7 74.93) (xy 139.7 101.6)
@@ -3151,17 +3159,6 @@
 		)
 		(uuid "099abc1b-4ee4-5ee4-b7d7-32ae2526178c")
 	)
-	(hierarchical_label "6V_JFET"
-		(shape bidirectional)
-		(at 335.28 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "172e01a9-f6d5-56a1-bd64-65a574af7026")
-	)
 	(hierarchical_label "VIN_INT"
 		(shape input)
 		(at 93.98 134.62 180)
@@ -3205,17 +3202,6 @@
 			(justify left)
 		)
 		(uuid "467cd759-a51b-5d0f-a9c7-3d8beb31300f")
-	)
-	(hierarchical_label "-6V_FE_FILT"
-		(shape bidirectional)
-		(at 335.28 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5b5bb3e0-452f-599b-9259-adca68554cef")
 	)
 	(hierarchical_label "6V_FE_FILT"
 		(shape input)

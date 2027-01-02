@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.6,
+          "corner_radius": 0.3,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -60,9 +60,9 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.25,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.2,
           "pad_connection": 2,
           "remove_islands": 1,
           "thermal_relief_gap": 0.5,
@@ -234,7 +234,7 @@
         }
       },
       "via_dimensions": [],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
@@ -665,7 +665,7 @@
         "uuid": "c6ed8377-99a3-5428-b89d-c4db0e824b1d"
       }
     ],
-    "used_designators": "#PWR1100-1103,#PWR5022,C208,C219,C563,C566-568,C609-610,J1-4,J404,Q1-2,R612-613,RN1,SW1,U602-603",
+    "used_designators": "#PWR1100-1103,#PWR5022,C208,C219,C424,C563,C566-568,C609-610,J1-4,J404,Q1-2,R612-613,RN1,SW1,U602-603",
     "variants": []
   },
   "sheets": [

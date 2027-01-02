@@ -2996,7 +2996,7 @@
 		)
 		(uuid "ae7a62e3-7243-513d-a03d-c1c6f92adb02")
 	)
-	(text "FIRMWARE INTERLOCK RULES:\n1. Power-up (Scheme B): K102 defaults to NC=DIRECT (J102) so J101 AC stays isolated. Wait >=100ms for +-6V/+-5V & C3/C11 to settle, then pulse K2_SET (10ms) to select AC HPF (NO).\n2. Power-off / low-battery: Immediately pulse K2_RST (10ms) to return K102 to NC=DIRECT (disconnects AC port before rails collapse).\n3. Precharge -> Run: Only close K101 (RUN_SW) after Cin settles (~0V across R_pre).\n4. After switching pulse, enter STM32G071 STOP mode (<10uA). Update Software.ioc pins to match PA0..PA6/PC13."
+	(text "FIRMWARE INTERLOCK RULES:\\n1. Power-up (Scheme B): K102 defaults to NC=DIRECT (J102) so J101 AC stays isolated. Wait >=100ms for +-6V/+-5V & C3/C11 to settle, then pulse K2_SET (10ms) to select AC HPF (NO).\\n2. Power-off / low-battery: Immediately pulse K2_RST (10ms) to return K102 to NC=DIRECT (disconnects AC port before rails collapse).\\n3. Precharge -> Run: Only close K101 (RUN_SW) after Cin settles (~0V across R_pre).\\n4. After switching pulse, enter STM32G071 STOP mode (<10uA). Update Software.ioc pins to match PA0..PA6/PC13."
 		(exclude_from_sim no)
 		(at 15.24 254 0)
 		(effects
@@ -3038,36 +3038,36 @@
 		(uuid "efb40c84-586c-4a35-b0dd-47b53f86fba5")
 	)
 	(no_connect
+		(at 142.24 116.84)
+		(uuid "2fd5cf49-be4e-4121-80b7-7e5584962486")
+	)
+	(no_connect
 		(at 142.24 111.76)
-		(uuid "10781ada-6f56-4eb6-96cd-5fb8daa87ee2")
+		(uuid "430b7bcc-456b-4805-bf3c-2086433589ff")
 	)
 	(no_connect
-		(at 83.82 124.46)
-		(uuid "59678cff-924b-4fb9-96ed-99a1295c75c3")
+		(at 83.82 134.62)
+		(uuid "51f3f64e-7388-4319-b66e-274fbf4e49da")
 	)
 	(no_connect
-		(at 137.16 109.22)
-		(uuid "5f69a414-34c9-4c99-bde0-09f720f33b66")
+		(at 142.24 114.3)
+		(uuid "88510b95-6d81-4934-be83-e287b771acf8")
 	)
 	(no_connect
-		(at 83.82 109.22)
-		(uuid "a253bb9c-5022-420a-8a6a-f1080f7083e1")
+		(at 137.16 121.92)
+		(uuid "9794f300-af4a-4f2b-8d5a-6b8582e79f29")
+	)
+	(no_connect
+		(at 142.24 134.62)
+		(uuid "a8b5c2cf-d62b-4913-9c5c-eda9179fcd9d")
 	)
 	(no_connect
 		(at 266.7 88.9)
 		(uuid "b130e069-8750-40fc-9e4c-126be397cda6")
 	)
 	(no_connect
-		(at 83.82 121.92)
-		(uuid "b4c16e83-7c7b-43f1-b015-dfbb5ff6441f")
-	)
-	(no_connect
-		(at 137.16 121.92)
-		(uuid "d532dd1b-8a84-4bf7-b9a1-9f10c8c59a61")
-	)
-	(no_connect
-		(at 83.82 111.76)
-		(uuid "f232b548-4d29-4af5-bf6c-6329f832b254")
+		(at 142.24 132.08)
+		(uuid "c2711986-a3f8-4ef4-9879-3fd2b6c39541")
 	)
 	(wire
 		(pts
@@ -3368,6 +3368,16 @@
 			(type default)
 		)
 		(uuid "612e4d8b-cf41-5061-b1fb-0a318aca2b2c")
+	)
+	(wire
+		(pts
+			(xy 137.16 109.22) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6219e70d-1705-46d7-a685-5d61eb67ae43")
 	)
 	(wire
 		(pts
@@ -4009,25 +4019,15 @@
 		)
 		(uuid "102b526b-a8ad-45a8-8819-cbb31db06093")
 	)
-	(label "K401_DRV"
-		(at 142.24 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ee74a3e-2951-4cd0-990e-3b6871694698")
-	)
 	(label "LED_ERR"
-		(at 142.24 132.08 0)
+		(at 83.82 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "29d35937-da3d-477d-a6f8-002ce3c5a9e3")
+		(uuid "1660b8d2-7fcb-4aa2-9d01-5af63e3f4d99")
 	)
 	(label "NRST"
 		(at 157.48 224.79 0)
@@ -4038,16 +4038,6 @@
 			(justify left bottom)
 		)
 		(uuid "2d0e245b-2fa3-5218-82be-9accea4dd9e5")
-	)
-	(label "UART_RX"
-		(at 142.24 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2e75326f-017c-4709-aabc-3bd95e829621")
 	)
 	(label "NRST"
 		(at 269.24 43.18 0)
@@ -4070,14 +4060,14 @@
 		(uuid "4176e0cc-d9e2-5180-8be3-d0e4a23b3099")
 	)
 	(label "LED_STAT"
-		(at 142.24 129.54 0)
+		(at 83.82 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "59daabaa-1622-474a-aed0-3c4747032bc6")
+		(uuid "4c9abdcf-6202-4033-8756-07a8f0756177")
 	)
 	(label "SWCLK"
 		(at 83.82 129.54 180)
@@ -4119,15 +4109,15 @@
 		)
 		(uuid "8b5ecb7e-2aa2-42da-8bd8-bd5f65eeb89b")
 	)
-	(label "BTN_MODE"
-		(at 142.24 134.62 0)
+	(label "K401_DRV"
+		(at 83.82 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "928bc7a0-dc06-440c-bf5f-67f62a10c553")
+		(uuid "8d63b34f-fb47-4ca7-b605-978ebde3ab0e")
 	)
 	(label "UART_DE"
 		(at 238.76 91.44 180)
@@ -4139,7 +4129,37 @@
 		)
 		(uuid "9bae93cf-58b1-470e-ab58-ef84dc819c88")
 	)
-	(label "K103_DRV"
+	(label "UART_TX"
+		(at 142.24 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9cc1dab2-b829-4d7e-aafa-7517063c7b1e")
+	)
+	(label "UART_DE"
+		(at 142.24 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab19c581-4aea-41a5-9403-b7487eb0bbf4")
+	)
+	(label "BTN_MODE"
+		(at 142.24 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b80d5144-8cea-4b42-8a96-31394824b04d")
+	)
+	(label "UART_RX"
 		(at 142.24 127 0)
 		(effects
 			(font
@@ -4147,7 +4167,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a70a37df-439b-4775-84f7-df7777294efc")
+		(uuid "cb399ab2-ea20-4238-a44e-dd85d431af2e")
 	)
 	(label "UART_TX"
 		(at 281.94 86.36 0)
@@ -4169,25 +4189,15 @@
 		)
 		(uuid "d3985d2c-c5aa-4967-a4da-4a70b0a3e1e1")
 	)
-	(label "UART_TX"
-		(at 142.24 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd7b5d75-4a5e-4047-956c-22725ea8bf20")
-	)
-	(label "UART_DE"
-		(at 83.82 134.62 180)
+	(label "K103_DRV"
+		(at 83.82 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "efdd20b5-4d81-48cb-8d38-7587660e990c")
+		(uuid "e14b96da-4e4a-44e9-87c3-d1796de0603a")
 	)
 	(label "SWCLK"
 		(at 269.24 50.8 0)
@@ -4228,6 +4238,28 @@
 			(justify right bottom)
 		)
 		(uuid "fe58359e-6eb5-40e0-96f3-a17595f1a510")
+	)
+	(global_label "K2_SET"
+		(shape bidirectional)
+		(at 82.55 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04f3d640-ee13-43be-80d4-e21df2899e9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(global_label "BAT_ADC"
 		(shape input)
@@ -4277,43 +4309,18 @@
 			)
 		)
 	)
-	(global_label "ANALOG_EN"
-		(shape output)
-		(at 142.24 137.16 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3b778d3d-9a21-4bd4-a6a9-fe9e9a8ae226")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.24 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "K2_SET"
-		(shape output)
-		(at 82.55 137.16 180)
-		(fields_autoplaced yes)
+	(global_label "K2_RST"
+		(shape bidirectional)
+		(at 83.82 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "3f660a9c-77c6-49d6-8865-e7bcbbdc4f08")
+		(uuid "2f6ec0d8-b473-47e0-a985-9435ebb12962")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.7916 137.16 0)
+			(at 83.82 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4321,31 +4328,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "K1_RST"
-		(shape output)
-		(at 83.82 116.84 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4ad7570b-83e4-4544-9db3-f4da7781b2cf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.82 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -4397,30 +4379,6 @@
 			)
 		)
 	)
-	(global_label "K2_RST"
-		(shape output)
-		(at 82.55 139.7 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6d67c6bb-3f4b-4059-a1d3-9570b0d5bc42")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.6706 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "K401_LED"
 		(shape output)
 		(at 302.26 233.68 0)
@@ -4444,19 +4402,18 @@
 			)
 		)
 	)
-	(global_label "K1_SET"
-		(shape output)
-		(at 83.82 114.3 180)
-		(fields_autoplaced yes)
+	(global_label "ANALOG_EN"
+		(shape bidirectional)
+		(at 83.82 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "76a70f38-5e76-4516-870e-8d7356d99bbf")
+		(uuid "9fe3ab51-7209-4e8f-8a6d-fd81f1e684f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.82 114.3 0)
+			(at 83.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4464,7 +4421,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 	)
@@ -4481,6 +4437,28 @@
 		(uuid "a425f2d6-9cb0-4874-96d5-2ee20d62cbf6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 302.26 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "K1_RST"
+		(shape bidirectional)
+		(at 82.55 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b16ab5d1-4033-4c2b-862d-dd76ee0e1cda")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.55 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4584,6 +4562,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "K1_SET"
+		(shape bidirectional)
+		(at 142.24 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d852ccc7-a01d-4e4e-a425-f273f36dbddb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -8276,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Description" "RS485 DE (PA8) series damping/protection resistor"
+		(property "Description" "RS485 DE (PB3/USART1_DE) series damping/protection resistor"
 			(at 245.11 91.44 0)
 			(hide yes)
 			(show_name no)

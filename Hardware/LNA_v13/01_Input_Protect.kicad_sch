@@ -2359,7 +2359,7 @@
 		)
 		(uuid "e79fc9a5-802e-59e8-a2a6-37bb97d1ed21")
 	)
-	(text "PCB GUARD RING NOTE:\n- Surround high-Z nodes VIN_AC, VIN_DIRECT and VIN_INT with GND Guard Ring (do NOT drive from post-stage OPA1612!).\n- Keep S1M / LBAV199LT1G / R_bleed area free of flux residue (ultrasonic clean).\n- DO NOT connect MCU ADC or voltage dividers directly to VIN_AC, VIN_DIRECT or VIN_INT."
+	(text "PCB GUARD RING NOTE:\\n- Surround high-Z nodes VIN_AC, VIN_DIRECT and VIN_INT with GND Guard Ring (do NOT drive from post-stage OPA1612!).\\n- Keep S1M / LBAV199LT1G / R_bleed area free of flux residue (ultrasonic clean).\\n- DO NOT connect MCU ADC or voltage dividers directly to VIN_AC, VIN_DIRECT or VIN_INT."
 		(exclude_from_sim no)
 		(at 20.32 256.54 0)
 		(effects
@@ -2370,7 +2370,7 @@
 		)
 		(uuid "21fb4b62-caf6-5ff5-b7f7-6a978aa84f1b")
 	)
-	(text "5x 470nF/50V 1206 C0G (NP0, 2.35uF total) + 1M MELF\nZero DA rebound + 3x lower surge (K103 GAQY221S fast discharge)"
+	(text "5x 470nF/50V 1206 C0G (NP0, 2.35uF total) + 1M MELF\\nZero DA rebound + 3x lower surge (K103 GAQY221S fast discharge)"
 		(exclude_from_sim no)
 		(at 146.05 52.07 0)
 		(effects
@@ -2381,7 +2381,7 @@
 		)
 		(uuid "313ae6e6-05ce-4028-8797-0291e5fa1e73")
 	)
-	(text "Fast-Charge Reset\n(MCU Control)"
+	(text "Fast-Charge Reset\\n(MCU Control)"
 		(exclude_from_sim no)
 		(at 157.226 142.24 0)
 		(effects
@@ -2428,7 +2428,7 @@
 		)
 		(uuid "5ed31052-d543-540c-a38b-ae7e2d829501")
 	)
-	(text "Fast-Charge Reset\n(1kR quick settle)"
+	(text "Fast-Charge Reset\\n(1kR quick settle)"
 		(exclude_from_sim no)
 		(at 198.12 157.48 0)
 		(effects
@@ -2439,7 +2439,7 @@
 		)
 		(uuid "713389f3-c69d-5356-be6e-eb991a990982")
 	)
-	(text "K102 Selector (Scheme B):\nNC (Reset/Power-Up) = DIRECT (J102)\nNO (Set >=100ms) = AC HPF (J101)\n(Keeps AC HV disconnected on power-up!)"
+	(text "K102 Selector (Scheme B):\\nNC (Reset/Power-Up) = DIRECT (J102)\\nNO (Set >=100ms) = AC HPF (J101)\\n(Keeps AC HV disconnected on power-up!)"
 		(exclude_from_sim no)
 		(at 304.8 50.8 0)
 		(effects
@@ -2450,7 +2450,7 @@
 		)
 		(uuid "a44b2c27-0cd6-5957-bc75-cd9e548c2fc7")
 	)
-	(text "Optional Snubber\n(Default DNP:\n50R+220/470pF)"
+	(text "Optional Snubber\\n(Default DNP:\\n50R+220/470pF)"
 		(exclude_from_sim no)
 		(at 48.26 132.08 0)
 		(effects
@@ -2461,7 +2461,7 @@
 		)
 		(uuid "efadfcf6-3765-5a13-ad8d-fb9c16d995e9")
 	)
-	(text "Direct DC-Coupled Path (J102):\n- Bypasses C_in & S1M (~60pF) for ultra-low C_in @ 10MHz.\n- R108 default 0R (can swap to 2.2R-4.7R if desired).\n- R109 (10M) keeps JFET gate referenced when unplugged.\n- NO DC blocking: ONLY apply low-voltage AC/DC (< +-0.5V)!"
+	(text "Direct DC-Coupled Path (J102):\\n- Bypasses C_in & S1M (~60pF) for ultra-low C_in @ 10MHz.\\n- R108 default 0R (can swap to 2.2R-4.7R if desired).\\n- R109 (10M) keeps JFET gate referenced when unplugged.\\n- NO DC blocking: ONLY apply low-voltage AC/DC (< +-0.5V)!"
 		(exclude_from_sim no)
 		(at 162.56 215.9 0)
 		(effects
@@ -7354,7 +7354,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.66 127 0)
 			(hide yes)
 			(show_name no)
